@@ -462,7 +462,7 @@ window.ECO_GAMES = [
       "B must stay inside the area (tape or mat boundaries)."
     ],
     "scoring": "Count A's clean touches per round. B tries to lower the count each round.",
-    "reset": "2-minute rounds.",
+    "reset": "Play through every point in 2-minute rounds.",
     "kneesElbows": {
       "status": "none"
     },
