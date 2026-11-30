@@ -390,9 +390,9 @@ window.ECO_SKILLS = {
       ]
     },
     {
-      "id": "ground-and-pound",
-      "name": "Ground and pound",
-      "blurb": "Control with a hand free, passing to strike, and getting up from the bottom. Pure BJJ is at Slime Mold Grappling.",
+      "id": "ground-fighting",
+      "name": "Ground fighting",
+      "blurb": "Both sides of the MMA ground game: control with a hand free on top, and off-balancing, tying up, sweeping and getting up underneath. Pure BJJ is at Slime Mold Grappling.",
       "skills": [
         {
           "id": "gnp-one-hand-free",

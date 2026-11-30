@@ -1,6 +1,6 @@
 # Eco MMA
 
-Constraint games and lesson plans for learning MMA: striking (kickboxing/Muay Thai for MMA), grappling, ground and pound, and the transitions between them. Pure BJJ links out to [Slime Mold Grappling](https://slimemoldgrappling.com/).
+Constraint games and lesson plans for learning MMA: striking (kickboxing/Muay Thai for MMA), grappling, ground fighting, and the transitions between them. Pure BJJ links out to [Slime Mold Grappling](https://slimemoldgrappling.com/).
 
 ## Run it
 

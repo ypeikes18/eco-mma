@@ -2,7 +2,7 @@
 // Safety fields:
 //   headContact: null, or a description of the OPTIONAL advanced head-contact version. Base rules never include head contact.
 //   kneesElbows.status: none | variant (note gives a version without knees/elbows) | requires (players who skip them should skip the game)
-// skills / alsoTrains: skill ids from data/skills.js (main focus / secondary). layer: true = rules added on top of another game.
+// skills / alsoTrains: skill ids from data/skills.js (main focus / secondary). layer: true = rules added on top of another game. continuous: true = play goes on through points.
 window.ECO_GAMES = [
   {
     "slug": "straights",
@@ -72,7 +72,8 @@ window.ECO_GAMES = [
       "def-redirect",
       "counter",
       "base-posture"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "loops",
@@ -111,7 +112,7 @@ window.ECO_GAMES = [
       "Light, playful contact."
     ],
     "scoring": "One point per clean looping touch.",
-    "reset": "Continuous.",
+    "reset": "Play through every point.",
     "kneesElbows": {
       "status": "none"
     },
@@ -136,7 +137,8 @@ window.ECO_GAMES = [
       "def-evade",
       "range",
       "base-posture"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "loops-vs-straights",
@@ -177,7 +179,7 @@ window.ECO_GAMES = [
       "Continuous exchange."
     ],
     "scoring": "One point per clean touch. Play two rounds and swap roles.",
-    "reset": "Continuous.",
+    "reset": "Play through every point.",
     "kneesElbows": {
       "status": "none"
     },
@@ -207,7 +209,8 @@ window.ECO_GAMES = [
       "exits",
       "rhythm-timing",
       "reading"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "straights-and-teeps",
@@ -317,7 +320,7 @@ window.ECO_GAMES = [
       "A checked kick scores for the checker."
     ],
     "scoring": "Punch = 1, kick = 1, check or catch = 1.",
-    "reset": "Continuous.",
+    "reset": "Play through every point.",
     "kneesElbows": {
       "status": "none"
     },
@@ -345,7 +348,8 @@ window.ECO_GAMES = [
       "def-evade",
       "def-kick-catch",
       "base-posture"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "kick-catch-return",
@@ -458,7 +462,7 @@ window.ECO_GAMES = [
       "B must stay inside the area (tape or mat boundaries)."
     ],
     "scoring": "Count A's clean touches per round. B tries to lower the count each round.",
-    "reset": "Continuous, 2-minute rounds.",
+    "reset": "2-minute rounds.",
     "kneesElbows": {
       "status": "none"
     },
@@ -485,7 +489,8 @@ window.ECO_GAMES = [
       "composure",
       "counter",
       "def-kick-check"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "calf-tax",
@@ -538,7 +543,7 @@ window.ECO_GAMES = [
       "Switch the stance relationship every round."
     ],
     "scoring": "Clean leg kick = 1. Checked or lifted kick = 1 to the defender. Straight to the body while the kicker is on one leg = 2.",
-    "reset": "Continuous. Back to kicking range after a check.",
+    "reset": "Back to kicking range after a check.",
     "kneesElbows": {
       "status": "none"
     },
@@ -557,7 +562,8 @@ window.ECO_GAMES = [
       "Kicking off a punch, not from a standstill",
       "Punishing a kicker on one leg",
       "Picking a different leg in open stance"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "open-and-closed",
@@ -609,7 +615,7 @@ window.ECO_GAMES = [
       "Body kicks at about 30% power."
     ],
     "scoring": "Clean touch = 1. Clean touch from the outside foot position = 2. Catching a body kick = 1.",
-    "reset": "Continuous.",
+    "reset": "Play through every point.",
     "kneesElbows": {
       "status": "none"
     },
@@ -626,7 +632,8 @@ window.ECO_GAMES = [
       "Lead hand fighting",
       "Rear body kick and cross down the middle",
       "Turning to keep the partner in front"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "stop-sign",
@@ -893,7 +900,8 @@ window.ECO_GAMES = [
     "alsoTrains": [
       "hand-fight",
       "off-balance"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "high-low",
@@ -946,7 +954,7 @@ window.ECO_GAMES = [
       "An exchange ends when someone leaves range or 3 seconds pass without a strike."
     ],
     "scoring": "Clean touch = 1. A touch on a different band from your previous strike in the same exchange = 2.",
-    "reset": "Continuous.",
+    "reset": "Play through every point.",
     "kneesElbows": {
       "status": "none"
     },
@@ -963,7 +971,8 @@ window.ECO_GAMES = [
       "Changing levels inside an exchange",
       "A guard that moves with the threat",
       "Combinations built on reactions, not patterns"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "cut-the-cage",
@@ -998,7 +1007,7 @@ window.ECO_GAMES = [
       "pressure-counter",
       "composure"
     ],
-    "setup": "A section of cage or wall about 5 m wide, with tape marking the sides. Start in the middle of the space at kicking range. 1-minute rounds, then switch.",
+    "setup": "A section of cage or wall about 5 m wide, with tape marking the sides. Start in the middle of the space at kicking range. 2-minute rounds, then switch.",
     "problem": "A pressures B onto the wall by cutting off space. B stays off it, and if trapped, strikes and gets out along the wall on an angle.",
     "a": {
       "task": "Trap B on the wall and score there.",
@@ -1087,7 +1096,7 @@ window.ECO_GAMES = [
       "Tie-ups only for players who grapple. Break and reset after 2 seconds."
     ],
     "scoring": "Opening touch = 1. Two clean follow-up touches = 1 more. Return shot inside the window = 2 to the defender.",
-    "reset": "Continuous.",
+    "reset": "Play through every point.",
     "kneesElbows": {
       "status": "none"
     },
@@ -1105,7 +1114,8 @@ window.ECO_GAMES = [
       "Firing back instead of shelling",
       "Tying up when outgunned",
       "Steady breathing"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "pocket-elbows",
@@ -1144,7 +1154,7 @@ window.ECO_GAMES = [
       "Short punches also allowed."
     ],
     "scoring": "One point per clean elbow touch.",
-    "reset": "Continuous.",
+    "reset": "Play through every point.",
     "kneesElbows": {
       "status": "requires",
       "note": "Requires elbows. Skip this game if you don't train elbows. Old School Gypsy Boxing in the boxing draft covers the same close-range comfort with punches only."
@@ -1168,7 +1178,8 @@ window.ECO_GAMES = [
     "alsoTrains": [
       "hand-fight",
       "composure"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "light-hands",
@@ -1196,7 +1207,7 @@ window.ECO_GAMES = [
     "alsoTrains": [
       "composure"
     ],
-    "setup": "Layer onto any striking, clinch or ground-and-pound game. Agree a contact level before the round, such as 'touch' or 'light body'.",
+    "setup": "Layer onto any striking, clinch or ground game. Agree a contact level before the round, such as 'touch' or 'light body'.",
     "problem": "Score at the agreed contact level. The person receiving the touch decides whether it was right.",
     "a": {
       "task": "Score at the agreed level.",
@@ -1324,9 +1335,9 @@ window.ECO_GAMES = [
     "setup": "B stands with their back to the wall (or cage). A is chest to chest in a neutral clinch.",
     "problem": "B wants to get off the wall and back to the center. A wants to keep B pinned there.",
     "a": {
-      "task": "Keep B on the wall for 30 seconds.",
+      "task": "Keep B pinned on the wall.",
       "constraints": "No takedowns in the base game.",
-      "win": "B still on the wall at 30 seconds."
+      "win": "Every 10 seconds B stays pinned."
     },
     "b": {
       "task": "Get your back off the wall and turn A, or walk out to the center.",
@@ -1336,10 +1347,11 @@ window.ECO_GAMES = [
     "rules": [
       "No strikes.",
       "No takedowns at foundation level.",
-      "30-second rounds, then switch roles."
+      "Play is continuous. A point doesn't stop play. If B turns A onto the wall, keep going with roles swapped. If B walks out to the center, restart on the wall.",
+      "Rounds of 2 to 3 minutes. Switch who starts on the wall each round."
     ],
-    "scoring": "Win condition per role. Play 5 rounds each.",
-    "reset": "Reset after a win or 30 seconds.",
+    "scoring": "A: 1 for every 10 seconds B stays pinned. B: 2 for walking out two steps, 3 for turning A onto the wall.",
+    "reset": "Only a walk-out sends you back to the start.",
     "kneesElbows": {
       "status": "none"
     },
@@ -1367,7 +1379,8 @@ window.ECO_GAMES = [
       "cage-awareness",
       "base-posture",
       "off-balance"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "level-change-tag",
@@ -1478,7 +1491,7 @@ window.ECO_GAMES = [
       "Hands off the face."
     ],
     "scoring": "Touch the far hip (the hip on the side away from you) = 1. Hold inside wrist control or a two-on-one for 2 seconds = 1. Snap or pull your partner so they step or post a hand = 1.",
-    "reset": "Continuous. Step back to arm's length after each point.",
+    "reset": "Step back to arm's length after each point.",
     "kneesElbows": {
       "status": "none"
     },
@@ -1497,7 +1510,8 @@ window.ECO_GAMES = [
       "Changing angle to reach the far hip",
       "Staying balanced when snapped",
       "Hands that keep moving"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "underhook-wars",
@@ -1542,10 +1556,12 @@ window.ECO_GAMES = [
     "rules": [
       "No takedowns, no throws, no strikes.",
       "Pummeling is allowed. If B wins an underhook, B plays A's role until the reset.",
-      "Overhook pressure goes down and across the arm, not up against the elbow joint."
+      "Overhook pressure goes down and across the arm, not up against the elbow joint.",
+      "Play is continuous. A point doesn't stop play. After a point, keep pummeling from wherever you are. If someone breaks away, step back in to the starting grips.",
+      "Rounds of 2 to 3 minutes. Switch sides each round."
     ],
     "scoring": "A: chest on side = 1, both hands locked around B from behind = 2. B: makes A post or kneel = 1, breaks away clean = 1.",
-    "reset": "After each point, back to the starting grips.",
+    "reset": "Only a clean break sends you back to the starting grips.",
     "kneesElbows": {
       "status": "none"
     },
@@ -1563,7 +1579,8 @@ window.ECO_GAMES = [
       "Overhook used to angle away",
       "Hips staying under the shoulders",
       "Pummeling to re-win the underhook"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "shot-clock",
@@ -2007,7 +2024,7 @@ window.ECO_GAMES = [
     "a": {
       "task": "Keep B's hips on the mat.",
       "constraints": "No submissions. No strikes.",
-      "win": "B still down at 45 seconds."
+      "win": "Every 15 seconds B stays down."
     },
     "b": {
       "task": "Stand up and separate.",
@@ -2016,10 +2033,11 @@ window.ECO_GAMES = [
     },
     "rules": [
       "No strikes, no submissions.",
-      "45-second rounds, then switch roles."
+      "Play is continuous. A point doesn't stop play. If B stands and separates, B scores and you restart with B sitting against the wall.",
+      "Rounds of 2 to 3 minutes, then switch roles."
     ],
-    "scoring": "Win condition per role.",
-    "reset": "After a win or 45 seconds.",
+    "scoring": "A: 1 for every 15 seconds B stays down. B: 3 for standing up and separating.",
+    "reset": "Restart only after B stands and separates.",
     "kneesElbows": {
       "status": "none"
     },
@@ -2045,7 +2063,8 @@ window.ECO_GAMES = [
       "hand-fight",
       "clinch-underhooks",
       "base-posture"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "strike-to-clinch",
@@ -2843,7 +2862,7 @@ window.ECO_GAMES = [
       "Home phases stay secret until the round ends."
     ],
     "scoring": "Striking: clean body or leg strike = 1. Clinch: wall pin or posture break for 3 seconds = 1. Ground: takedown = 1, hand free on top for 3 seconds = 1. Home-phase points count double. At the end, guess your partner's phase: right guess = 2.",
-    "reset": "Continuous 5-minute rounds. Restart in the center after a stoppage.",
+    "reset": "5-minute rounds. Restart in the center after a stoppage.",
     "kneesElbows": {
       "status": "variant",
       "note": "No knees/elbows variant: this is the base game, with no knees or elbows. Groups where both players train them can allow controlled body knees in the clinch."
@@ -2863,7 +2882,8 @@ window.ECO_GAMES = [
       "Pacing over 5 minutes",
       "Changing the plan when it isn't working",
       "Reading the partner's intentions"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "down-by-three",
@@ -2937,7 +2957,7 @@ window.ECO_GAMES = [
   {
     "slug": "one-hand-free",
     "name": "One Hand Free",
-    "discipline": "ground-and-pound",
+    "discipline": "ground",
     "level": "foundation",
     "core": [
       "ground control"
@@ -2950,58 +2970,64 @@ window.ECO_GAMES = [
       "top control",
       "no strikes"
     ],
-    "setup": "Start in mount, side control, half guard or closed guard (pick one per round). Top player has one hand raised and free, as if about to strike.",
-    "problem": "The top player has to stay balanced and in control with at least one hand free and raised to strike. No punches are thrown: this is about balance and control.",
+    "setup": "Pick a position where the bottom player's main defense is to off-balance the top player: mount, closed guard or half guard. Change position each round. The top player has one hand raised and free, as if about to strike.",
+    "problem": "The bottom player tries to off-balance the top player. The top player tries to stay balanced and in control with one hand free and raised to strike. No strikes are thrown: this game is about balance.",
     "a": {
-      "task": "Top: hold position with a hand free and raised, ready to strike.",
-      "constraints": "At least one hand off the opponent and raised at all times. You may switch which hand. No strikes.",
-      "win": "Position held for 45 seconds without both hands touching down."
+      "task": "Top: stay balanced and in control with a hand free and raised.",
+      "constraints": "One hand off your partner and raised at all times. Switch hands whenever you need to. No strikes.",
+      "win": "Every 15 seconds in position without posting both hands."
     },
     "b": {
-      "task": "Bottom: off-balance, sweep, tie up the free hand, or get up.",
+      "task": "Bottom: off-balance the top player. Make them post, then sweep or stand up.",
       "constraints": "No submissions. No strikes.",
-      "win": "Sweep, get up, or force the top player to post with both hands."
+      "win": "Top posts both hands, or you sweep or stand up."
     },
     "rules": [
-      "No strikes. Focus on balance and control.",
-      "Top must always keep one hand free and raised. Switching hands is allowed.",
-      "Two hands on the mat or on the opponent for more than 2 seconds = point to bottom.",
-      "45-second rounds, then switch."
+      "No strikes. This game is about balance and control.",
+      "Positions: mount, closed guard or half guard. In each of these, off-balancing the top player is the bottom player's first defense.",
+      "Top keeps one hand free and raised at all times, and may switch hands.",
+      "Both of top's hands on the mat or on the bottom player for more than 2 seconds is a point to bottom.",
+      "Play is continuous. A point doesn't stop play. After a sweep, keep going with roles swapped: the new top player raises a hand. If bottom stands up, restart in the starting position.",
+      "Rounds of 2 to 3 minutes. Start each round in a different position."
     ],
-    "scoring": "Top: hold for 45 seconds. Bottom: 1 for forcing a two-hand post, 2 for a sweep or get-up.",
-    "reset": "After a sweep or get-up, or at 45 seconds.",
+    "scoring": "Top: 1 for every 15 seconds held without a two-hand post. Bottom: 1 for forcing a two-hand post, 2 for a sweep or a stand-up.",
+    "reset": "Play through every point. Only a stand-up sends you back to the start.",
     "kneesElbows": {
       "status": "none"
     },
     "headContact": null,
     "mmaLink": "You can't hit what you can't hold. Ground and pound starts with being able to free a hand without losing position.",
     "variations": [
-      "Harder: the top player can tap the bottom player's shoulders and chest with an open palm, no impact.",
+      "Harder: the top player can tap the bottom player's shoulders and chest with an open palm, no impact (see Palms Down).",
       "Harder still: the top player throws controlled body shots into a pad held on the bottom player's chest.",
       "The bottom player scores 1 for trapping the free wrist for 3 seconds.",
-      "Start in closed guard. The top player has to stay postured up (see Posture Up)."
+      "Add the wall: start with the bottom player's head near the wall so they can use it to stand up."
     ],
-    "coachNotes": "Expect the top player to be stiff and wide at first. Balance comes from the base and hips adjusting to the bottom player's movement. Resist coaching the knees and hips. The game will do it.",
+    "coachNotes": "This game trains both players. The top player learns to stay balanced with a hand free. The bottom player learns that off-balancing is the first defense against ground and pound. Expect the top player to be stiff and wide at first, and the bottom player to push with the arms. Resist coaching knees and hips. The game will do it.",
     "keyBehaviours": [
-      "Base that adapts to the bottom player",
-      "Switching the free hand to rebalance",
-      "Using hips and weight instead of hands",
-      "Free hand stays ready, not posted"
+      "Top: a base that adapts to the bottom player",
+      "Top: switching the free hand to rebalance",
+      "Top: using hips and weight instead of hands",
+      "Bottom: bumping and shifting the hips to tip the top player",
+      "Bottom: attacking toward the side of the raised hand",
+      "Bottom: going straight from an off-balance into a sweep"
     ],
     "skills": [
-      "gnp-one-hand-free"
+      "gnp-one-hand-free",
+      "bottom-sweep"
     ],
     "alsoTrains": [
+      "bottom-guard-strikes",
       "bottom-tie-up",
-      "bottom-sweep",
       "bottom-frames",
       "base-posture"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "posture-up",
     "name": "Posture Up",
-    "discipline": "ground-and-pound",
+    "discipline": "ground",
     "level": "foundation",
     "core": [
       "ground control"
@@ -3029,10 +3055,11 @@ window.ECO_GAMES = [
     "rules": [
       "No strikes.",
       "No submissions.",
-      "Restart in neutral closed guard after each point."
+      "Play is continuous. A point doesn't stop play. After a point, keep playing from wherever you are.",
+      "Rounds of 2 to 3 minutes."
     ],
-    "scoring": "One point per win condition.",
-    "reset": "After each point.",
+    "scoring": "Top: 1 for every 3 seconds postured with a hand raised. Bottom: 1 for every 3 seconds holding the top player's head below your chest, 2 for a sweep.",
+    "reset": "After a sweep, keep going from the new position with roles swapped.",
     "kneesElbows": {
       "status": "none"
     },
@@ -3058,12 +3085,13 @@ window.ECO_GAMES = [
     "alsoTrains": [
       "gnp-one-hand-free",
       "hand-fight"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "palms-down",
     "name": "Palms Down",
-    "discipline": "ground-and-pound",
+    "discipline": "ground",
     "level": "foundation",
     "core": [
       "ground control"
@@ -3088,7 +3116,7 @@ window.ECO_GAMES = [
       "bottom-frames",
       "bottom-sweep"
     ],
-    "setup": "Start in mount, side control or half guard (pick one per round). Top has one hand free and raised, as in One Hand Free.",
+    "setup": "Start in mount, closed guard or half guard (change each round). Top has one hand free and raised, as in One Hand Free.",
     "problem": "The next step after One Hand Free. The top player can now place an open palm on the chest or shoulders, but it only counts if they still hold position afterwards.",
     "a": {
       "task": "Top: place open-palm touches without losing position.",
@@ -3105,10 +3133,11 @@ window.ECO_GAMES = [
       "No head contact. Touches go below the collarbone.",
       "Bottom calls force as in Light Hands. A 'hard' touch is a point to bottom.",
       "Two hands down for more than 2 seconds = point to bottom.",
-      "45-second rounds, then switch."
+      "Play is continuous. A point doesn't stop play. After a sweep, keep going with roles swapped. After a stand-up, restart.",
+      "Rounds of 2 to 3 minutes."
     ],
     "scoring": "Top: 1 per touch that holds. Bottom: 1 for a 3-second wrist trap or a two-hand post, 2 for a sweep or get-up.",
-    "reset": "After a sweep or get-up, or at 45 seconds.",
+    "reset": "Only a stand-up sends you back to the start.",
     "kneesElbows": {
       "status": "none"
     },
@@ -3127,12 +3156,13 @@ window.ECO_GAMES = [
       "Switching the free hand",
       "Bottom moving on the touch",
       "Light, consistent contact"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "tie-up-or-get-up",
     "name": "Tie Up or Get Up",
-    "discipline": "ground-and-pound",
+    "discipline": "ground",
     "level": "foundation",
     "core": [
       "ground control"
@@ -3162,7 +3192,7 @@ window.ECO_GAMES = [
     "a": {
       "task": "Top: hold position with a hand free and raised.",
       "constraints": "A hand free at all times. Switching hands is fine. No strikes, no submissions.",
-      "win": "Position held at 45 seconds."
+      "win": "Every 20 seconds held with a hand free."
     },
     "b": {
       "task": "Bottom: tie up, re-guard, sweep or get up.",
@@ -3173,11 +3203,11 @@ window.ECO_GAMES = [
       "No strikes. No submissions.",
       "No head contact.",
       "Top always keeps one hand free and raised.",
-      "After a tie-up point, bottom lets go and play continues.",
-      "45-second rounds, then switch."
+      "Play is continuous. A point doesn't stop play. After a tie-up point, bottom lets go and play goes on. After a sweep, keep going with roles swapped. After a stand-up, restart.",
+      "Rounds of 2 to 3 minutes. Change the starting position each round."
     ],
-    "scoring": "Bottom: 1 for trapping the free hand for 3 seconds, 2 for recovering guard from mount or half guard, 3 for a sweep or get-up. Top: 2 for holding to 45 seconds.",
-    "reset": "After a sweep or get-up, or at 45 seconds.",
+    "scoring": "Bottom: 1 for trapping the free hand for 3 seconds, 2 for recovering guard from mount or half guard, 3 for a sweep or stand-up. Top: 1 for every 20 seconds held with a hand free.",
+    "reset": "Only a stand-up sends you back to the start.",
     "kneesElbows": {
       "status": "none"
     },
@@ -3195,12 +3225,13 @@ window.ECO_GAMES = [
       "Hip movement to re-guard",
       "Moving off the tie-up",
       "Sweeps timed to top's weight shifts"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "wall-walk-race",
     "name": "Wall Walk Race",
-    "discipline": "ground-and-pound",
+    "discipline": "ground",
     "level": "foundation",
     "core": [
       "ground control",
@@ -3230,7 +3261,7 @@ window.ECO_GAMES = [
     "a": {
       "task": "Top: keep B down.",
       "constraints": "A hand free and raised while B's hips are on the mat. Both hands allowed once B's hips come up. No strikes.",
-      "win": "B down at 45 seconds, or B brought back down after rising."
+      "win": "Every 15 seconds B stays down, or B brought back down after rising."
     },
     "b": {
       "task": "Bottom: stand up using the wall, or sweep.",
@@ -3241,10 +3272,11 @@ window.ECO_GAMES = [
       "No strikes. No submissions.",
       "No head contact.",
       "Top keeps a hand free while bottom's hips are on the mat.",
-      "45-second rounds, then switch."
+      "Rounds of 2 to 3 minutes, then switch.",
+      "Play is continuous. A point doesn't stop play. If B stands up with no leg grip from A, restart on the mat. After a sweep, keep going with roles swapped."
     ],
-    "scoring": "Bottom: stand up = 2, sweep = 2. Top: hold to 45 seconds = 1, bring a rising bottom player back down = 2.",
-    "reset": "After a stand-up, sweep or mat return, or at 45 seconds.",
+    "scoring": "Bottom: stand up = 2, sweep = 2. Top: 1 for every 15 seconds B stays down, 2 for bringing a rising bottom player back down.",
+    "reset": "Restart only after a clean stand-up.",
     "kneesElbows": {
       "status": "none"
     },
@@ -3261,12 +3293,13 @@ window.ECO_GAMES = [
       "Underhooks and posts to rise",
       "Sweeps when top commits to stopping the stand",
       "Top switching to mat returns"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "pass-and-hold",
     "name": "Pass and Hold",
-    "discipline": "ground-and-pound",
+    "discipline": "ground",
     "level": "intermediate",
     "core": [
       "ground control"
@@ -3284,20 +3317,22 @@ window.ECO_GAMES = [
     "a": {
       "task": "Pass, then hold with one hand free and raised for 10 seconds.",
       "constraints": "No strikes.",
-      "win": "10 seconds of control with a hand free after passing."
+      "win": "A pass, then every 10 seconds held with a hand free."
     },
     "b": {
       "task": "Recover guard or get up.",
       "constraints": "No submissions.",
-      "win": "Guard recovered or standing."
+      "win": "Guard recovered, or standing."
     },
     "rules": [
       "No strikes.",
       "No submissions.",
-      "Top only scores once the free hand is up."
+      "Top only scores the hold while a hand is free and raised.",
+      "Play is continuous. A point doesn't stop play. If bottom recovers guard, top starts passing again. If bottom stands up, restart.",
+      "Rounds of 2 to 3 minutes."
     ],
-    "scoring": "Win condition per role.",
-    "reset": "After a win or 60 seconds.",
+    "scoring": "Top: 2 for a pass, 1 for every 10 seconds held with a hand free. Bottom: 2 for recovering guard, 2 for standing up.",
+    "reset": "Only a stand-up sends you back to the start.",
     "kneesElbows": {
       "status": "none"
     },
@@ -3320,12 +3355,13 @@ window.ECO_GAMES = [
       "gnp-one-hand-free",
       "bottom-frames",
       "getup-open"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "keep-the-back",
     "name": "Keep the Back",
-    "discipline": "ground-and-pound",
+    "discipline": "ground",
     "level": "intermediate",
     "core": [
       "ground control"
@@ -3354,7 +3390,7 @@ window.ECO_GAMES = [
     "a": {
       "task": "Keep the back and free a hand.",
       "constraints": "No strikes, no submissions, no neck grips.",
-      "win": "Back held with a hand free and raised for 5 seconds."
+      "win": "Every 5 seconds on the back with a hand free and raised."
     },
     "b": {
       "task": "Escape the back.",
@@ -3365,10 +3401,11 @@ window.ECO_GAMES = [
       "No strikes. No submissions. No grips on the neck.",
       "No head contact.",
       "A only scores the hold with one hand free and raised.",
-      "60-second rounds, then switch."
+      "Rounds of 2 to 3 minutes.",
+      "Play is continuous. A point doesn't stop play. If B turns in and ends on top, keep going with roles swapped. If B stands and separates, restart on the back."
     ],
-    "scoring": "A: second hook in = 1, 5 seconds with a hand free = 2. B: seatbelt broken = 1, turn in or stand and separate = 2.",
-    "reset": "After an escape, or at 60 seconds.",
+    "scoring": "A: second hook in = 1, every 5 seconds with a hand free = 1. B: seatbelt broken = 1, turn in or stand and separate = 2.",
+    "reset": "Only a stand-up and separation sends you back to the start.",
     "kneesElbows": {
       "status": "none"
     },
@@ -3386,12 +3423,13 @@ window.ECO_GAMES = [
       "Top keeping chest contact with a hand free",
       "Turning in when a hook slips",
       "Standing up from the back"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "stand-in-guard",
     "name": "Stand in Guard",
-    "discipline": "ground-and-pound",
+    "discipline": "ground",
     "level": "intermediate",
     "core": [
       "ground control"
@@ -3434,10 +3472,11 @@ window.ECO_GAMES = [
       "No submissions.",
       "No head contact.",
       "Top's posture point only counts within arm's reach of bottom's hips.",
-      "60-second rounds, then switch."
+      "Rounds of 2 to 3 minutes.",
+      "Play is continuous. A point doesn't stop play. After a sweep, keep going with roles swapped. If bottom stands and separates, restart in open guard."
     ],
     "scoring": "Top: 3 seconds tall = 1, pass held with a hand free = 2. Bottom: top's hand or knee to the mat = 1, sweep = 2, stand up and separate = 2.",
-    "reset": "Back to open guard after each point.",
+    "reset": "Only a stand-up and separation sends you back to the start.",
     "kneesElbows": {
       "status": "none"
     },
@@ -3456,7 +3495,8 @@ window.ECO_GAMES = [
       "Bottom standing up when top steps back",
       "Passing around the legs to a hand-free hold",
       "Sweeps when top leans in"
-    ]
+    ],
+    "continuous": true
   },
   {
     "slug": "bjj-slime-mold",

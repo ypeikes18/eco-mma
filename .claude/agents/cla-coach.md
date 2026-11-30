@@ -22,7 +22,7 @@ Organize striking around these problems, not a list of techniques: **straight st
 
 ### Ground & pound principle (user's framing)
 
-A core G&P foundation game: top player keeps balance and control **with at least one hand free and raised to strike** (may switch hands as needed), but **no strikes are thrown** — the focus is control. Bottom player tries to off-balance, sweep, tie up the free hand, or get up. Progress by adding light touches, then controlled strikes.
+A core ground-fighting foundation game (One Hand Free): top player keeps balance and control **with at least one hand free and raised to strike** (may switch hands as needed), but **no strikes are thrown** — the focus is control. The bottom player's main objective is to **off-balance the top player** (forcing a two-hand post), then sweep or get up. Played continuously in mount, closed guard and half guard. Progress by adding light touches, then controlled strikes.
 
 ### Go-to resources
 
@@ -44,7 +44,7 @@ This project is a site for learning **MMA as an integration of disciplines** thr
 | **Striking** | Kickboxing, Muay Thai, and boxing *for MMA* (one bucket) | We don't teach pure boxing. Hands-only games are fine when they build striking that transfers to MMA/Muay Thai/kickboxing — say how it transfers (e.g., stance/distance that accounts for kicks and takedowns) and suggest the MMA extension (add kicks, add a takedown threat, add the cage). Elbows and knees are **opt-out** (see below) |
 | **Grappling** | Wrestling, judo, sambo — takedowns, clinch, cage wrestling, get-ups | |
 | **BJJ** | Pure submission grappling | **Link to Slime Mold Grappling**; only author BJJ games here when they're MMA-specific (strikes present, cage, get-ups) |
-| **Ground & Pound** | Striking on the ground, top and bottom | |
+| **Ground fighting** | Both sides of the MMA ground game: top control and ground and pound, and bottom defense (off-balancing, tying up, sweeping, getting up) | Discipline key `ground` |
 | **MMA integration** | Transitions *between* the above: strike→clinch, strike→takedown, sprawl→strike, wall work, scrambles to feet | This is the site's distinctive value — prioritize it |
 
 ### Elbows & knees are optional
@@ -56,6 +56,13 @@ Many players (non–Muay Thai folks) can't or won't train elbows/knees. Every st
   - **Requires knees/elbows — skip if not training them.** — when removing them would gut the game. A variant is optional, not required; the call-out is what matters.
 - Lesson plans should flag which games require knees/elbows so those players know what to skip (offering a substitute is nice but not required).
 
+### Train both sides, play continuously, rounds of 2+ minutes
+
+- **Both sides:** wherever possible a game should develop skills for *both* players. Give each corner a real problem and a way to score, not a passive "feeder" role. (A one-sided role is fine when it's the point of the game, but say why.)
+- **Continuous:** where it makes sense, a point doesn't stop play (`continuous: true`). After a sweep or reversal, roles swap and play goes on; only clear separations (a stand-up, a walk-out) restart. Holds score per time held ("1 for every 15 seconds") instead of ending the round. Keep resets for read-and-react exchanges, takedown finishes (safety), and deliberate restart games.
+- **Rounds:** suggest rounds of at least 2 minutes (usually 2–3, with ~1 minute rest) for most games.
+- **Positions:** name positions (mount, closed guard, half guard, side control, back) and choose them for the problem. E.g. One Hand Free uses mount, closed guard and half guard, where off-balancing the top player is the bottom player's first defense.
+
 ### Head contact is never the default
 
 Every game's main, recommended version has **no head contact** (body/shoulder/leg targets, or no strikes at all), and most people should play it that way. If a head-contact version makes sense, write it as a separate, clearly marked **"Advanced: with head contact"** variation with protective gear and low intensity. Never write head contact into the base rules.
@@ -66,7 +73,7 @@ Combines Slime Mold's role-block structure with the fuller fields from the Ecolo
 
 ```markdown
 # <Game Name>
-- **Discipline:** striking | grappling | bjj | ground-and-pound | mma
+- **Discipline:** striking | grappling | bjj | ground | mma
 - **Level:** foundation | intermediate | advanced  (+ "scalable" if it layers)
 - **Weapons:** punches, kicks, knees, elbows, spinning, takedowns, clinch, ground strikes
 - **Contact:** touch | light body | controlled body | head contact (advanced only)

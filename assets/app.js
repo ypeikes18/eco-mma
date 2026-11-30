@@ -15,11 +15,11 @@
   const DISCIPLINES = {
     striking: { name: "Striking", blurb: "Kickboxing and Muay Thai for MMA: straight and looping punches, kicks, and how to evade, block and redirect them." },
     grappling: { name: "Grappling", blurb: "Wrestling, judo and sambo for MMA: hand fighting, the clinch, takedowns and the cage." },
-    "ground-and-pound": { name: "Ground and pound", blurb: "Control before strikes. Stay balanced with a hand free, and get up from the bottom." },
+    ground: { name: "Ground fighting", blurb: "Both sides of the ground game in MMA. On top, stay balanced and in control with a hand free to strike. Underneath, off-balance, tie up, sweep and get up." },
     mma: { name: "MMA transitions", blurb: "Where the disciplines meet: strikes into shots, shots into the cage, the cage into get-ups." },
     bjj: { name: "BJJ", blurb: "For pure submission grappling, train with Slime Mold Grappling's games." }
   };
-  const ORDER = ["striking", "grappling", "mma", "ground-and-pound", "bjj"];
+  const ORDER = ["striking", "grappling", "mma", "ground", "bjj"];
   const CORE = {
     straight: "Straight strikes", looping: "Looping strikes", kicks: "Kicks", knees: "Knees", elbows: "Elbows",
     evade: "Evading", block: "Blocking", redirect: "Redirecting", clinch: "Clinch", takedowns: "Takedowns",
@@ -82,6 +82,7 @@
     if (g.external) t.push(`<span class="tag tag-ext">Opens Slime Mold Grappling</span>`);
     else if (lane) t.push(`<span class="tag">${esc(DISCIPLINES[g.discipline]?.name)}</span>`);
     if (g.layer) t.push(`<span class="tag tag-layer">Layer</span>`);
+    if (g.continuous) t.push(`<span class="tag tag-cont">Continuous</span>`);
     if (g.level && !g.external) t.push(`<span class="tag">${esc(LEVELS[g.level])}</span>`);
     if (needsKE(g)) t.push(`<span class="tag tag-ke">Needs ${keWord(g)}</span>`);
     else if (g.kneesElbows?.status === "variant") t.push(`<span class="tag tag-variant">Works without knees and elbows</span>`);
@@ -236,7 +237,7 @@
           <section class="panel"><h2>Setup</h2><p>${esc(g.setup)}</p></section>
           ${cornerBlock(g)}
           <section class="panel"><h2>Rules</h2>${ul(g.rules)}</section>
-          <section class="panel"><h2>Scoring</h2><p>${esc(g.scoring)}</p><p><strong>Reset:</strong> ${esc(g.reset)}</p></section>
+          <section class="panel"><h2>Scoring</h2><p>${esc(g.scoring)}</p><p><strong>${g.continuous ? "Continuous:" : "Reset:"}</strong> ${esc(g.reset)}</p><p class="small muted">Play rounds of at least 2 minutes unless the game says otherwise.</p></section>
           <section class="panel"><h2>Make it easier or harder</h2>${ul(g.variations)}</section>
           ${headBlock}
         </div>
@@ -349,9 +350,13 @@
           <li><strong>Striking:</strong> straight strikes, looping strikes and kicks, plus knees and elbows for those who train them.</li>
           <li><strong>Defense:</strong> evading, blocking and redirecting, then firing back.</li>
           <li><strong>Grappling:</strong> hand fighting, the clinch, takedowns, the cage, and getting back up.</li>
-          <li><strong>Ground and pound:</strong> control first. Stay balanced with a hand free before any strike is thrown.</li>
+          <li><strong>Ground fighting:</strong> on top, control first, staying balanced with a hand free before any strike is thrown. Underneath, off-balance the top player, tie up the free hand, sweep or get up.</li>
         </ul>
         ${SKILLS ? `<p>The <a href="#/skills">skills page</a> breaks these down further and shows which games train each one.</p>` : ""}
+        <h2>Both players are learning</h2>
+        <p>Wherever possible, a game trains both players at once. One player's problem is the other player's opportunity: the top player learns to stay balanced while the bottom player learns to off-balance them. Many games are <strong>continuous</strong>. A point doesn't stop play, so players have to deal with what happens next, just like in a fight.</p>
+        <h2>Rounds of at least 2 minutes</h2>
+        <p>Play most games in rounds of 2 minutes or longer, with a minute of rest. Short rounds keep the intensity high but cut off the exploring, and the exploring is where the learning happens.</p>
         <h2>Safety is part of the design</h2>
         <p>Beginners learn best somewhere that isn't dangerous and isn't judgmental. So every game is written without head contact, and partners control their force. Your training partner is a person, not a pad.</p>
         <h2>Words you'll see</h2>

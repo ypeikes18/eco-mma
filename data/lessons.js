@@ -59,10 +59,10 @@ window.ECO_LESSONS = [
   {
     "slug": "balance-before-pound",
     "name": "Balance before you pound",
-    "discipline": "ground-and-pound",
+    "discipline": "ground",
     "level": "foundation",
     "theme": "You can't hit what you can't hold. Free a hand without losing position.",
-    "rounds": "Each game: 45-second rounds, switch top and bottom every round, 6 rounds.",
+    "rounds": "Each game: two rounds of 3 min with 1 min rest, switching top and bottom between rounds. The games are continuous, so play through each point.",
     "games": [
       {
         "slug": "one-hand-free",
@@ -81,7 +81,7 @@ window.ECO_LESSONS = [
         "why": "Flip the problem. Now get up off the bottom."
       }
     ],
-    "live": "5 min: MMA grappling, no strikes. Top players score by holding a hand free for 3 seconds.",
+    "live": "2 × 5 min: MMA grappling, no strikes, played continuously. Top players score by holding a hand free for 3 seconds. Bottom players score by off-balancing, sweeping or standing up.",
     "feedback": "Top: what kept you balanced? Bottom: what made them post?"
   },
   {
