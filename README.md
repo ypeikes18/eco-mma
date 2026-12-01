@@ -13,12 +13,18 @@ python3 -m http.server 4321
 
 ## Add content
 
+The easy way: in Claude Code, run `/add-game` with an idea or a finished game. It gets the `cla-coach` agent to design or refine the game, files it in a lesson track, runs the checks and deploys.
+
+By hand: see `docs/site-structure.md` for every category and filing rule, use `node scripts/place.js` to insert games and lessons, and run `node scripts/check.js` before deploying.
+
+
+- **Categories and tracks:** `data/taxonomy.js` (lanes, core ideas, levels, weapons, tracks).
 - **Games:** `data/games.js`. One object per game. Required safety fields:
   - `headContact`: `null`, or a description of the *optional* advanced head-contact version. Base rules never include head contact.
   - `kneesElbows.status`: `none`, `variant` (with a `note` describing a version without knees/elbows), or `requires` (players who don't train them should skip).
 - **Skills:** `data/skills.js`, generated from `docs/skill-map.md` (86 perception–action problems with priorities). Games reference them with `skills` (main focus) and `alsoTrains` (secondary).
 - **Layers:** games with `layer: true` are extra rules you add on top of another game.
-- **Lesson plans:** `data/lessons.js`. An ordered list of game slugs, each with a `why`, plus a closing live round. Every lesson belongs to a track (`ECO_TRACKS`):
+- **Lesson plans:** `data/lessons.js`. An ordered list of game slugs, each with a `why`, plus a closing live round. Every lesson belongs to a track (`ECO_TRACKS` in `data/taxonomy.js`):
   - `fundamentals`: foundation games only, no knees or elbows. Add `context` (why it matters in a fight) and `leadsTo` (Fight craft lesson slugs).
   - `fightcraft`: add `after` (lesson slugs to play first). Set `kneesElbows: "requires"` on a lesson that can't be played without them.
   - Lessons are listed in track order; that order is the order shown on the site.
@@ -35,4 +41,8 @@ assets/app.js       hash router + views (home, games, game, lessons, lesson, ski
 data/*.js           content
 docs/resources.md   research notes
 docs/skill-map.md   skill map, coverage audit and gap plan
+docs/site-structure.md  registry of categories, tracks and filing rules
+scripts/check.js    validates all content; must pass before deploy
+scripts/place.js    inserts or replaces games/lessons in the right place
+.claude/            cla-coach agent and the /add-game skill
 ```

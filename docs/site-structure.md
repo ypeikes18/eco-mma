@@ -1,0 +1,81 @@
+# Site structure
+
+The registry of every way the site organizes games. Keep it current: when a new
+category, track or field is added, update this file, `data/taxonomy.js` (if it's a
+category), the site (`assets/app.js`) and the check (`scripts/check.js`) together.
+
+`node scripts/check.js` enforces the rules below. It must pass before every deploy.
+
+## Where things live
+
+| What | Defined in | Used by |
+|---|---|---|
+| Lanes (disciplines), core ideas, levels, weapons | `data/taxonomy.js` → `ECO_TAXONOMY` | game and lesson fields, filters, lane pages |
+| Tracks | `data/taxonomy.js` → `ECO_TRACKS` | lesson `track`, lessons page, home page |
+| Games | `data/games.js` → `ECO_GAMES` | game pages, lessons, skills |
+| Lessons | `data/lessons.js` → `ECO_LESSONS` | lessons pages |
+| Skills | `data/skills.js` → `ECO_SKILLS` (generated from `docs/skill-map.md`) | game `skills` / `alsoTrains`, skills pages |
+| Resources | `data/resources.js` | resources page |
+| Coaching rules and game format | `.claude/agents/cla-coach.md` | the cla-coach agent |
+| Adding games end to end | `.claude/skills/add-game/SKILL.md` | the `/add-game` skill |
+
+## Game categories
+
+Every game has one of each, from `ECO_TAXONOMY`:
+
+- **Lane** (`discipline`): `striking`, `grappling`, `mma`, `ground`, `bjj` (BJJ is only the Slime Mold link card; pure BJJ games are never authored here). Games in `games.js` stay grouped by lane in this order.
+- **Level** (`level`): `foundation`, `intermediate`, `advanced`.
+- **Core ideas** (`core`, one or more): straight, looping, kicks, knees, elbows, evade, block, redirect, clinch, takedowns, ground control. These drive the Games page filter.
+- **Weapons** (`weapons`): punches, kicks, knees, elbows, clinch, takedowns, ground control, ground strikes.
+- **Skills** (`skills` = main focus, `alsoTrains` = secondary): ids from `data/skills.js`. Every core and important skill should have at least one main-focus game.
+
+Flags and kinds:
+
+- **Layer** (`layer: true`): extra rules added on top of another game. Layers don't need to be in a lesson, but a lesson should mention them.
+- **Continuous** (`continuous: true`): play goes on through points; `reset` describes what happens after a point.
+- **External** (`external: URL`): a link card (only the BJJ → Slime Mold card).
+
+Safety fields (every game):
+
+- `headContact`: `null`, or the optional advanced head-contact version. Base rules never include head contact.
+- `kneesElbows.status`: `none`, `variant` (note gives the version without them) or `requires` (note tells non-knees/elbows players to skip). A game whose weapons include knees or elbows can't be `none`.
+
+## Tracks and lessons
+
+Every playable game (not layers, not the external card) must be in at least one lesson,
+and every lesson belongs to one track. That is how a game is "tracked".
+
+| Track | id | Rules |
+|---|---|---|
+| Fundamentals | `fundamentals` | Start here. Foundation games only, none needing knees/elbows. Each lesson has `context` (why it matters in a fight) and `leadsTo` (Fight craft lessons it leads into). Together the lessons cover every phase once. |
+| Fight craft | `fightcraft` | Intermediate and advanced work. Each lesson has `after` (lessons to play first). A lesson where every game needs knees/elbows is marked `kneesElbows: "requires"`. |
+
+Lessons are listed in `lessons.js` grouped by track, in the order the site shows them.
+Each lesson: 3–5 games with a `why` each, `rounds` (at least 2 minutes), a `live` round and `feedback`.
+
+Current lessons:
+
+- **Fundamentals:** straights-and-loops, kicks-and-defense, hands-and-ties, shots-and-sprawls, balance-before-pound, every-phase
+- **Fight craft:** angles-and-low-line, read-and-hide, strikes-meet-takedowns, sprawl-scramble-stand, fight-at-the-fence, shot-to-pound, top-and-bottom, clinch-strikes, phase-control
+
+(`node scripts/check.js` prints the live list.)
+
+## Where a new game goes
+
+1. Lane by what the game is mostly about; `mma` when it joins two phases.
+2. Level by what players need to already have.
+3. Lesson:
+   - Foundation, no knees/elbows, and it fills a gap in the basics → a Fundamentals lesson on that phase (keep each lesson at 3–5 games).
+   - Otherwise → the Fight craft lesson with the same theme.
+   - Nothing fits, or the lesson already has 5 games → propose a new lesson in the right track, with its `after`/`leadsTo` links, and add the matching `leadsTo` to the Fundamentals lessons that feed it.
+4. Place the game in `games.js` inside its lane group: regular games by level, layers at the end of the lane.
+
+## Adding a new kind of category
+
+Example: a third track, or a new core idea.
+
+1. Add it to `data/taxonomy.js`.
+2. Make the site show it (`assets/app.js`, `assets/style.css`).
+3. Add its rules to `scripts/check.js`.
+4. Document it here and in `.claude/agents/cla-coach.md` if it changes how games are written.
+5. Bump the `?v=` on changed assets in `index.html`.

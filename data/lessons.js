@@ -1,20 +1,7 @@
 // Lesson plans: an ordered sequence of games plus a closing live round.
-// track: 'fundamentals' or 'fightcraft'. Fundamentals lessons carry `context` (why it matters) and `leadsTo` (lesson slugs).
+// track: an id from ECO_TRACKS in data/taxonomy.js. Fundamentals lessons carry `context` (why it matters) and `leadsTo` (lesson slugs).
 // kneesElbows: 'requires' marks a lesson to skip if you don't train them.
 // Fight craft lessons carry `after` (lesson slugs to play first). Lessons are listed in track order.
-window.ECO_TRACKS = [
-  {
-    "id": "fundamentals",
-    "name": "Fundamentals",
-    "blurb": "Start here. Six lessons that cover every phase of the fight once: punches, kicks and defense, the clinch, takedowns, the ground, and how they join up. Every game is a foundation game, and none of them needs knees or elbows. Each lesson says which Fight craft lessons it leads into."
-  },
-  {
-    "id": "fightcraft",
-    "name": "Fight craft",
-    "blurb": "For players who have the fundamentals. These lessons put the phases under pressure: angles, feints, the cage, strikes with takedowns, and choosing where the fight happens. Each one lists the Fundamentals lessons to play first."
-  }
-];
-
 window.ECO_LESSONS = [
   {
     "slug": "straights-and-loops",

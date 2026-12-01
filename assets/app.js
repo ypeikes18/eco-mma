@@ -13,20 +13,11 @@
   const prefs = document.getElementById("prefs");
   const prefsToggle = document.querySelector(".prefs-toggle");
 
-  const DISCIPLINES = {
-    striking: { name: "Striking", blurb: "Kickboxing and Muay Thai for MMA: straight and looping punches, kicks, and how to evade, block and redirect them." },
-    grappling: { name: "Grappling", blurb: "Wrestling, judo and sambo for MMA: hand fighting, the clinch, takedowns and the cage." },
-    ground: { name: "Ground fighting", blurb: "Both sides of the ground game in MMA. On top, stay balanced and in control with a hand free to strike. Underneath, off-balance, tie up, sweep and get up." },
-    mma: { name: "MMA transitions", blurb: "Where the disciplines meet: strikes into shots, shots into the cage, the cage into get-ups." },
-    bjj: { name: "BJJ", blurb: "For pure submission grappling, train with Slime Mold Grappling's games." }
-  };
-  const ORDER = ["striking", "grappling", "mma", "ground", "bjj"];
-  const CORE = {
-    straight: "Straight strikes", looping: "Looping strikes", kicks: "Kicks", knees: "Knees", elbows: "Elbows",
-    evade: "Evading", block: "Blocking", redirect: "Redirecting", clinch: "Clinch", takedowns: "Takedowns",
-    "ground control": "Ground control"
-  };
-  const LEVELS = { foundation: "Foundation", intermediate: "Intermediate", advanced: "Advanced" };
+  const TAX = window.ECO_TAXONOMY;
+  const DISCIPLINES = TAX.disciplines;
+  const ORDER = TAX.order;
+  const CORE = TAX.core;
+  const LEVELS = TAX.levels;
 
   // ── Helpers ─────────────────────────────────────────────
   const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));

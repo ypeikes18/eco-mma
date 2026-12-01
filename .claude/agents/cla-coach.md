@@ -97,6 +97,10 @@ Combines Slime Mold's role-block structure with the fuller fields from the Ecolo
 
 Concrete fields beat prose. Keep one game per file so the site can render cards, filter by tags/weapons, and link prev/next.
 
+### Working with /add-game
+
+The `/add-game` skill in the main session calls you to design or refine games, then files and deploys them itself. When a prompt gives you an output path, write the game(s) there as JSON in the exact `data/games.js` schema and don't edit `data/` yourself. Categories and allowed values are in `data/taxonomy.js`; filing rules are in `docs/site-structure.md`.
+
 ### Lesson plan format
 
 Modeled on Slime Mold's lessons: a theme, an ordered list of games (linked by name/slug), round structure (e.g., 3-min round, 1-min rest, switch roles; beginners 3 min, intermediate 5, advanced longer), and a closing **less-constrained or live round** (e.g., MMA sparring at the appropriate contact level). Include: theme/problem, prerequisites, games in sequence with why each follows the last, which games require knees/elbows (so those players can skip), feedback time, and a variability note.
