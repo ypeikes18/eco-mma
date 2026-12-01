@@ -221,6 +221,10 @@ window.ECO_LESSONS = [
         "why": "The lead leg becomes a target. Base and checking come first."
       },
       {
+        "slug": "lift-or-pay",
+        "why": "Now the leg kick has to be checked, and feints punish a defender who lifts at everything."
+      },
+      {
         "slug": "open-and-closed",
         "why": "Change the stance relationship so the lead foot battle and the rear kick show up."
       },

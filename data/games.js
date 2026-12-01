@@ -925,6 +925,86 @@ window.ECO_GAMES = [
     "continuous": true
   },
   {
+    "slug": "lift-or-pay",
+    "name": "Lift or Pay",
+    "discipline": "striking",
+    "level": "foundation",
+    "core": [
+      "kicks",
+      "block",
+      "straight"
+    ],
+    "weapons": [
+      "kicks",
+      "punches"
+    ],
+    "tags": [
+      "checking kicks",
+      "low kicks",
+      "set-ups",
+      "feints",
+      "asymmetric"
+    ],
+    "skills": [
+      "def-kick-check",
+      "kick-round",
+      "reading"
+    ],
+    "alsoTrains": [
+      "hard-to-read",
+      "feints",
+      "combo-flow",
+      "counter",
+      "base-posture",
+      "force-regulation"
+    ],
+    "setup": "Kicking range. Shin guards on both players. A kicks, B checks. Rounds of 2 minutes, then switch roles.",
+    "problem": "A wants to land round kicks on the thigh. B wants to check them and fire back. B only scores the check if it's a real kick, and gets punished for lifting the leg at a fake.",
+    "a": {
+      "task": "Land round kicks on B's thighs. Use punches and feints to set them up, and to catch B lifting the leg for nothing.",
+      "constraints": "Round kicks to the thigh at about 30% power. Straight punches to the body as set-ups.",
+      "win": "Clean kick to the thigh, best of all straight after a punch."
+    },
+    "b": {
+      "task": "Check the real kicks with the shin, then return to the body. Jab to the body whenever you like to keep A honest.",
+      "constraints": "Check with the shin, not the point of the knee, and don't drive into the kick. Straight punches to the body only.",
+      "win": "Check followed by a return to the body before A has reset."
+    },
+    "rules": [
+      "Round kicks to the inside or outside thigh only. Never the knee joint. No calf kicks in the base game.",
+      "Kicks at about 30% power. Shin guards on both players.",
+      "Checks meet the kick with the shin. Don't stomp or drive the knee into it.",
+      "Punches are straight punches to the chest or belly.",
+      "No head contact.",
+      "Switch roles every round."
+    ],
+    "scoring": "A: clean thigh kick = 1, kick straight after a punch = 2, punch to the body while B is on one leg with no kick coming = 2. B: jab to the body = 1, check = 1, check then a return to the body before A has both feet down = 2.",
+    "reset": "Play through every point. If players drift out of kicking range, step back in.",
+    "kneesElbows": {
+      "status": "none"
+    },
+    "headContact": null,
+    "mmaLink": "In MMA every check puts you on one leg in front of someone who might shoot, and lifting at every feint makes you easy to take down. Progress by letting A touch both of B's hips for 2 whenever B is on one leg, so B learns to check and land balanced, or to step out instead.",
+    "variations": [
+      "Harder: A may shoot. A two-hand hip touch while B is on one leg scores 2. B can sprawl.",
+      "Harder: add calf kicks, for experienced players with good shin guards only.",
+      "Harder: both players kick and check. Play it with both roles at once.",
+      "Easier: no feints and no punishing for lifting. B just learns to see the kick and lift in time.",
+      "Easier: B checks only, no returns, for the first round.",
+      "Layer on Make 'Em Bite so A gets more from feints."
+    ],
+    "coachNotes": "B has to learn what a real kick looks like early, not just how to lift a leg, and A has to learn to hide the kick and to throw it when B's weight is on the leg. Kicks that come off a punch, or as B steps in to jab, are much harder to check, and the scoring pays A for finding that. Don't teach the check or where to put weight. Keep power low: a checked kick at full power hurts both players and stops the learning. Ask B 'what told you the real one was coming?' and A 'when could B not lift in time?'",
+    "keyBehaviours": [
+      "B lifts only for real kicks and stays on both feet for feints",
+      "B fires back straight off the check",
+      "A kicks off a punch rather than from a standstill",
+      "A kicks as B steps in or jabs",
+      "A feints a kick and punches as the leg lifts",
+      "Both players regain stance quickly after a kick or a check"
+    ],
+    "continuous": true
+  },
+  {
     "slug": "make-em-bite",
     "name": "Make 'Em Bite",
     "discipline": "striking",
