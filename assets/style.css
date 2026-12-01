@@ -240,6 +240,29 @@ small, .small { font-size: 0.9rem; }
 .hidden-note { color: var(--ink-soft); font-size: 0.95rem; margin-top: 1.25rem; }
 
 .lesson-list { grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr)); }
+/* Tracks */
+.track { margin: 0 0 3rem; }
+.track-head { border-top: 6px solid var(--ink); padding-top: 0.9rem; margin-bottom: 1rem; }
+.track-fundamentals .track-head { border-top-color: var(--tape); }
+.track-head h2 .n { font: 700 1rem var(--body); color: var(--ink-soft); letter-spacing: 0; }
+.track-head p { color: var(--ink-soft); }
+.track-list { counter-reset: none; }
+.lesson-card .step-n { font: 900 2.2rem/1 var(--display); color: var(--ink-soft); margin-bottom: 0.35rem; }
+.track-fundamentals .lesson-card .step-n { color: var(--tape-ink); }
+.lesson-card.lc-striking { border-left-color: var(--red); }
+.lesson-card.lc-grappling { border-left-color: var(--blue); }
+.lesson-card.lc-mma { border-left-color: var(--red); box-shadow: inset 8px 0 0 -4px var(--blue); }
+.lesson-card.lc-ground { border-left-color: var(--ink); }
+.tag-track { background: var(--tape); color: var(--tape-ink); font-weight: 700; }
+.notice-first { background: var(--paper); border-left: 8px solid var(--tape); }
+.panel-fits { border-left: 8px solid var(--tape); }
+.panel-fits .leads { font-weight: 700; }
+.tracks-home { display: grid; grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr)); gap: 1rem; margin: 1rem 0 3rem; }
+.track-card { background: var(--paper); border-radius: var(--radius-m); padding: 1.25rem 1.25rem 1rem; text-decoration: none; color: var(--ink); border-top: 6px solid var(--ink); display: flex; flex-direction: column; }
+.track-card.track-fundamentals { border-top-color: var(--tape); }
+.track-card:hover { color: var(--ink); outline: 2px solid var(--ink); }
+.track-card p { margin: 0; color: var(--ink-soft); font-size: 0.98rem; flex: 1; }
+.track-card .count { display: block; margin-top: 0.85rem; font-weight: 700; }
 .lesson-card { display: flex; flex-direction: column; background: var(--paper); border-radius: var(--radius-m); padding: 1.1rem 1.25rem; text-decoration: none; color: var(--ink); border-left: 8px solid var(--ink); height: 100%; }
 
 .skill-list { grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr)); }

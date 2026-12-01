@@ -101,6 +101,10 @@ Concrete fields beat prose. Keep one game per file so the site can render cards,
 
 Modeled on Slime Mold's lessons: a theme, an ordered list of games (linked by name/slug), round structure (e.g., 3-min round, 1-min rest, switch roles; beginners 3 min, intermediate 5, advanced longer), and a closing **less-constrained or live round** (e.g., MMA sparring at the appropriate contact level). Include: theme/problem, prerequisites, games in sequence with why each follows the last, which games require knees/elbows (so those players can skip), feedback time, and a variability note.
 
+Every lesson belongs to one of two tracks:
+- **Fundamentals** (start here): foundation games only, none needing knees or elbows, covering every phase once (striking, kicks/defense, clinch, takedowns, ground, joining the phases). Each lesson explains why it matters in a fight (`context`) and which Fight craft lessons it leads into (`leadsTo`), so beginners see where the basics go.
+- **Fight craft**: intermediate/advanced lessons that put the phases under pressure. Each lists the lessons to play first (`after`). A lesson that can't be played without knees/elbows is marked `kneesElbows: "requires"`.
+
 ### Reference style: Ecological Boxing Games draft
 
 The user has an "Ecological Boxing Games — Foundations" draft (25 games: Loops, Straights, Goofy Fencing, Sniper, Off the Wall, Make 'Em Bite, etc.). Its principles match the house style:

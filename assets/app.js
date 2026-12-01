@@ -3,6 +3,7 @@
 
   const GAMES = window.ECO_GAMES || [];
   const LESSONS = window.ECO_LESSONS || [];
+  const TRACKS = window.ECO_TRACKS || [];
   const RESOURCES = window.ECO_RESOURCES || [];
   const SKILLS = window.ECO_SKILLS || null; // { intro, groups: [{ id, name, blurb, skills: [{ id, name, problem, priority, linkOut? }] }] }
 
@@ -44,6 +45,14 @@
     secondary: GAMES.filter((g) => !g.external && !(g.skills || []).includes(id) && (g.alsoTrains || []).includes(id))
   });
   const lessonsForGame = (slug) => LESSONS.filter((l) => l.games.some((x) => x.slug === slug));
+  const lessonBySlug = (slug) => LESSONS.find((l) => l.slug === slug);
+  const trackOf = (l) => TRACKS.find((t) => t.id === l.track);
+  const inTrack = (id) => LESSONS.filter((l) => l.track === id);
+  const lessonVisible = (l) => settings.ke || l.kneesElbows !== "requires";
+  const lessonLinks = (slugs) => {
+    const ls = (slugs || []).map(lessonBySlug).filter(Boolean).map((x) => `<a href="#/lessons/${x.slug}">${esc(x.name)}</a>`);
+    return ls.length < 3 ? ls.join(" and ") : ls.slice(0, -1).join(", ") + " and " + ls[ls.length - 1];
+  };
   const ul = (arr) => `<ul>${(arr || []).map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
 
   // ── Settings ────────────────────────────────────────────
@@ -132,7 +141,7 @@
           <p class="lede">Games and lesson plans for MMA, built on the constraints-led approach. Two partners, a problem to solve, and rules that draw out the skill. No lines of drills, and no head contact unless you choose it.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#/games">Browse games</a>
-            <a class="btn" href="#/lessons">Run a lesson</a>
+            <a class="btn" href="#/lessons/${inTrack("fundamentals")[0]?.slug || ""}">Start the fundamentals</a>
           </div>
         </div>
         <article class="hero-card" aria-labelledby="hc-title">
@@ -141,6 +150,13 @@
           <div class="hc-foot"><a href="#/games/${ohf.slug}">Read the full game</a></div>
         </article>
       </section>
+
+      <h2>Two tracks</h2>
+      <div class="tracks-home">${TRACKS.map((t) => { const ls = inTrack(t.id); return `
+        <a class="track-card track-${t.id}" href="#/lessons/${ls[0].slug}">
+          <h3>${esc(t.name)}</h3><p>${esc(t.blurb)}</p>
+          <span class="count">${ls.length} lessons. Start with ${esc(ls[0].name)}</span>
+        </a>`; }).join("")}</div>
 
       <h2>Choose a lane</h2>
       <div class="lanes">${lanes}</div>
@@ -257,24 +273,41 @@
       </nav>`;
   }
 
-  function viewLessons() {
-    const groups = ORDER.map((d) => {
-      const ls = LESSONS.filter((l) => l.discipline === d);
-      if (!ls.length) return "";
-      return `<section class="lane-group"><h2>${esc(DISCIPLINES[d].name)}</h2><ul class="lesson-list">${ls.map((l) => `
-        <li><a class="lesson-card" href="#/lessons/${l.slug}">
+  function lessonCard(l, n) {
+    const ke = l.kneesElbows === "requires" ? `<span class="tag tag-ke">Needs knees and elbows</span>` : "";
+    return `<li><a class="lesson-card lc-${l.discipline}" href="#/lessons/${l.slug}">
+          <span class="step-n" aria-hidden="true">${n}</span>
           <span class="game-name">${esc(l.name)}</span><span class="game-problem">${esc(l.theme)}</span>
-          <span class="meta"><span class="tag">${esc(LEVELS[l.level])}</span><span class="tag">${l.games.length} games and a live round</span></span>
-        </a></li>`).join("")}</ul></section>`;
+          <span class="meta"><span class="tag">${esc(DISCIPLINES[l.discipline].name)}</span>${ke}<span class="tag">${l.games.length} games and a live round</span></span>
+        </a></li>`;
+  }
+
+  function viewLessons() {
+    let hidden = 0;
+    const tracks = TRACKS.map((t) => {
+      const all = inTrack(t.id);
+      const ls = all.filter(lessonVisible);
+      hidden += all.length - ls.length;
+      return `<section class="track track-${t.id}" aria-labelledby="t-${t.id}">
+        <header class="track-head"><h2 id="t-${t.id}">${esc(t.name)} <span class="n">${ls.length} lessons</span></h2><p>${esc(t.blurb)}</p></header>
+        <ol class="lesson-list track-list">${ls.map((l, i) => lessonCard(l, i + 1)).join("")}</ol></section>`;
     }).join("");
+    const loose = LESSONS.filter((l) => !trackOf(l) && lessonVisible(l));
     return `
-      <div class="page-head"><h1>Lesson plans</h1><p>Each plan strings a few games together around one theme and finishes with a freer live round. Leave time to talk between games, and rotate partners often.</p></div>
-      ${groups}`;
+      <div class="page-head"><h1>Lesson plans</h1><p>Each plan strings a few games together around one theme and finishes with a freer live round. New to this? Work through Fundamentals in order. It gives you the context the Fight craft lessons build on.</p></div>
+      ${tracks}
+      ${loose.length ? `<section class="lane-group"><h2>More lessons</h2><ul class="lesson-list">${loose.map((l, i) => lessonCard(l, i + 1)).join("")}</ul></section>` : ""}
+      ${hidden ? `<p class="hidden-note">${hidden} lesson${hidden > 1 ? "s need" : " needs"} knees and elbows and ${hidden > 1 ? "are" : "is"} hidden. <button class="linkish" type="button" data-set="ke:1">Show ${hidden > 1 ? "them" : "it"}</button></p>` : ""}`;
   }
 
   function viewLesson(slug) {
-    const l = LESSONS.find((x) => x.slug === slug);
+    const l = lessonBySlug(slug);
     if (!l) return viewNotFound();
+    const t = trackOf(l);
+    const list = t ? inTrack(t.id).filter((x) => x === l || lessonVisible(x)) : [];
+    const i = list.indexOf(l);
+    const prev = i > 0 ? list[i - 1] : null;
+    const next = i >= 0 ? list[i + 1] : null;
     const steps = l.games.map((s) => {
       const g = bySlug(s.slug);
       if (!g) return "";
@@ -284,14 +317,25 @@
       return `<li class="${!visible(g) ? "is-skipped" : ""}"><h3><a href="#/games/${g.slug}">${esc(g.name)}</a></h3><p>${esc(s.why)}</p>${note}
         <details class="peek"><summary>Show the rules</summary><p class="peek-problem">${esc(g.problem)}</p>${cornerBlock(g, "h4")}</details></li>`;
     }).join("");
+
+    const fits = l.context || (l.leadsTo || []).length ? `<section class="panel panel-fits"><h2>Where this fits</h2>${l.context ? `<p>${esc(l.context)}</p>` : ""}${(l.leadsTo || []).length ? `<p class="leads">Leads to ${lessonLinks(l.leadsTo)} in Fight craft.</p>` : ""}</section>` : "";
+    const first = (l.after || []).length ? `<div class="notice notice-first"><strong>Play these first</strong><p>${lessonLinks(l.after)}.</p></div>` : "";
+    const keNote = l.kneesElbows === "requires" ? `<div class="notice notice-skip"><strong>Needs knees and elbows</strong><p>Every game here uses them. If you don't train them, skip this lesson.</p></div>` : "";
+
     return `
       <p class="crumbs"><a href="#/lessons">All lesson plans</a></p>
       <header class="game-head"><h1>${esc(l.name)}</h1><p class="problem">${esc(l.theme)}</p>
-        <div class="meta"><span class="tag">${esc(DISCIPLINES[l.discipline].name)}</span><span class="tag">${esc(LEVELS[l.level])}</span></div></header>
+        <div class="meta">${t ? `<span class="tag tag-track">${esc(t.name)}, lesson ${inTrack(t.id).indexOf(l) + 1} of ${inTrack(t.id).length}</span>` : ""}<span class="tag">${esc(DISCIPLINES[l.discipline].name)}</span><span class="tag">${esc(LEVELS[l.level])}</span></div></header>
+      ${keNote}${first}
       <div class="notice notice-safe"><strong>Rounds</strong><p>${esc(l.rounds)} Every game is played without head contact.</p></div>
+      ${fits}
       <ol class="sequence">${steps}<li class="live"><h3>Live round</h3><p>${esc(l.live)}</p></li></ol>
       <section class="panel"><h2>Talk it through</h2><p>${esc(l.feedback)}</p></section>
-      <button class="btn btn-small print-btn" type="button" data-print>Print this lesson</button>`;
+      <button class="btn btn-small print-btn" type="button" data-print>Print this lesson</button>
+      ${t ? `<nav class="pager" aria-label="${esc(t.name)} lessons">
+        ${prev ? `<a class="pager-prev" href="#/lessons/${prev.slug}"><small>Previous in ${esc(t.name)}</small>${esc(prev.name)}</a>` : "<span></span>"}
+        ${next ? `<a class="pager-next" href="#/lessons/${next.slug}"><small>Next in ${esc(t.name)}</small>${esc(next.name)}</a>` : (t.id === "fundamentals" && TRACKS[1] ? `<a class="pager-next" href="#/lessons/${inTrack(TRACKS[1].id)[0].slug}"><small>Fundamentals done. Start ${esc(TRACKS[1].name)}</small>${esc(inTrack(TRACKS[1].id)[0].name)}</a>` : "<span></span>")}
+      </nav>` : ""}`;
   }
 
   function viewSkills() {
