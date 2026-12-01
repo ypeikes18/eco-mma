@@ -69,7 +69,7 @@ If this change added anything new to how the site is organized (a track, a lane,
 
 ## 5. Look at it
 
-If the local server isn't running, start it in the background: `python3 -m http.server 4321 --bind 127.0.0.1`. With the Playwright tools, open the new game page and each lesson you changed at 390px and 1440px wide. Check for: no horizontal overflow, no "undefined" in the text, the game appearing under "Used in" and in the lesson. Bump `?v=` in `index.html` only if you changed `assets/` or `data/taxonomy.js`.
+If the local server isn't running, start it in the background: `python3 -m http.server 4321 --bind 127.0.0.1`. With the Playwright tools, open the new game page and each lesson you changed at 390px and 1440px wide. Check for: no horizontal overflow, no "undefined" in the text, the game appearing under "Used in" and in the lesson. Bump `?v=` in `index.html` only if you changed `assets/` or `data/taxonomy.js`. The local Python server lets the browser cache `data/*.js`, so a new game can show "Page not found" locally: first run `fetch('data/games.js', {cache: 'reload'})` (and the same for `data/lessons.js`) in the page, then reload. Vercel revalidates on every load, so the live site isn't affected.
 
 ## 6. Ship it
 

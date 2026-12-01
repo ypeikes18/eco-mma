@@ -25,6 +25,10 @@ window.ECO_LESSONS = [
         "why": "Combine them. Now each player has a trade-off to manage."
       },
       {
+        "slug": "cross-shoulder-tags",
+        "why": "Each hand can only score on one shoulder, so the rear hand has to turn through, and set-ups pay double."
+      },
+      {
         "slug": "straights-and-teeps",
         "why": "Extend the straight line to the legs so range starts to look like MMA."
       }
@@ -51,8 +55,12 @@ window.ECO_LESSONS = [
         "why": "Get kicking inside a live exchange."
       },
       {
+        "slug": "loosy-goosey",
+        "why": "Take the hands away so the feet and body do all the defending."
+      },
+      {
         "slug": "evade-block-redirect",
-        "why": "Make defense the main task."
+        "why": "Now the hands are back. Mix evading, blocking and redirecting."
       },
       {
         "slug": "stop-sign",

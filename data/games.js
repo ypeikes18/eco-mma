@@ -774,6 +774,157 @@ window.ECO_GAMES = [
     ]
   },
   {
+    "slug": "loosy-goosey",
+    "name": "Loosy Goosey",
+    "discipline": "striking",
+    "level": "foundation",
+    "core": [
+      "evade",
+      "straight",
+      "looping"
+    ],
+    "weapons": [
+      "punches"
+    ],
+    "tags": [
+      "evasion",
+      "hands low",
+      "fades and pulls",
+      "playful"
+    ],
+    "attribution": "Adapted from the Ecological Boxing Games foundations draft.",
+    "skills": [
+      "def-evade",
+      "range",
+      "rhythm-timing"
+    ],
+    "alsoTrains": [
+      "hard-to-read",
+      "reading",
+      "angles",
+      "base-posture",
+      "force-regulation"
+    ],
+    "setup": "A loose, playful range, just outside where a step and a punch would land. Both players keep their hands low, around the waist. Rounds of 2 minutes. It works well at the end of a class.",
+    "problem": "With no guard to hide behind, land a clean hit on your partner's upper body and make them miss with your feet and body.",
+    "a": {
+      "task": "Land clean hits on B's shoulders, chest or flanks while staying hard to hit.",
+      "constraints": "Hands start low and go back low after every strike. Defend with footwork, fades, pulls and turns, not your arms.",
+      "win": "Clean hit to the upper body."
+    },
+    "b": {
+      "task": "Same as A.",
+      "constraints": "Same as A.",
+      "win": "Same as A."
+    },
+    "rules": [
+      "Hands stay low and loose, around the waist, between strikes.",
+      "Targets: shoulders, chest and flanks. No head contact.",
+      "No blocking or parrying. Get out of the way instead.",
+      "Any punch, including quick whips with the back of the hand.",
+      "Light touches only."
+    ],
+    "scoring": "One point per clean hit to the upper body. Grazes don't count.",
+    "reset": "Play through every point.",
+    "kneesElbows": {
+      "status": "none"
+    },
+    "headContact": "Advanced: with headgear, allow open-hand touches to the forehead at touch contact only, so slips and pulls start to include the head. Keep the hands-low rule.",
+    "mmaLink": "This isn't teaching anyone to fight with their hands down. It's a range and evasion problem. In MMA the hands often sit lower than in boxing, to hand fight, frame and catch kicks, so the feet and body have to do more of the defending. Progress by letting either player touch both of the other's hips for 2, so the evasive, upright posture has to stay ready for a level change.",
+    "variations": [
+      "Harder: make them miss, make them pay. A hit straight after your partner misses scores 2.",
+      "Harder: add teeps and round kicks to the body at touch contact. Evade them with the feet.",
+      "Harder: takedown threat. A two-hand hip touch scores 2, so you can't fade away by leaning back on your heels.",
+      "Easier: one player only evades for 30 seconds while the other hunts, then swap.",
+      "Layer on Make 'Em Bite so players feint to draw a reaction before they hit."
+    ],
+    "coachNotes": "The low hands take away the easy answer, the block, so players have to solve the problem with range, timing and movement. Keep it light and playful. Laughing is fine. Don't coach the fades or the footwork. Watch players start to move with their partner instead of just away. This also works as a lead-in to head-movement games.",
+    "keyBehaviours": [
+      "Loose, relaxed movement",
+      "Fades, pulls and turns to make the hit miss",
+      "Small foot repositions rather than big retreats",
+      "Moving in time with the partner",
+      "Quick, sniping hits from low hands",
+      "Hitting as the partner comes in or misses"
+    ],
+    "continuous": true
+  },
+  {
+    "slug": "cross-shoulder-tags",
+    "name": "Cross-Shoulder Tags",
+    "discipline": "striking",
+    "level": "foundation",
+    "core": [
+      "straight",
+      "looping",
+      "block"
+    ],
+    "weapons": [
+      "punches"
+    ],
+    "tags": [
+      "rotation",
+      "set-ups",
+      "combinations",
+      "stance relationship"
+    ],
+    "attribution": "Adapted from the Ecological Boxing Games foundations draft.",
+    "skills": [
+      "strike-straight",
+      "combo-flow",
+      "base-posture"
+    ],
+    "alsoTrains": [
+      "def-block",
+      "def-evade",
+      "range",
+      "strike-looping",
+      "feints"
+    ],
+    "setup": "Neutral range. Both players in the same stance, or square 50/50. Rounds of 2–3 minutes.",
+    "problem": "Your lead hand can only score on the opponent's lead shoulder and your rear hand on their rear shoulder. Turn through your shots, and set them up, to reach the shoulder you need.",
+    "a": {
+      "task": "Tag B's lead shoulder with your lead hand and B's rear shoulder with your rear hand.",
+      "constraints": "Shoulder tags only score with the matching hand. Body shots are allowed as set-ups.",
+      "win": "Clean tag on the matching shoulder, best of all straight after another strike."
+    },
+    "b": {
+      "task": "Same as A.",
+      "constraints": "Same as A.",
+      "win": "Same as A."
+    },
+    "rules": [
+      "Lead hand scores on the opponent's lead shoulder. Rear hand scores on the opponent's rear shoulder.",
+      "Punches to the chest, belly or flanks are allowed but don't score. They're for setting up.",
+      "Box live and unscripted inside the rule.",
+      "No head contact.",
+      "Light contact."
+    ],
+    "scoring": "Matching-shoulder tag = 1. A matching-shoulder tag straight after another strike in the same combination (landed or blocked) = 2.",
+    "reset": "Play through every point.",
+    "kneesElbows": {
+      "status": "none"
+    },
+    "headContact": null,
+    "mmaLink": "The turn of the trunk that gets the rear hand across to the far shoulder is the same turn that powers the round kick, and it has to happen without overcommitting in front of a wrestler. Progress by adding a round kick to the thigh off the same turn, then a takedown threat: a two-hand hip touch scores 2 on anyone who spins themselves off balance.",
+    "variations": [
+      "Change the stance relationship: one player southpaw. Ask what changed about which shoulder was easy to reach.",
+      "Harder: only the 2-point tags count, so every score has to be set up.",
+      "Harder: add a round kick to the thigh, worth 1, thrown off the same rotation as the rear hand.",
+      "Harder: takedown threat. A two-hand hip touch scores 2.",
+      "Easier: lead hand only for one round, then rear hand only."
+    ],
+    "coachNotes": "The rear shoulder sits across the body, so the arm alone can't reach it. Players have to turn through the shot. The 2-point combination rewards making the guard move first: a touch on one side often turns the shoulder you want towards you. Defending one shoulder by turning it away exposes the other, which is exactly the problem. Don't explain rotation mechanics. Ask 'what made the far shoulder easy to reach?'",
+    "keyBehaviours": [
+      "Turning through the rear hand instead of reaching with the arm",
+      "Body shots or the other hand used to move the guard",
+      "Balance and stance kept after turning",
+      "Shoulders turned away to defend, and the other side covered",
+      "Range adjusted to reach each shoulder"
+    ],
+    "continuous": true
+  },
+  {
     "slug": "make-em-bite",
     "name": "Make 'Em Bite",
     "discipline": "striking",
