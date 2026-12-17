@@ -75,12 +75,38 @@
   }
 
   // ── Shared pieces ───────────────────────────────────────
+  // Optional game video: a YouTube URL string, or { url, caption }. Returns null if it isn't a YouTube link.
+  function youtube(v) {
+    const url = typeof v === "string" ? v : v?.url;
+    if (!url) return null;
+    let u;
+    try { u = new URL(url); } catch { return null; }
+    const host = u.hostname.replace(/^(www|m)\./, "");
+    let id = null;
+    if (host === "youtu.be") id = u.pathname.slice(1);
+    else if (host === "youtube.com" || host === "youtube-nocookie.com") id = u.searchParams.get("v") || (u.pathname.match(/^\/(?:embed|shorts|live)\/([^/]+)/) || [])[1];
+    if (!id || !/^[\w-]{11}$/.test(id)) return null;
+    const t = u.searchParams.get("t") || u.searchParams.get("start") || "";
+    const m = t.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s?)?$/);
+    const start = m ? (+(m[1] || 0)) * 3600 + (+(m[2] || 0)) * 60 + (+(m[3] || 0)) : 0;
+    return { id, start, caption: typeof v === "object" ? v.caption || "" : "", watch: `https://www.youtube.com/watch?v=${id}${start ? `&t=${start}s` : ""}` };
+  }
+  function videoBlock(g) {
+    const v = youtube(g.video);
+    if (!v) return "";
+    return `<section class="panel panel-video"><h2>Watch it</h2>
+      <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/${v.id}${v.start ? `?start=${v.start}` : ""}" title="${esc(g.name)} video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      ${v.caption ? `<p class="small">${esc(v.caption)}</p>` : ""}
+      <p class="small video-link"><a href="${v.watch}" target="_blank" rel="noopener">Open on YouTube</a></p></section>`;
+  }
+
   function tagsFor(g, { withCore = false, lane = true } = {}) {
     const t = [];
     if (g.external) t.push(`<span class="tag tag-ext">Opens Slime Mold Grappling</span>`);
     else if (lane) t.push(`<span class="tag">${esc(DISCIPLINES[g.discipline]?.name)}</span>`);
     if (g.layer) t.push(`<span class="tag tag-layer">Layer</span>`);
     if (g.continuous) t.push(`<span class="tag tag-cont">Continuous</span>`);
+    if (youtube(g.video)) t.push(`<span class="tag tag-video">Video</span>`);
     if (g.level && !g.external) t.push(`<span class="tag">${esc(LEVELS[g.level])}</span>`);
     if (needsKE(g)) t.push(`<span class="tag tag-ke">Needs ${keWord(g)}</span>`);
     else if (g.kneesElbows?.status === "variant") t.push(`<span class="tag tag-variant">Works without knees and elbows</span>`);
@@ -236,6 +262,7 @@
       ${keNotice}
       <div class="game-grid">
         <div class="game-main">
+          ${videoBlock(g)}
           <section class="panel"><h2>Setup</h2><p>${esc(g.setup)}</p></section>
           ${cornerBlock(g)}
           <section class="panel"><h2>Rules</h2>${ul(g.rules)}</section>

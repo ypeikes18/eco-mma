@@ -2,6 +2,7 @@
 // Safety fields:
 //   No head contact anywhere: rules say "No head contact." and there is no head-contact version.
 //   kneesElbows.status: none | variant (note gives a version without knees/elbows) | requires (players who skip them should skip the game)
+// video (optional): a YouTube URL (watch, youtu.be, shorts; a t= start time is kept), or { "url": ..., "caption": ... }. Shown as an embed at the top of the game page.
 // skills / alsoTrains: skill ids from data/skills.js (main focus / secondary). layer: true = rules added on top of another game. continuous: true = play goes on through points.
 window.ECO_GAMES = [
   {

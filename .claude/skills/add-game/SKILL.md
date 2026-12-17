@@ -23,6 +23,7 @@ Before anything else:
 | An existing game plus a change or complaint | Ask `cla-coach` to **refine** it. |
 | A fully written game (all the fields, or a doc to convert) | Convert it to the schema yourself. Ask `cla-coach` to review it only if it breaks a site rule (any head contact, no problem for player B, rounds under 2 minutes) or the user asked for feedback. |
 | Something only about filing ("put X in Fundamentals") | No coach. Go to step 3. |
+| A video for a game ("add this YouTube link to Loosy Goosey") | No coach. Set the game's `video` to the URL (or `{ "url", "caption" }` if they describe it), run the check, then steps 5–7. |
 
 If you can't tell whether the user wants their game used word for word or improved, ask one short question. Otherwise don't ask; choose and say what you chose.
 

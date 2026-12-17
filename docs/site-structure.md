@@ -33,6 +33,7 @@ Flags and kinds:
 
 - **Layer** (`layer: true`): extra rules added on top of another game. Layers don't need to be in a lesson, but a lesson should mention them.
 - **Continuous** (`continuous: true`): play goes on through points; `reset` describes what happens after a point.
+- **Video** (`video`, optional): a YouTube URL, or `{ "url": ..., "caption": ... }`. The game page embeds it (privacy-enhanced youtube-nocookie player, lazy-loaded) above the setup, and game cards get a "Video" tag. A `t=` start time in the URL is kept. The check rejects anything that isn't a YouTube link.
 - **External** (`external: URL`): a link card (only the BJJ → Slime Mold card).
 
 Safety fields (every game):

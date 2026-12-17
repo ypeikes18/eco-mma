@@ -48,6 +48,14 @@ GAMES.forEach((g, i) => {
   const headLines = [g.setup, g.scoring, ...(g.rules || []), ...(g.variations || []), g.a?.task, g.b?.task].filter(isStr);
   if (headLines.some((t) => /\b(to|touch(es)?|tap(s)?|hit(s)?|on) the (head|face|forehead)\b/i.test(t) && !/\b(no|never|not)\b/i.test(t))) warn(`${id}: text may describe head contact; the site has none`);
 
+  // Optional video: a YouTube URL, or { url, caption }
+  if ("video" in g) {
+    const v = g.video, url = typeof v === "string" ? v : v?.url;
+    const ok = isStr(url) && /^https:\/\/(www\.|m\.)?(youtube\.com\/(watch\?(.*&)?v=|shorts\/|embed\/|live\/)|youtu\.be\/)[\w-]{11}/.test(url);
+    if (!ok) err(`${id}: video must be a YouTube link (youtube.com/watch?v=…, youtu.be/…, /shorts/…), or { url, caption }`);
+    if (v && typeof v === "object" && "caption" in v && !isStr(v.caption)) err(`${id}: video.caption must be text`);
+  }
+
   // Skills
   if (!(g.skills || []).length) warn(`${id}: no main-focus skills`);
   for (const s of [...(g.skills || []), ...(g.alsoTrains || [])]) if (!skillIds.has(s)) err(`${id}: unknown skill id "${s}"`);
