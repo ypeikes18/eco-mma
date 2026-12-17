@@ -317,6 +317,14 @@ small, .small { font-size: 0.9rem; }
 .pager a { display: block; padding: 0.7rem 0; font: 800 1.4rem/1.1 var(--display); text-decoration: none; }
 .pager small { display: block; font: 700 0.85rem var(--body); color: var(--ink-soft); margin-bottom: 0.2rem; }
 .pager-next { text-align: right; }
+.lesson-next { margin-top: 2rem; border-top: 2px solid var(--line); padding-top: 1.25rem; }
+.next-label { font-weight: 700; color: var(--ink-soft); margin: 0 0 0.5rem; }
+.next-btn { display: block; background: var(--ink); color: #fff; text-decoration: none; border-radius: var(--radius-m); padding: 1rem 1.25rem; border-left: 8px solid var(--tape); }
+.next-btn:hover, .next-btn:focus-visible { background: var(--red); color: #fff; }
+.next-btn .next-name { display: block; font: 800 1.9rem/1.05 var(--display); }
+.next-btn .next-theme { display: block; margin-top: 0.35rem; color: #d7dce4; font-size: 0.98rem; }
+.next-btn:hover .next-theme { color: #fff; }
+.next-more { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; margin: 0.9rem 0 0; font-weight: 700; }
 
 /* ── Lessons ──────────────────────────── */
 .sequence { list-style: none; counter-reset: step; padding: 0; margin: 0 0 1.25rem; }
@@ -366,7 +374,7 @@ small, .small { font-size: 0.9rem; }
 @media print {
   @page { margin: 1.5cm; }
   body { background: #fff; font-size: 11pt; }
-  .site-header, .site-footer, .skip, .pager, .print-btn, .panel-video, .crumbs, .linkish, .peek summary { display: none !important; }
+  .site-header, .site-footer, .skip, .pager, .lesson-next, .print-btn, .panel-video, .crumbs, .linkish, .peek summary { display: none !important; }
   main { max-width: none; padding: 0; }
   .panel, .notice, .corners, .sequence > li { break-inside: avoid; border: 1px solid #999; }
   .panel-ink { background: #fff; color: #000; }

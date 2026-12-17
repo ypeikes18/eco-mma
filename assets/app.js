@@ -328,6 +328,26 @@
       ${others.length ? `<p class="other-tracks">Other tracks: ${others.map((x) => `<a href="#/tracks/${x.id}">${esc(x.name)}</a>`).join(", ")}.</p>` : ""}`;
   }
 
+  // The "what next" block at the end of a lesson in a track
+  function lessonNext(l, t, prev, next) {
+    const pos = inTrack(t.id).indexOf(l) + 1, total = inTrack(t.id).length;
+    let body;
+    if (next) {
+      body = `<p class="next-label">Next lesson in ${esc(t.name)}</p>
+        <a class="next-btn" href="#/lessons/${next.slug}"><span class="next-name">${esc(next.name)}</span><span class="next-theme">${esc(next.theme)}</span></a>`;
+    } else {
+      const nt = TRACKS.slice(TRACKS.indexOf(t) + 1).find((x) => inTrack(x.id).some(lessonVisible));
+      const first = nt && inTrack(nt.id).find(lessonVisible);
+      body = `<p class="next-label">That's the end of ${esc(t.name)}.${nt ? ` Next track: ${esc(nt.name)}` : " Well done."}</p>
+        ${first ? `<a class="next-btn" href="#/lessons/${first.slug}"><span class="next-name">${esc(first.name)}</span><span class="next-theme">First lesson in ${esc(nt.name)}. ${esc(first.theme)}</span></a>`
+          : `<a class="next-btn" href="#/lessons"><span class="next-name">Back to all tracks</span><span class="next-theme">Pick a track to revisit, or replay any lesson with new partners.</span></a>`}`;
+    }
+    return `<nav class="lesson-next" aria-label="${esc(t.name)} lessons">
+        ${body}
+        <p class="next-more">${prev ? `<a href="#/lessons/${prev.slug}">Previous: ${esc(prev.name)}</a>` : ""}<a href="#/tracks/${t.id}">${esc(t.name)}: lesson ${pos} of ${total}</a></p>
+      </nav>`;
+  }
+
   function viewLesson(slug) {
     const l = lessonBySlug(slug);
     if (!l) return viewNotFound();
@@ -360,10 +380,7 @@
       <ol class="sequence">${steps}<li class="live"><h3>Live round</h3><p>${esc(l.live)}</p></li></ol>
       <section class="panel"><h2>Talk it through</h2><p>${esc(l.feedback)}</p></section>
       <button class="btn btn-small print-btn" type="button" data-print>Print this lesson</button>
-      ${t ? `<nav class="pager" aria-label="${esc(t.name)} lessons">
-        ${prev ? `<a class="pager-prev" href="#/lessons/${prev.slug}"><small>Previous in ${esc(t.name)}</small>${esc(prev.name)}</a>` : "<span></span>"}
-        ${next ? `<a class="pager-next" href="#/lessons/${next.slug}"><small>Next in ${esc(t.name)}</small>${esc(next.name)}</a>` : (t.id === "fundamentals" && TRACKS[1] ? `<a class="pager-next" href="#/lessons/${inTrack(TRACKS[1].id)[0].slug}"><small>Fundamentals done. Start ${esc(TRACKS[1].name)}</small>${esc(inTrack(TRACKS[1].id)[0].name)}</a>` : "<span></span>")}
-      </nav>` : ""}`;
+      ${t ? lessonNext(l, t, prev, next) : ""}`;
   }
 
   function viewSkills() {
