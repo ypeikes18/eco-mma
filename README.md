@@ -11,6 +11,8 @@ python3 -m http.server 4321
 # open http://localhost:4321
 ```
 
+Live at https://ypeikes18.github.io/eco-mma/ (GitHub Pages, built from the root of `main`: pushing to `main` deploys). Bump the `?v=` in `index.html` on any changed file in `assets/` or `data/` so browsers don't mix cached and new files.
+
 ## Add content
 
 The easy way: in Claude Code, run `/add-game` with an idea or a finished game. It gets the `cla-coach` agent to design or refine the game, files it in a lesson track, runs the checks and deploys.

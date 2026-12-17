@@ -69,15 +69,16 @@ If this change added anything new to how the site is organized (a track, a lane,
 
 ## 5. Look at it
 
-If the local server isn't running, start it in the background: `python3 -m http.server 4321 --bind 127.0.0.1`. With the Playwright tools, open the new game page and each lesson you changed at 390px and 1440px wide. Check for: no horizontal overflow, no "undefined" in the text, the game appearing under "Used in" and in the lesson. Bump `?v=` in `index.html` only if you changed `assets/` or `data/taxonomy.js`. The local Python server lets the browser cache `data/*.js`, so a new game can show "Page not found" locally: first run `fetch('data/games.js', {cache: 'reload'})` (and the same for `data/lessons.js`) in the page, then reload. Vercel revalidates on every load, so the live site isn't affected.
+If the local server isn't running, start it in the background: `python3 -m http.server 4321 --bind 127.0.0.1`. With the Playwright tools, open the new game page and each lesson you changed at 390px and 1440px wide. Check for: no horizontal overflow, no "undefined" in the text, the game appearing under "Used in" and in the lesson. Bump the `?v=` in `index.html` on every file you changed in `assets/` or `data/` (GitHub Pages lets browsers cache files for 10 minutes, and an old `games.js` with a new `lessons.js` breaks lesson pages). The local Python server lets the browser cache `data/*.js`, so a new game can show "Page not found" locally: first run `fetch('data/games.js', {cache: 'reload'})` (and the same for `data/lessons.js`) in the page, then reload. The `?v=` bump keeps the live site from mixing old and new files.
 
 ## 6. Ship it
 
 The user set this skill up to deploy, so deploy unless they said not to this time:
 
 1. `git add` the changed files and commit with a message naming the games and where they were filed.
-2. `git push origin main`.
-3. `vercel --prod --yes`, then confirm with `vercel inspect <url>` that it's Ready and that `https://eco-mma.vercel.app/data/games.js` contains the new slug.
+2. `git push origin main`. The site is on GitHub Pages, built from the root of `main`, so the push is the deploy.
+3. Wait for the build: `gh api repos/ypeikes18/eco-mma/pages/builds/latest --jq '{status,commit}'` until `status` is `built` and `commit` is the one you pushed (usually under a minute; `errored` means stop and report).
+4. Confirm the live file has the new slug, skipping caches: `curl -s "https://ypeikes18.github.io/eco-mma/data/games.js?nocache=$(date +%s)" | grep -c '"<slug>"'`.
 
 If anything fails, stop and report it with the output; don't claim it's live.
 
@@ -88,4 +89,4 @@ Tell the user, briefly:
 - each game: name, lane, level, one line on the problem;
 - where it's filed (track → lesson, position), and any lesson you created or changed;
 - anything the coach wasn't sure about, or that you changed in its draft;
-- the live link: `https://eco-mma.vercel.app/#/games/<slug>`.
+- the live link: `https://ypeikes18.github.io/eco-mma/#/games/<slug>`.
