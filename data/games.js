@@ -1927,6 +1927,86 @@ window.ECO_GAMES = [
     ]
   },
   {
+    "slug": "lock-it-up",
+    "name": "Lock It Up",
+    "discipline": "grappling",
+    "level": "foundation",
+    "core": [
+      "clinch",
+      "takedowns"
+    ],
+    "weapons": [
+      "clinch",
+      "takedowns"
+    ],
+    "tags": [
+      "bodylock",
+      "rear bodylock",
+      "hip position",
+      "ties",
+      "no finishes"
+    ],
+    "skills": [
+      "td-bodylock",
+      "clinch-underhooks",
+      "tdd-hips",
+      "tdd-frames"
+    ],
+    "alsoTrains": [
+      "hand-fight",
+      "clinch-inside-position",
+      "clinch-overhook",
+      "clinch-posture",
+      "chain-wrestling"
+    ],
+    "setup": "Standing in open space, on mats. Start each exchange from a tie: A picks one of collar tie, wrist control, two-on-one or one underhook. Use a different start each time. Switch roles every round.",
+    "problem": "A wants to lock both hands around B's body with hips in close. B wants to keep the hips away and get back to space.",
+    "a": {
+      "task": "Get to B's body and lock your hands, front or rear, with your hips against B's.",
+      "constraints": "No takedowns, trips or lifts. You don't need to finish. The lock is the point.",
+      "win": "Hands locked around B's body and your hips touching B's, held for 2 seconds."
+    },
+    "b": {
+      "task": "Keep your hips out of reach. Frame, whizzer, pummel or turn to face, then break back to space.",
+      "constraints": "No takedowns, trips or lifts. Don't lock your own hands around A.",
+      "win": "Free at arm's length and facing A, or A's lock broken before it's held for 2 seconds."
+    },
+    "rules": [
+      "No takedowns, no trips, no lifts, no slams. Nobody goes to the mat.",
+      "No strikes.",
+      "The lock goes around the body, below the armpits. One of B's arms may be trapped inside it. Never lock around the neck.",
+      "Lock and hold. Don't crush the ribs.",
+      "Hips in means A's hip touches B's hip or thigh. If there's a gap, it's not a score yet.",
+      "Play is continuous. After A scores, A opens the hands, both step back to a new tie and go again straight away. No clock stop.",
+      "If B breaks to arm's length, B scores and both step back in to a new tie.",
+      "Rounds of 2 to 3 minutes, 1 minute rest. Switch roles each round."
+    ],
+    "scoring": "A: front bodylock with hips in, held 2 seconds = 1. Rear bodylock with hips in, held 2 seconds = 2. B: break back to arm's length, facing A = 1. Break A's locked hands before the 2 seconds = 1.",
+    "reset": "After every score, step back to a new tie. Change the starting tie each time.",
+    "continuous": true,
+    "kneesElbows": {
+      "status": "none"
+    },
+    "mmaLink": "In MMA the bodylock is one of the safer ways to get someone down: your head is tucked, not out in front for a guillotine, and you're not shooting from range into strikes. Getting the lock with hips in is the hard part. Finish it later in Bodylock Battle, then on the fence in Finish on the Fence.",
+    "variations": [
+      "Easier: B plays at half resistance, or A starts with both underhooks.",
+      "Easier: A scores for hands locked with any hip contact. No hold time.",
+      "Harder: both players can attack. First to lock with hips in scores. Defend first, then attack.",
+      "Harder: play with B's back near the wall.",
+      "Harder: once locked, A scores 1 more for making B step or hop. Still no finishes.",
+      "Harder: start at striking range with light touches to the body. No head contact. A has to get to a tie first (see Strike to Clinch)."
+    ],
+    "coachNotes": "Don't show the bodylock. The hips-in rule does the coaching: A soon finds that locking hands with the hips far away doesn't score, and that going behind is worth more. B learns hips back, frames and the whizzer because those deny the score. Changing the starting tie each time stops A repeating one entry. Ask A: 'What did B do just before you got to the body?' Ask B: 'When did your hips get caught?' Pair by size.",
+    "keyBehaviours": [
+      "Using the tie to move B's head or arm before going to the body",
+      "Stepping the hips in before locking the hands",
+      "Circling behind when B squares up or overcommits",
+      "B sinking the hips back and framing on the hips or biceps",
+      "B whizzering and turning to face before the lock closes",
+      "Re-pummeling to a new underhook after a failed entry"
+    ]
+  },
+  {
     "slug": "bodylock-battle",
     "name": "Bodylock Battle",
     "discipline": "grappling",
@@ -3693,6 +3773,6 @@ window.ECO_GAMES = [
     "problem": "For pure BJJ and submission grappling, use the Slime Mold Grappling game library. It's excellent, ecological, and organized by position.",
     "kneesElbows": {
       "status": "none"
-    },
+    }
   }
 ];

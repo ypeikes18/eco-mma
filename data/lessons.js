@@ -111,16 +111,20 @@ window.ECO_LESSONS = [
   },
   {
     "slug": "shots-and-sprawls",
-    "name": "Shots and sprawls",
+    "name": "Takedowns and staying up",
     "discipline": "grappling",
     "level": "foundation",
     "track": "fundamentals",
-    "theme": "A takedown starts with a level change, and the defense starts before the shot lands. Learn to shoot, sprawl, and win what happens next.",
+    "theme": "There are two ways in: shoot from range, or lock the body from a tie. Learn both, learn to stop both, and win what happens next.",
     "rounds": "Each game: 3 min, 1 min rest, switch roles. Mix wrestlers with non-wrestlers.",
     "games": [
       {
+        "slug": "lock-it-up",
+        "why": "Pick up where the last lesson ended, at the tie. Get to the body with the hips in. No finishes, so you can go hard on the entry."
+      },
+      {
         "slug": "level-change-tag",
-        "why": "Entries and sprawls with no finishes, so everyone can play at speed."
+        "why": "Now the other way in: from range. Entries and sprawls with no finishes, so everyone can play at speed."
       },
       {
         "slug": "shot-clock",
@@ -128,15 +132,16 @@ window.ECO_LESSONS = [
       },
       {
         "slug": "scramble-starts",
-        "why": "Start in the messy positions shots create. First to top or to the feet wins."
+        "why": "Start in the messy positions shots and locks create. First to top or to the feet wins."
       }
     ],
-    "live": "2 × 3 min: wrestling from the feet with controlled finishes. Score for a takedown, a sprawl that ends on top, or getting up and away.",
-    "feedback": "Ask: 'When did you know the shot was coming? What did you see first?'",
-    "context": "In MMA every exchange carries the threat of a takedown, even when nobody shoots. Knowing what a shot looks like is what lets strikers stay standing and lets wrestlers hide their entries later on.",
+    "live": "2 × 3 min: wrestling from the feet with controlled finishes. Score for a takedown, a bodylock with hips in, a sprawl that ends on top, or getting up and away.",
+    "feedback": "Ask: 'When did you know the shot or the lock was coming? What did you see or feel first?'",
+    "context": "Many MMA takedowns don't come from a shot across open space. They come from the clinch and against the cage, and the bodylock is the main one. Knowing both ways in is what lets strikers stay standing, and lets wrestlers hide their entries later on.",
     "leadsTo": [
       "strikes-meet-takedowns",
-      "sprawl-scramble-stand"
+      "sprawl-scramble-stand",
+      "fight-at-the-fence"
     ]
   },
   {

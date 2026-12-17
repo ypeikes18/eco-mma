@@ -56,7 +56,7 @@ Each lesson: 3–5 games with a `why` each, `rounds` (at least 2 minutes), a `li
 
 Current lessons:
 
-- **Fundamentals:** straights-and-loops, kicks-and-defense, hands-and-ties, shots-and-sprawls, balance-before-pound, every-phase
+- **Fundamentals:** straights-and-loops, kicks-and-defense, hands-and-ties, shots-and-sprawls ("Takedowns and staying up"), balance-before-pound, every-phase
 - **Fight craft:** angles-and-low-line, read-and-hide, strikes-meet-takedowns, sprawl-scramble-stand, fight-at-the-fence, shot-to-pound, top-and-bottom, clinch-strikes, phase-control
 
 (`node scripts/check.js` prints the live list.)
