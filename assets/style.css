@@ -262,6 +262,11 @@ small, .small { font-size: 0.9rem; }
 .track-card.track-fundamentals { border-top-color: var(--tape); }
 .track-card:hover { color: var(--ink); outline: 2px solid var(--ink); }
 .track-card p { margin: 0; color: var(--ink-soft); font-size: 0.98rem; flex: 1; }
+.track-page { border-top: 6px solid var(--ink); padding-top: 1rem; margin-bottom: 2rem; }
+.track-page.track-fundamentals { border-top-color: var(--tape); }
+.track-page .lede { max-width: 65ch; color: var(--ink-soft); }
+.tracks-choose .track-card h2 { font-size: 2rem; margin-bottom: 0.4rem; }
+.other-tracks { margin-top: 2rem; font-weight: 700; }
 .track-card .count { display: block; margin-top: 0.85rem; font-weight: 700; }
 .lesson-card { display: flex; flex-direction: column; background: var(--paper); border-radius: var(--radius-m); padding: 1.1rem 1.25rem; text-decoration: none; color: var(--ink); border-left: 8px solid var(--ink); height: 100%; }
 

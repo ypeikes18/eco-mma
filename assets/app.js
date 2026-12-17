@@ -167,11 +167,7 @@
       </section>
 
       <h2>Tracks</h2>
-      <div class="tracks-home">${TRACKS.map((t) => { const ls = inTrack(t.id); return `
-        <a class="track-card track-${t.id}" href="#/lessons/${ls[0].slug}">
-          <h3>${esc(t.name)}</h3><p>${esc(t.blurb)}</p>
-          <span class="count">${ls.length} lessons. Start with ${esc(ls[0].name)}</span>
-        </a>`; }).join("")}</div>
+      <div class="tracks-home">${TRACKS.map((t) => trackCard(t)).join("")}</div>
 
       <h2>Choose a lane</h2>
       <div class="lanes">${lanes}</div>
@@ -294,22 +290,42 @@
         </a></li>`;
   }
 
+  function trackCard(t, h = "h3") {
+    const ls = inTrack(t.id).filter(lessonVisible);
+    return `<a class="track-card track-${t.id}" href="#/tracks/${t.id}">
+        <${h}>${esc(t.name)}</${h}><p>${esc(t.blurb)}</p>
+        <span class="count">${ls.length} lessons${ls[0] ? `. Starts with ${esc(ls[0].name)}` : ""}</span>
+      </a>`;
+  }
+
+  function hiddenLessonsNote(n) {
+    return n ? `<p class="hidden-note">${n} lesson${n > 1 ? "s need" : " needs"} knees and elbows and ${n > 1 ? "are" : "is"} hidden. <button class="linkish" type="button" data-set="ke:1">Show ${n > 1 ? "them" : "it"}</button></p>` : "";
+  }
+
+  // Lesson plans: choose a track
   function viewLessons() {
-    let hidden = 0;
-    const tracks = TRACKS.map((t) => {
-      const all = inTrack(t.id);
-      const ls = all.filter(lessonVisible);
-      hidden += all.length - ls.length;
-      return `<section class="track track-${t.id}" aria-labelledby="t-${t.id}">
-        <header class="track-head"><h2 id="t-${t.id}">${esc(t.name)} <span class="n">${ls.length} lessons</span></h2><p>${esc(t.blurb)}</p></header>
-        <ol class="lesson-list track-list">${ls.map((l, i) => lessonCard(l, i + 1)).join("")}</ol></section>`;
-    }).join("");
     const loose = LESSONS.filter((l) => !trackOf(l) && lessonVisible(l));
     return `
-      <div class="page-head"><h1>Lesson plans</h1><p>Each plan strings a few games together around one theme and finishes with a freer live round. New to this? Work through Fundamentals in order. It gives you the context the Fight craft lessons build on.</p></div>
-      ${tracks}
-      ${loose.length ? `<section class="lane-group"><h2>More lessons</h2><ul class="lesson-list">${loose.map((l, i) => lessonCard(l, i + 1)).join("")}</ul></section>` : ""}
-      ${hidden ? `<p class="hidden-note">${hidden} lesson${hidden > 1 ? "s need" : " needs"} knees and elbows and ${hidden > 1 ? "are" : "is"} hidden. <button class="linkish" type="button" data-set="ke:1">Show ${hidden > 1 ? "them" : "it"}</button></p>` : ""}`;
+      <div class="page-head"><h1>Lesson plans</h1><p>Each plan strings a few games together around one theme and finishes with a freer live round. Choose a track. New to this? Start with ${esc(TRACKS[0]?.name || "the first track")} and work through it in order.</p></div>
+      <div class="tracks-home tracks-choose">${TRACKS.map((t) => trackCard(t, "h2")).join("")}</div>
+      ${loose.length ? `<section class="lane-group"><h2>More lessons</h2><ul class="lesson-list">${loose.map((l, i) => lessonCard(l, i + 1)).join("")}</ul></section>` : ""}`;
+  }
+
+  // One track: its lessons in order
+  function viewTrack(id) {
+    const t = TRACKS.find((x) => x.id === id);
+    if (!t) return viewNotFound();
+    const all = inTrack(t.id);
+    const ls = all.filter(lessonVisible);
+    const others = TRACKS.filter((x) => x !== t);
+    return `
+      <p class="crumbs"><a href="#/lessons">All tracks</a></p>
+      <header class="track-page track-${t.id}"><h1>${esc(t.name)}</h1><p class="lede">${esc(t.blurb)}</p>
+        ${ls[0] ? `<a class="btn" href="#/lessons/${ls[0].slug}">Start with ${esc(ls[0].name)}</a>` : ""}</header>
+      <section class="track track-${t.id}" aria-label="${esc(t.name)} lessons">
+        <ol class="lesson-list track-list">${ls.map((l, i) => lessonCard(l, i + 1)).join("")}</ol></section>
+      ${hiddenLessonsNote(all.length - ls.length)}
+      ${others.length ? `<p class="other-tracks">Other tracks: ${others.map((x) => `<a href="#/tracks/${x.id}">${esc(x.name)}</a>`).join(", ")}.</p>` : ""}`;
   }
 
   function viewLesson(slug) {
@@ -335,7 +351,7 @@
     const keNote = l.kneesElbows === "requires" ? `<div class="notice notice-skip"><strong>Needs knees and elbows</strong><p>Every game here uses them. If you don't train them, skip this lesson.</p></div>` : "";
 
     return `
-      <p class="crumbs"><a href="#/lessons">All lesson plans</a></p>
+      <p class="crumbs"><a href="#/lessons">All tracks</a>${t ? ` / <a href="#/tracks/${t.id}">${esc(t.name)}</a>` : ""}</p>
       <header class="game-head"><h1>${esc(l.name)}</h1><p class="problem">${esc(l.theme)}</p>
         <div class="meta">${t ? `<span class="tag tag-track">${esc(t.name)}, lesson ${inTrack(t.id).indexOf(l) + 1} of ${inTrack(t.id).length}</span>` : ""}<span class="tag">${esc(DISCIPLINES[l.discipline].name)}</span><span class="tag">${esc(LEVELS[l.level])}</span></div></header>
       ${keNote}${first}
@@ -450,6 +466,7 @@
     if (!parts.length) html = viewHome();
     else if (section === "games") html = id ? viewGame(id) : viewGames(params);
     else if (section === "lessons") html = id ? viewLesson(id) : viewLessons();
+    else if (section === "tracks") html = id ? viewTrack(id) : viewLessons();
     else if (section === "skills") html = id ? viewSkill(id) : viewSkills();
     else if (section === "approach") html = viewApproach();
     else if (section === "resources") html = viewResources();
@@ -457,7 +474,7 @@
 
     main.innerHTML = html;
     document.querySelectorAll("[data-nav]").forEach((a) => {
-      if (a.dataset.nav === section) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+      if (a.dataset.nav === (section === "tracks" ? "lessons" : section)) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
     });
     const h1 = main.querySelector("h1");
     document.title = (h1 && section !== "home" ? h1.textContent + " | " : "") + "Eco MMA";

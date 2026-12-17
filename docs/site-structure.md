@@ -11,7 +11,7 @@ category), the site (`assets/app.js`) and the check (`scripts/check.js`) togethe
 | What | Defined in | Used by |
 |---|---|---|
 | Lanes (disciplines), core ideas, levels, weapons | `data/taxonomy.js` → `ECO_TAXONOMY` | game and lesson fields, filters, lane pages |
-| Tracks | `data/taxonomy.js` → `ECO_TRACKS` | lesson `track`, lessons page, home page |
+| Tracks | `data/taxonomy.js` → `ECO_TRACKS` | lesson `track`; Lesson plans page (one card per track), each track's own page `#/tracks/<id>`, home page cards, lesson breadcrumbs |
 | Games | `data/games.js` → `ECO_GAMES` | game pages, lessons, skills |
 | Lessons | `data/lessons.js` → `ECO_LESSONS` | lessons pages |
 | Skills | `data/skills.js` → `ECO_SKILLS` (generated from `docs/skill-map.md`) | game `skills` / `alsoTrains`, skills pages |
