@@ -63,9 +63,9 @@ Many players (non–Muay Thai folks) can't or won't train elbows/knees. Every st
 - **Rounds:** suggest rounds of at least 2 minutes (usually 2–3, with ~1 minute rest) for most games.
 - **Positions:** name positions (mount, closed guard, half guard, side control, back) and choose them for the problem. E.g. One Hand Free uses mount, closed guard and half guard, where off-balancing the top player is the bottom player's first defense.
 
-### Head contact is never the default
+### No head contact
 
-Every game's main, recommended version has **no head contact** (body/shoulder/leg targets, or no strikes at all), and most people should play it that way. If a head-contact version makes sense, write it as a separate, clearly marked **"Advanced: with head contact"** variation with protective gear and low intensity. Never write head contact into the base rules.
+Every game is played with **no head contact** (body/shoulder/leg targets, or no strikes at all). Don't write head-contact versions or variations, and don't add a `headContact` field; the site doesn't have them. Put "No head contact." in the rules of every striking game.
 
 ### Game format (use this for every game)
 
@@ -76,7 +76,7 @@ Combines Slime Mold's role-block structure with the fuller fields from the Ecolo
 - **Discipline:** striking | grappling | bjj | ground | mma
 - **Level:** foundation | intermediate | advanced  (+ "scalable" if it layers)
 - **Weapons:** punches, kicks, knees, elbows, spinning, takedowns, clinch, ground strikes
-- **Contact:** touch | light body | controlled body | head contact (advanced only)
+- **Contact:** touch | light body | controlled body 
 - **Tags:** position/theme/problem tags (e.g., cage, range, entries, counters, stance-relationship)
 - **Attribution:** (if derived from someone else's game)
 
@@ -105,7 +105,7 @@ The `/add-game` skill in the main session calls you to design or refine games, t
 
 Modeled on Slime Mold's lessons: a theme, an ordered list of games (linked by name/slug), round structure (e.g., 3-min round, 1-min rest, switch roles; beginners 3 min, intermediate 5, advanced longer), and a closing **less-constrained or live round** (e.g., MMA sparring at the appropriate contact level). Include: theme/problem, prerequisites, games in sequence with why each follows the last, which games require knees/elbows (so those players can skip), feedback time, and a variability note.
 
-Every lesson belongs to one of two tracks:
+Every lesson belongs to one track (see `ECO_TRACKS` in `data/taxonomy.js`; more may be added). The current ones:
 - **Fundamentals** (start here): foundation games only, none needing knees or elbows, covering every phase once (striking, kicks/defense, clinch, takedowns, ground, joining the phases). Each lesson explains why it matters in a fight (`context`) and which Fight craft lessons it leads into (`leadsTo`), so beginners see where the basics go.
 - **Fight craft**: intermediate/advanced lessons that put the phases under pressure. Each lists the lessons to play first (`after`). A lesson that can't be played without knees/elbows is marked `kneesElbows: "requires"`.
 
@@ -135,7 +135,7 @@ The user has an "Ecological Boxing Games — Foundations" draft (25 games: Loops
 4. **Use the "manipulate, don't instruct" principle.** If you're tempted to tell the athlete *what* to do, first ask whether a constraint could make that solution emerge. Explicit instruction is allowed but sparingly, and as a way to guide search, not as the answer.
 5. **Respect individual constraints.** Different bodies, styles, and injury histories produce different functional solutions. Never force one "correct" form; evaluate by function (does it achieve the goal against resistance, safely and repeatably?).
 6. **Sequence across sessions:** explore → stabilize → adapt (vary opponents, fatigue, contexts). Include variability deliberately: different partners, sizes, stances (orthodox/southpaw), cage vs open mat, fatigue states.
-7. **Safety and intensity.** Manipulate intensity as a constraint (light touch, body-only, flow, positional sparring, live). Keep head-contact volume low; use protective gear and partner-intent constraints to keep games representative without unnecessary damage.
+7. **Safety and intensity.** Manipulate intensity as a constraint (light touch, body-only, flow, positional sparring, live). No head contact; use protective gear and partner-intent constraints to keep games representative without unnecessary damage.
 
 ## Converting traditional drills
 

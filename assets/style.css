@@ -300,9 +300,6 @@ small, .small { font-size: 0.9rem; }
 .panel ul.plain a { display: inline-block; padding: 0.2rem 0; font-weight: 700; }
 .panel-ink { background: var(--ink); color: #fff; }
 .panel-ink h2 { color: var(--tape); }
-.panel-advanced { border: 2px solid var(--red); }
-.advanced-hint { border: 2px dashed var(--line); border-radius: var(--radius-m); padding: 0.9rem 1.25rem 0.4rem; margin-bottom: 1.25rem; }
-.advanced-hint p { margin: 0; color: var(--ink-soft); }
 .attribution { color: var(--ink-soft); font-size: 0.92rem; }
 .panel .also { margin: 0.75rem 0 0; color: var(--ink-soft); font-size: 0.95rem; }
 .print-btn { margin-top: 0.25rem; }
@@ -360,7 +357,7 @@ small, .small { font-size: 0.9rem; }
 @media print {
   @page { margin: 1.5cm; }
   body { background: #fff; font-size: 11pt; }
-  .site-header, .site-footer, .skip, .pager, .print-btn, .advanced-hint, .crumbs, .linkish, .peek summary { display: none !important; }
+  .site-header, .site-footer, .skip, .pager, .print-btn, .crumbs, .linkish, .peek summary { display: none !important; }
   main { max-width: none; padding: 0; }
   .panel, .notice, .corners, .sequence > li { break-inside: avoid; border: 1px solid #999; }
   .panel-ink { background: #fff; color: #000; }

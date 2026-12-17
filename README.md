@@ -22,7 +22,7 @@ By hand: see `docs/site-structure.md` for every category and filing rule, use `n
 
 - **Categories and tracks:** `data/taxonomy.js` (lanes, core ideas, levels, weapons, tracks).
 - **Games:** `data/games.js`. One object per game. Required safety fields:
-  - `headContact`: `null`, or a description of the *optional* advanced head-contact version. Base rules never include head contact.
+  - No head contact: games have no head-contact version, and the rules say so.
   - `kneesElbows.status`: `none`, `variant` (with a `note` describing a version without knees/elbows), or `requires` (players who don't train them should skip).
 - **Skills:** `data/skills.js`, generated from `docs/skill-map.md` (86 perception–action problems with priorities). Games reference them with `skills` (main focus) and `alsoTrains` (secondary).
 - **Layers:** games with `layer: true` are extra rules you add on top of another game.

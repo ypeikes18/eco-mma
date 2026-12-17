@@ -37,7 +37,7 @@ Flags and kinds:
 
 Safety fields (every game):
 
-- `headContact`: `null`, or the optional advanced head-contact version. Base rules never include head contact.
+- No head contact, ever: no `headContact` field and no head-contact variations. Rules say "No head contact." and targets are body, shoulders and legs.
 - `kneesElbows.status`: `none`, `variant` (note gives the version without them) or `requires` (note tells non-knees/elbows players to skip). A game whose weapons include knees or elbows can't be `none`.
 
 ## Tracks and lessons
@@ -72,7 +72,7 @@ Current lessons:
 
 ## Adding a new kind of category
 
-Example: a third track, or a new core idea.
+Example: a new track, or a new core idea.
 
 1. Add it to `data/taxonomy.js`.
 2. Make the site show it (`assets/app.js`, `assets/style.css`).

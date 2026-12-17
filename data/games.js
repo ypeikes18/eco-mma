@@ -1,6 +1,6 @@
 // Game library. One object per game.
 // Safety fields:
-//   headContact: null, or a description of the OPTIONAL advanced head-contact version. Base rules never include head contact.
+//   No head contact anywhere: rules say "No head contact." and there is no head-contact version.
 //   kneesElbows.status: none | variant (note gives a version without knees/elbows) | requires (players who skip them should skip the game)
 // skills / alsoTrains: skill ids from data/skills.js (main focus / secondary). layer: true = rules added on top of another game. continuous: true = play goes on through points.
 window.ECO_GAMES = [
@@ -47,7 +47,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": "Advanced: with headgear and 16oz gloves, allow light jabs to the forehead. Keep the body score worth more so the body stays the main target.",
     "mmaLink": "Use a wider, kick-aware stance than in boxing. Add the teep as a 'straight' (see Straights & Teeps) as soon as players are comfortable.",
     "variations": [
       "Lead hand vs rear hand only.",
@@ -116,7 +115,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": "Advanced: with headgear, allow light hooks to the top of the head and guard. The flank stays worth 2.",
     "mmaLink": "Looping punches pull the guard wide, which opens the body for level changes. Move on to Loops & Round Kicks so the same rotation reaches the legs.",
     "variations": [
       "Make the flank worth 2 and the shoulder worth 1.",
@@ -183,7 +181,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": "Advanced: allow light head touches for the straights player only, with headgear. The loops player has to learn to cover while closing.",
     "mmaLink": "The straight vs looping matchup is the backbone of MMA striking range. Next, give the straights player a teep and the loops player a round kick.",
     "variations": [
       "Straights player gets the teep.",
@@ -255,7 +252,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": "Advanced: allow light jabs to the head with headgear. Teeps stay at belly height.",
     "mmaLink": "The teep teaches range and punishes people walking in, which also sets up the level change in MMA.",
     "variations": [
       "Only teeps score. Punches are just for setting them up.",
@@ -324,7 +320,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": "Advanced: allow touch-only high kicks to the guard and headgear for experienced players. Never full power.",
     "mmaLink": "Kicking from an MMA stance means accepting the risk of a caught kick and a takedown. In the progression the catcher can take the leg.",
     "variations": [
       "Kicks only. Hands are for defense.",
@@ -395,7 +390,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "In MMA a caught kick is a takedown. Once both players grapple, B can turn a catch into a single-leg.",
     "variations": [
       "Layer on Make 'Em Bite so A can feint.",
@@ -466,7 +460,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": "Advanced: allow light jabs to headgear so B has to protect the head as well. Start very slowly.",
     "mmaLink": "MMA defense has to work against punches, kicks and level changes. Progress by letting A shoot for the hips occasionally.",
     "variations": [
       "Restrict B to evading only, then to redirecting only, so they feel the difference.",
@@ -547,7 +540,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "In MMA a heavy lead leg gets kicked and a light one gets shot on. Progress by letting the kicked player touch both hips after a kick for 2, so kickers learn to kick from a stance that also defends the takedown.",
     "variations": [
       "Calf kick only: a smaller target, so timing matters more.",
@@ -619,7 +611,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "MMA fighters face both stances. The rear body kick and the cross down the middle are the big open-stance weapons, and the takedown threat limits how far you can step outside. Progress by adding a two-hand hip touch for 2.",
     "variations": [
       "Closed-stance round for comparison: no double points.",
@@ -690,7 +681,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "Intercepts are how strikers keep wrestlers out. Progress by letting A change level and touch both hips for 2. Now B has to stop the walk-in and still sprawl on the shot.",
     "variations": [
       "A can strike once inside punching range.",
@@ -758,7 +748,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "The angle off a redirect is also the angle that kills a takedown entry. Progress by letting A follow a missed straight with a two-hand hip touch.",
     "variations": [
       "A adds a round kick, so B has to choose between redirecting and checking.",
@@ -829,7 +818,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": "Advanced: with headgear, allow open-hand touches to the forehead at touch contact only, so slips and pulls start to include the head. Keep the hands-low rule.",
     "mmaLink": "This isn't teaching anyone to fight with their hands down. It's a range and evasion problem. In MMA the hands often sit lower than in boxing, to hand fight, frame and catch kicks, so the feet and body have to do more of the defending. Progress by letting either player touch both of the other's hips for 2, so the evasive, upright posture has to stay ready for a level change.",
     "variations": [
       "Harder: make them miss, make them pay. A hit straight after your partner misses scores 2.",
@@ -905,7 +893,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "The turn of the trunk that gets the rear hand across to the far shoulder is the same turn that powers the round kick, and it has to happen without overcommitting in front of a wrestler. Progress by adding a round kick to the thigh off the same turn, then a takedown threat: a two-hand hip touch scores 2 on anyone who spins themselves off balance.",
     "variations": [
       "Change the stance relationship: one player southpaw. Ask what changed about which shoulder was easy to reach.",
@@ -983,7 +970,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "In MMA every check puts you on one leg in front of someone who might shoot, and lifting at every feint makes you easy to take down. Progress by letting A touch both of B's hips for 2 whenever B is on one leg, so B learns to check and land balanced, or to step out instead.",
     "variations": [
       "Harder: A may shoot. A two-hand hip touch while B is on one leg scores 2. B can sprawl.",
@@ -1045,7 +1031,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "In MMA, a level-change feint or a kick feint draws bigger reactions than a hand feint. Allow both.",
     "variations": [
       "Kick feint into punch.",
@@ -1109,7 +1094,6 @@ window.ECO_GAMES = [
       "status": "variant",
       "note": "No knees/elbows variant: Posture Wars. Same start and the same fight for ties, but you score by holding your partner's head below their hips for 2 seconds, instead of kneeing."
     },
-    "headContact": null,
     "mmaLink": "Against the cage, the same clinch problem includes takedowns. Progress to Off the Wall.",
     "variations": [
       "Posture Wars, with no knees (see the note above).",
@@ -1189,7 +1173,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": "Advanced: with headgear, light jabs to the forehead count as a fourth band. Body and leg scores stay the same, so the head never becomes the main target.",
     "mmaLink": "In MMA the lowest level is the takedown. Progress by making the level change a fourth band: a two-hand hip touch after an upstairs strike scores 3 (see Punch to Shot).",
     "variations": [
       "Kicks only on the low band, hands only upstairs.",
@@ -1261,7 +1244,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "On the wall, the next problem is the clinch and the takedown. Progress to Hot Wall, where both are live.",
     "variations": [
       "A can't strike until B touches the wall: footwork only.",
@@ -1331,7 +1313,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "A hurt MMA fighter can cover, tie up or shoot. Progress by letting the defender escape the window with a two-hand hip touch, worth 2.",
     "variations": [
       "Start each window with the defender's back near the wall.",
@@ -1390,7 +1371,6 @@ window.ECO_GAMES = [
       "status": "requires",
       "note": "Requires elbows. Skip this game if you don't train elbows. Old School Gypsy Boxing in the boxing draft covers the same close-range comfort with punches only."
     },
-    "headContact": null,
     "mmaLink": "Elbows show up in the clinch and against the cage. They also connect to ground and pound from guard.",
     "variations": [
       "Elbows only after a frame or hand fight.",
@@ -1462,7 +1442,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "Dialing force up and down is what makes MMA sparring sustainable and keeps training partners around. It matters most where it's hardest: ground strikes and strikes on the wall.",
     "variations": [
       "The coach changes the level mid-round: 'touch', 'light body', 'firm body'.",
@@ -1529,7 +1508,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "A level change thrown on the beat gets sprawled on. Break rhythm before shots as well as strikes.",
     "variations": [
       "The coach claps a steady beat for 30 seconds, then stops. Players have to break away from it.",
@@ -1586,7 +1564,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "This is where MMA fights are won and lost. Next, add strikes to the body for the player on top and takedowns for both.",
     "variations": [
       "Allow controlled takedowns (wrestlers and judoka only at first).",
@@ -1652,7 +1629,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "Without strikes, shots are easy to see. Add the body-strike threat (Sniper with a Shot) to make it real.",
     "variations": [
       "A can only shoot after a hand fight touch.",
@@ -1726,7 +1702,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "Every tie, shot and clinch entry starts with the hands. Next, start from striking range so the hand fight has to happen through punches (see Strike to Clinch).",
     "variations": [
       "Easier: wrists only. No hip touches, so the whole round is the arm battle.",
@@ -1796,7 +1771,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "The underhook gets you off the cage and to the back. The overhook stops takedowns and frees a hand to strike in MMA. Take this to the wall with Off the Wall, then Hot Wall.",
     "variations": [
       "Start with no grips. First underhook scores 1.",
@@ -1865,7 +1839,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "In MMA, the first shot often fails and the follow-up lands. Next, the shot has to come through strikes (see Punch to Shot) and a bad head position gets punished (see Guillotine Tax).",
     "variations": [
       "Wrestlers and judoka only: live finish to the mat, under control, no slams.",
@@ -1936,7 +1909,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "MMA scrambles are where a takedown becomes a back take, or a bad position becomes a get-up. Add palm touches for the top player to make the hand-free score feel like ground and pound.",
     "variations": [
       "Let players draw start cards so the coach isn't the bottleneck.",
@@ -2006,7 +1978,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "The bodylock is the safest takedown in MMA: there's no head to guillotine and nothing to punch. Take it to the fence with Finish on the Fence.",
     "variations": [
       "Easier: a scores for making B step or hop. No finishes.",
@@ -2079,7 +2050,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "In MMA, the wall keeps people standing who would be on the mat in open space. Next, add body strikes for both players (see Hot Wall).",
     "variations": [
       "Easier: a scores for making B's hips leave the wall or B's knee touch.",
@@ -2148,7 +2118,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "A get-up that gives up the back is worse than staying down. Next, add the wall (Get Up), or let A strike when B is up (Get Up Hot).",
     "variations": [
       "Wrestlers and judoka only: allow lifts and mat returns, finished under control.",
@@ -2216,7 +2185,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "The guillotine is one of the most common submissions in MMA, and it usually comes off a shot or a get-up. This MMA-specific case is covered here. For guillotine finishing and other submissions, see Slime Mold Grappling.",
     "variations": [
       "B can sprawl and score 1, or snap down into a front headlock for 1 (see Sprawl & Punish).",
@@ -2272,7 +2240,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "Getting up off the cage is a core MMA skill that pure BJJ doesn't train. Next, let A use one-hand-free control (see One Hand Free).",
     "variations": [
       "Start in the open mat with no wall.",
@@ -2353,7 +2320,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": "Advanced: with headgear and MMA gloves, B can land light jabs to the head on the entry.",
     "mmaLink": "Clinching is how you close the distance on a longer striker, and how you survive being hurt. Next, add the exit (Break & Hit) or the wall (Hot Wall).",
     "variations": [
       "A must throw a strike before tying up.",
@@ -2414,7 +2380,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "This is the core MMA striking problem: entries have to respect counters and takedowns at the same time.",
     "variations": [
       "For wrestlers: the hip touch becomes a live, controlled takedown.",
@@ -2498,7 +2463,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "Stuffing the shot is half the job in MMA. What you do in the next two seconds decides whether you're striking again, on top, or back underneath.",
     "variations": [
       "Guillotine variant: B scores 2 for a guillotine grip held 3 seconds. Grip only, no squeeze (see Guillotine Tax).",
@@ -2567,7 +2531,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "In MMA, a takedown is only worth what you do in the first seconds after it. This game joins the takedown to the ground and pound.",
     "variations": [
       "Wrestlers and judoka only: start from open stance with a live takedown.",
@@ -2641,7 +2604,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": "Advanced: with headgear and MMA gloves, allow light jabs to the head as setups. Shots still score more than any strike.",
     "mmaLink": "This is the striker-wrestler problem from both sides. A learns to hide the shot behind strikes. B learns to defend strikes without squaring up or standing tall.",
     "variations": [
       "Wrestlers and judoka only: live shot with a controlled finish to the mat.",
@@ -2714,7 +2676,6 @@ window.ECO_GAMES = [
       "status": "variant",
       "note": "No knees/elbows variant: this is the base game, with punches and kicks only. Players who train knees can add controlled knees to the body on the break, worth 2."
     },
-    "headContact": "Advanced: with headgear and MMA gloves, allow light punches to the head on the break.",
     "mmaLink": "Breaks are where a lot of MMA damage happens, because players stop defending when they let go. Next, add takedowns on the break and take it to the wall (Hot Wall).",
     "variations": [
       "Knees players: controlled body knees on the break score 2.",
@@ -2788,7 +2749,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "In MMA, a caught kick is a takedown, so kicks have to respect the catch. Players start learning when a body kick is safe and when it isn't.",
     "variations": [
       "Easier: b scores for catching and making A hop twice. No takedowns.",
@@ -2866,7 +2826,6 @@ window.ECO_GAMES = [
       "status": "variant",
       "note": "No knees/elbows variant: this is the base game, with no knees. Players who train knees can add controlled knees to the thigh and body in the clinch."
     },
-    "headContact": "Advanced: with headgear and MMA gloves, allow light punches to the head at striking range only. Never at the wall in the clinch.",
     "mmaLink": "This is the cage fight: most MMA rounds spend time here, and it's where wrestlers and strikers meet. When a takedown lands, carry on into Get Up Hot.",
     "variations": [
       "Knees players: controlled knees to the thigh and body.",
@@ -2943,7 +2902,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "Plenty of MMA fighters get up and then get hit, or taken straight back down. This game makes the get-up a three-phase problem: ground, clinch, striking.",
     "variations": [
       "A can land open-palm touches to the shoulders while B is still down.",
@@ -3018,7 +2976,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": "Advanced: with headgear and MMA gloves, allow the striker light jabs to the head. Body strikes still score more.",
     "mmaLink": "The classic MMA matchup. Playing both roles teaches you what each style fears most.",
     "variations": [
       "Wrestlers and judoka only: live takedown finishes, under control.",
@@ -3098,7 +3055,6 @@ window.ECO_GAMES = [
       "status": "variant",
       "note": "No knees/elbows variant: this is the base game, with no knees or elbows. Groups where both players train them can allow controlled body knees in the clinch."
     },
-    "headContact": "Advanced: with headgear and MMA gloves, allow light punches to the head at striking range. Keep the body strike worth more.",
     "mmaLink": "Real MMA fights are won by fighting where you're stronger. This is the game plan problem, inside a single round.",
     "variations": [
       "Easier: only one player has a home phase, and it's not secret.",
@@ -3170,7 +3126,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "Fights are scored by rounds. Knowing when to push and when to save energy is part of fighting. Use this layer on Striker vs Wrestler or Choose Your Fight.",
     "variations": [
       "Hide the score from the trailing player until 1 minute is left.",
@@ -3226,7 +3181,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "You can't hit what you can't hold. Ground and pound starts with being able to free a hand without losing position.",
     "variations": [
       "Harder: the top player can tap the bottom player's shoulders and chest with an open palm, no impact (see Palms Down).",
@@ -3294,7 +3248,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "In MMA, the bottom player breaks posture to stop strikes. The top player postures to make strikes possible.",
     "variations": [
       "Top can stand up in the guard.",
@@ -3372,7 +3325,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "This is ground and pound with the impact taken out: find a target, make range, and stay on. A strike from top only matters if you're still on top after you throw it.",
     "variations": [
       "Harder: controlled body shots to a pad held on the bottom player's chest.",
@@ -3442,7 +3394,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "On the bottom in MMA you're losing the round while you wait. A tie-up buys time. A frame, sweep or get-up changes the fight. The scoring ranks them that way.",
     "variations": [
       "Harder: top can place open-palm touches (see Palms Down), and bottom scores for each one blocked.",
@@ -3511,7 +3462,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "Most MMA get-ups happen against the cage. Progress to Get Up Hot: standing is only the start, and you still have to get out without being hit or taken down again.",
     "variations": [
       "Top can place open-palm touches (see Palms Down) while bottom is down.",
@@ -3567,7 +3517,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "Passing without being able to strike after the pass doesn't win MMA fights. This joins the pass to the pound.",
     "variations": [
       "Start with the bottom player's back against the wall.",
@@ -3640,7 +3589,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "In MMA the back is where chokes and strikes come at once. Bottom has to fight the hands and hooks while keeping the option to stand. Pair with Stand & Return, where the back gets taken during a get-up.",
     "variations": [
       "Harder: open-palm touches to the shoulders and side of the body once a hand is free.",
@@ -3711,7 +3659,6 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null,
     "mmaLink": "Standing over a downed fighter happens all the time in MMA, and pure BJJ rarely trains it. Often the bottom player's best answer is to get up. Progress with touch up-kicks to the body for bottom and open-palm touches for top.",
     "variations": [
       "Harder: bottom can throw touch up-kicks to the belly. Never above the chest.",
@@ -3746,6 +3693,5 @@ window.ECO_GAMES = [
     "kneesElbows": {
       "status": "none"
     },
-    "headContact": null
   }
 ];

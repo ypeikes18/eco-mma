@@ -21,7 +21,7 @@ Before anything else:
 |---|---|
 | A rough idea ("a game for the jab vs the low kick") | Ask `cla-coach` to **create** it. |
 | An existing game plus a change or complaint | Ask `cla-coach` to **refine** it. |
-| A fully written game (all the fields, or a doc to convert) | Convert it to the schema yourself. Ask `cla-coach` to review it only if it breaks a site rule (head contact in the base game, no problem for player B, rounds under 2 minutes) or the user asked for feedback. |
+| A fully written game (all the fields, or a doc to convert) | Convert it to the schema yourself. Ask `cla-coach` to review it only if it breaks a site rule (any head contact, no problem for player B, rounds under 2 minutes) or the user asked for feedback. |
 | Something only about filing ("put X in Fundamentals") | No coach. Go to step 3. |
 
 If you can't tell whether the user wants their game used word for word or improved, ask one short question. Otherwise don't ask; choose and say what you chose.
@@ -36,14 +36,14 @@ Use the Agent tool with `subagent_type: "cla-coach"`. Give it everything; it sta
 - The skill ids it can use (from `data/skills.js`), pointing at gaps if `scripts/check.js` warned about any.
 - The output contract: "Write the finished game(s) as JSON (one object or an array) in the exact schema of `data/games.js` to `<scratchpad>/new-games.json`. Don't edit files in `data/`. Reply with a 2–3 line summary of each game and anything you weren't sure about."
 
-The coach's own instructions cover the coaching rules: head contact never in the base game, knees and elbows called out, both players learning, continuous play where it fits, rounds of 2+ minutes, named positions.
+The coach's own instructions cover the coaching rules: no head contact at all, knees and elbows called out, both players learning, continuous play where it fits, rounds of 2+ minutes, named positions.
 
 ## 2. Check the game yourself
 
 Read every game you're about to add, all of it. Look for:
 
 - Required fields and valid values (lane, level, core, weapons and skill ids from `data/taxonomy.js` and `data/skills.js`).
-- `headContact` is `null` or an *optional* version; the base rules have no head contact.
+- No head contact anywhere: no `headContact` field, no head-contact variations, and the rules say "No head contact."
 - `kneesElbows` is right for the weapons (`requires` or `variant` with a note if knees or elbows appear).
 - Both players have a real task and a way to win.
 - The writing matches the site: plain, short sentences, sentence case, "Harder:" / "Easier:" variations.

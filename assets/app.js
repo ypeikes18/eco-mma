@@ -51,7 +51,7 @@
     get(k, d) { try { const v = localStorage.getItem("eco." + k); return v === null ? d : v === "1"; } catch { return d; } },
     set(k, v) { try { localStorage.setItem("eco." + k, v ? "1" : "0"); } catch { /* storage unavailable */ } }
   };
-  const settings = { ke: store.get("ke", true), head: store.get("head", false) };
+  const settings = { ke: store.get("ke", true) };
   const visible = (g) => settings.ke || !needsKE(g);
 
   function setSetting(key, value) {
@@ -69,10 +69,8 @@
         <p class="prefs-intro">These change which games and versions you see. They're saved on this device.</p>
         <label class="switch"><input type="checkbox" data-setting="ke" ${settings.ke ? "checked" : ""}><span class="track" aria-hidden="true"></span>
           <span><strong>I train knees and elbows</strong><small>Turn off to hide games that need them.</small></span></label>
-        <label class="switch"><input type="checkbox" data-setting="head" ${settings.head ? "checked" : ""}><span class="track" aria-hidden="true"></span>
-          <span><strong>Show head-contact versions</strong><small>For experienced players with a coach and headgear.</small></span></label>
       </div>`;
-    const changed = [!settings.ke && "No knees or elbows", settings.head && "Head contact shown"].filter(Boolean);
+    const changed = [!settings.ke && "No knees or elbows"].filter(Boolean);
     prefsToggle.innerHTML = `Your training${changed.length ? `<span class="prefs-state">${esc(changed.join(", "))}</span>` : ""}`;
   }
 
@@ -142,7 +140,7 @@
         </article>
       </section>
 
-      <h2>Two tracks</h2>
+      <h2>Tracks</h2>
       <div class="tracks-home">${TRACKS.map((t) => { const ls = inTrack(t.id); return `
         <a class="track-card track-${t.id}" href="#/lessons/${ls[0].slug}">
           <h3>${esc(t.name)}</h3><p>${esc(t.blurb)}</p>
@@ -155,7 +153,7 @@
       <h2>How the games work</h2>
       <div class="principles">
         <div><h3>A problem, not a technique</h3><p>Each game gives both players a goal and a few rules. The rules make good solutions more likely, and players find them by playing against real resistance.</p></div>
-        <div><h3>Head contact is opt-in</h3><p>Every game is written without head contact, and that's how most people should play it. Head-contact versions stay hidden until you switch them on.</p></div>
+        <div><h3>No head contact</h3><p>Every game is played without head contact. Strikes go to the body, shoulders and legs, so you can explore and make mistakes without getting hurt.</p></div>
         <div><h3>Knees and elbows are optional</h3><p>Games that need knees or elbows are marked. Switch them off under “Your training” and those games drop out of the lists.</p></div>
       </div>`;
   }
@@ -223,9 +221,6 @@
     if (ke.status === "requires") keNotice = `<div class="notice notice-skip"><strong>Needs ${keWord(g)}</strong><p>${esc(ke.note)}</p></div>`;
     else if (ke.status === "variant") keNotice = `<div class="notice notice-ke"><strong>Not training knees or elbows?</strong><p>${esc(ke.note)}</p></div>`;
 
-    const headBlock = !g.headContact ? "" : settings.head
-      ? `<section class="panel panel-advanced"><h2>Head-contact version</h2><p>${esc(g.headContact)}</p><p class="small">Only with a coach present, headgear on, and partners who've agreed to it.</p></section>`
-      : `<div class="advanced-hint"><p>This game has an advanced head-contact version. Most people should play the version above.</p><button class="linkish" type="button" data-set="head:1">Show the head-contact version</button></div>`;
 
     const skills = (g.skills || []).map(skillById).filter(Boolean);
     const also = (g.alsoTrains || []).filter((x) => !(g.skills || []).includes(x)).map(skillById).filter(Boolean);
@@ -236,7 +231,7 @@
       <header class="game-head">
         <h1>${esc(g.name)}</h1>
         <p class="problem">${esc(g.problem)}</p>
-        <div class="meta"><span class="tag tag-safe">Recommended: no head contact</span>${tagsFor(g, { withCore: true })}</div>
+        <div class="meta"><span class="tag tag-safe">No head contact</span>${tagsFor(g, { withCore: true })}</div>
       </header>
       ${keNotice}
       <div class="game-grid">
@@ -246,7 +241,6 @@
           <section class="panel"><h2>Rules</h2>${ul(g.rules)}</section>
           <section class="panel"><h2>Scoring</h2><p>${esc(g.scoring)}</p><p><strong>${g.continuous ? "Continuous:" : "Reset:"}</strong> ${esc(g.reset)}</p><p class="small muted">Play rounds of at least 2 minutes unless the game says otherwise.</p></section>
           <section class="panel"><h2>Make it easier or harder</h2>${ul(g.variations)}</section>
-          ${headBlock}
         </div>
         <aside class="game-side">
           <section class="panel panel-ink"><h2>Coach notes</h2><p>${esc(g.coachNotes)}</p></section>

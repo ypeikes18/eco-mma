@@ -505,7 +505,7 @@ window.ECO_LESSONS = [
         "why": "Pick your own phase and steer the fight there, with the Down by Three layer."
       }
     ],
-    "live": "Choose Your Fight is the live round: 2 × 5 min at controlled body contact, with the Down by Three layer. No head contact unless the group has agreed on the advanced version.",
+    "live": "Choose Your Fight is the live round: 2 × 5 min at controlled body contact, with the Down by Three layer. No head contact.",
     "feedback": "Ask: 'When did you know which phase they wanted? What did you do to keep the fight in yours?'"
   }
 ];

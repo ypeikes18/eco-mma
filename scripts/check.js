@@ -44,7 +44,9 @@ GAMES.forEach((g, i) => {
   else if (ke.status !== "none" && !isStr(ke.note)) err(`${id}: kneesElbows "${ke.status}" needs a note`);
   const usesKE = (g.weapons || []).some((w) => w === "knees" || w === "elbows");
   if (usesKE && ke?.status === "none") err(`${id}: weapons include knees/elbows but kneesElbows.status is "none"`);
-  if (!("headContact" in g) || !(g.headContact === null || isStr(g.headContact))) err(`${id}: headContact must be null or a description of the optional version`);
+  if ("headContact" in g) err(`${id}: remove headContact. The site has no head-contact versions`);
+  const headLines = [g.setup, g.scoring, ...(g.rules || []), ...(g.variations || []), g.a?.task, g.b?.task].filter(isStr);
+  if (headLines.some((t) => /\b(to|touch(es)?|tap(s)?|hit(s)?|on) the (head|face|forehead)\b/i.test(t) && !/\b(no|never|not)\b/i.test(t))) warn(`${id}: text may describe head contact; the site has none`);
 
   // Skills
   if (!(g.skills || []).length) warn(`${id}: no main-focus skills`);
