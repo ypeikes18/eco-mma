@@ -3235,58 +3235,69 @@ window.ECO_GAMES = [
     "tags": [
       "balance",
       "top control",
+      "mount",
+      "closed guard",
+      "tie-ups",
+      "frames",
+      "sweeps",
       "no strikes"
     ],
-    "setup": "Pick a position where the bottom player's main defense is to off-balance the top player: mount, closed guard or half guard. Change position each round. The top player has one hand raised and free, as if about to strike.",
-    "problem": "The bottom player tries to off-balance the top player. The top player tries to stay balanced and in control with one hand free and raised to strike. No strikes are thrown: this game is about balance.",
+    "skills": [
+      "gnp-one-hand-free",
+      "bottom-sweep",
+      "bottom-tie-up",
+      "bottom-frames"
+    ],
+    "alsoTrains": [
+      "bottom-guard-strikes",
+      "base-posture",
+      "getup-open"
+    ],
+    "setup": "Start in mount or closed guard. Change position each round. The top player has one hand raised and free, as if about to strike.",
+    "problem": "The top player tries to stay balanced and in control with one hand free and raised to strike. The bottom player tries to take that away: off-balance the top player, tie up the free hand, get back to guard, sweep or stand up. No strikes are thrown. This game is about balance and control.",
     "a": {
       "task": "Top: stay balanced and in control with a hand free and raised.",
-      "constraints": "One hand off your partner and raised at all times. Switch hands whenever you need to. No strikes.",
-      "win": "Every 15 seconds in position without posting both hands."
+      "constraints": "One hand off your partner and raised at all times. Switch hands whenever you need to. No strikes. No submissions.",
+      "win": "Every 15 seconds in position with a hand free, without posting both hands."
     },
     "b": {
-      "task": "Bottom: off-balance the top player. Make them post, then sweep or stand up.",
-      "constraints": "No submissions. No strikes.",
-      "win": "Top posts both hands, or you sweep or stand up."
+      "task": "Bottom: off-balance the top player first. Then tie up, re-guard, sweep or stand up.",
+      "constraints": "No strikes. No submissions.",
+      "win": "Any scoring action. Bigger changes score more."
     },
     "rules": [
-      "No strikes. This game is about balance and control.",
-      "Positions: mount, closed guard or half guard. In each of these, off-balancing the top player is the bottom player's first defense.",
+      "No strikes.",
+      "No head contact.",
+      "No submissions.",
+      "Positions: mount and closed guard. In both, off-balancing the top player is the bottom player's first defense.",
       "Top keeps one hand free and raised at all times, and may switch hands.",
-      "Both of top's hands on the mat or on the bottom player for more than 2 seconds is a point to bottom.",
-      "Play is continuous. A point doesn't stop play. After a sweep, keep going with roles swapped: the new top player raises a hand. If bottom stands up, restart in the starting position.",
-      "Rounds of 2 to 3 minutes. Start each round in a different position."
+      "Both of top's hands on the mat or on the bottom player for more than 2 seconds is a two-hand post.",
+      "Play is continuous. A point doesn't stop play. After a tie-up point, bottom lets go and play goes on. After a sweep, keep going with roles swapped: the new top player raises a hand. If bottom stands up, restart in the starting position.",
+      "Rounds of 2 to 3 minutes. Start each round in a different position. Switch roles each round."
     ],
-    "scoring": "Top: 1 for every 15 seconds held without a two-hand post. Bottom: 1 for forcing a two-hand post, 2 for a sweep or a stand-up.",
+    "scoring": "Bottom: 1 for trapping the free hand for 3 seconds, 2 for forcing a two-hand post or recovering guard from mount, 3 for a sweep or stand-up. Top: 1 for every 15 seconds held with a hand free. Time with the free hand trapped doesn't count.",
     "reset": "Play through every point. Only a stand-up sends you back to the start.",
     "kneesElbows": {
       "status": "none"
     },
-    "mmaLink": "You can't hit what you can't hold. Ground and pound starts with being able to free a hand without losing position.",
+    "mmaLink": "You can't hit what you can't hold. Ground and pound starts with freeing a hand without losing position. On the bottom, you're losing the round while you wait. A tie-up buys time. An off-balance, sweep or get-up changes the fight. The scoring ranks them that way.",
     "variations": [
-      "Harder: the top player can tap the bottom player's shoulders and chest with an open palm, no impact (see Palms Down).",
+      "Easier: top scores every 10 seconds, and bottom scores only for a two-hand post or a sweep.",
+      "Harder: a tie-up only scores if bottom moves to a better position within 3 seconds.",
+      "Harder: the top player can tap the bottom player's shoulders and chest with an open palm, no impact (see Palms Down). Bottom scores 1 for each touch blocked.",
       "Harder still: the top player throws controlled body shots into a pad held on the bottom player's chest.",
-      "The bottom player scores 1 for trapping the free wrist for 3 seconds.",
-      "Add the wall: start with the bottom player's head near the wall so they can use it to stand up."
+      "Bottom's back on the wall: play Wall Walk Race."
     ],
-    "coachNotes": "This game trains both players. The top player learns to stay balanced with a hand free. The bottom player learns that off-balancing is the first defense against ground and pound. Expect the top player to be stiff and wide at first, and the bottom player to push with the arms. Resist coaching knees and hips. The game will do it.",
+    "coachNotes": "This game trains both players. The top player learns to stay balanced with a hand free. The bottom player learns that off-balancing is the first defense against ground and pound. Expect the top player to be stiff and wide at first, and the bottom player to push with the arms. Bottom players often settle for the tie-up because it feels safe. The scoring makes it worth the least, so look for them using it to move, not to stall. Resist coaching knees, hips and frames. Ask: 'What gave you space?'",
     "keyBehaviours": [
       "Top: a base that adapts to the bottom player",
       "Top: switching the free hand to rebalance",
       "Top: using hips and weight instead of hands",
       "Bottom: bumping and shifting the hips to tip the top player",
       "Bottom: attacking toward the side of the raised hand",
+      "Bottom: moving off the tie-up instead of holding it",
+      "Bottom: frames and hip movement to re-guard from mount",
       "Bottom: going straight from an off-balance into a sweep"
-    ],
-    "skills": [
-      "gnp-one-hand-free",
-      "bottom-sweep"
-    ],
-    "alsoTrains": [
-      "bottom-guard-strikes",
-      "bottom-tie-up",
-      "bottom-frames",
-      "base-posture"
     ],
     "continuous": true
   },
@@ -3381,7 +3392,7 @@ window.ECO_GAMES = [
       "bottom-frames",
       "bottom-sweep"
     ],
-    "setup": "Start in mount, closed guard or half guard (change each round). Top has one hand free and raised, as in One Hand Free.",
+    "setup": "Start in mount or closed guard (change each round). Top has one hand free and raised, as in One Hand Free.",
     "problem": "The next step after One Hand Free. The top player can now place an open palm on the chest or shoulders, but it only counts if they still hold position afterwards.",
     "a": {
       "task": "Top: place open-palm touches without losing position.",
@@ -3420,74 +3431,6 @@ window.ECO_GAMES = [
       "Switching the free hand",
       "Bottom moving on the touch",
       "Light, consistent contact"
-    ],
-    "continuous": true
-  },
-  {
-    "slug": "tie-up-or-get-up",
-    "name": "Tie Up or Get Up",
-    "discipline": "ground",
-    "level": "foundation",
-    "core": [
-      "ground control"
-    ],
-    "weapons": [
-      "ground control"
-    ],
-    "tags": [
-      "bottom",
-      "tie-ups",
-      "frames",
-      "sweeps",
-      "no strikes"
-    ],
-    "skills": [
-      "bottom-tie-up",
-      "bottom-frames",
-      "bottom-guard-strikes",
-      "bottom-sweep"
-    ],
-    "alsoTrains": [
-      "getup-open",
-      "gnp-one-hand-free"
-    ],
-    "setup": "Start in mount, half guard or closed guard (rotate each round). Top keeps one hand free and raised.",
-    "problem": "A game for the bottom player. Top is holding a hand free to strike. Bottom shuts that down by tying up, wins space back with frames, or gets out.",
-    "a": {
-      "task": "Top: hold position with a hand free and raised.",
-      "constraints": "A hand free at all times. Switching hands is fine. No strikes, no submissions.",
-      "win": "Every 20 seconds held with a hand free."
-    },
-    "b": {
-      "task": "Bottom: tie up, re-guard, sweep or get up.",
-      "constraints": "No strikes, no submissions.",
-      "win": "Any scoring action. Bigger changes score more."
-    },
-    "rules": [
-      "No strikes. No submissions.",
-      "No head contact.",
-      "Top always keeps one hand free and raised.",
-      "Play is continuous. A point doesn't stop play. After a tie-up point, bottom lets go and play goes on. After a sweep, keep going with roles swapped. After a stand-up, restart.",
-      "Rounds of 2 to 3 minutes. Change the starting position each round."
-    ],
-    "scoring": "Bottom: 1 for trapping the free hand for 3 seconds, 2 for recovering guard from mount or half guard, 3 for a sweep or stand-up. Top: 1 for every 20 seconds held with a hand free.",
-    "reset": "Only a stand-up sends you back to the start.",
-    "kneesElbows": {
-      "status": "none"
-    },
-    "mmaLink": "On the bottom in MMA you're losing the round while you wait. A tie-up buys time. A frame, sweep or get-up changes the fight. The scoring ranks them that way.",
-    "variations": [
-      "Harder: top can place open-palm touches (see Palms Down), and bottom scores for each one blocked.",
-      "Bottom's back on the wall: a wall walk to standing scores 3.",
-      "A tie-up only scores if bottom moves to a better position within 3 seconds."
-    ],
-    "coachNotes": "Players often settle for the tie-up because it feels safe. The scoring makes it worth the least. Look for bottom players using the tie-up to move, not to stall. Don't name frames or hip escapes first. Ask: 'What gave you space?'",
-    "keyBehaviours": [
-      "Controlling the free hand",
-      "Frames on the hips and neck",
-      "Hip movement to re-guard",
-      "Moving off the tie-up",
-      "Sweeps timed to top's weight shifts"
     ],
     "continuous": true
   },

@@ -230,7 +230,11 @@
       ${hiddenCount ? `<p class="hidden-note">${hiddenCount} game${hiddenCount > 1 ? "s need" : " needs"} knees or elbows and ${hiddenCount > 1 ? "are" : "is"} hidden. <button class="linkish" type="button" data-set="ke:1">Show ${hiddenCount > 1 ? "them" : "it"}</button></p>` : ""}`;
   }
 
+  // Old game addresses that now live under another game (merged or renamed)
+  const MOVED_GAMES = { "tie-up-or-get-up": "one-hand-free" };
+
   function viewGame(slug) {
+    if (MOVED_GAMES[slug]) { setTimeout(() => location.replace(`#/games/${MOVED_GAMES[slug]}`)); return ""; }
     const g = bySlug(slug);
     if (!g || g.external) return viewNotFound();
     const list = GAMES.filter((x) => !x.external && x.discipline === g.discipline && visible(x));

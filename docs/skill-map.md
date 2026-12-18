@@ -165,7 +165,7 @@ Not mapped or audited: pure submissions (chokes and joint locks other than the M
 | `off-the-wall` | clinch-cage-attack, clinch-cage-escape, clinch-underhooks | clinch-inside-position, cage-awareness, base-posture, off-balance |
 | `level-change-tag` | td-level-change, tdd-sprawl, tdd-frames | td-shot, range, entries |
 | `get-up` | getup-wall | mat-return, hand-fight, clinch-underhooks, base-posture |
-| `one-hand-free` | gnp-one-hand-free | bottom-tie-up, bottom-sweep, bottom-frames, base-posture |
+| `one-hand-free` | gnp-one-hand-free, bottom-sweep, bottom-tie-up, bottom-frames | bottom-guard-strikes, base-posture, getup-open |
 | `posture-up` | gnp-guard-posture, bottom-guard-strikes | gnp-one-hand-free, hand-fight |
 | `pass-and-hold` | gnp-pass-to-strike | gnp-one-hand-free, bottom-frames, getup-open |
 | `bjj-slime-mold` | (link out, excluded) | |
@@ -248,10 +248,10 @@ Status uses primary games only: **well** = 2 or more, **thin** = 1, **missing** 
 | gnp-ride | important | none | none | missing | scramble-starts, keep-the-back |
 | gnp-turtle | important | none | none | missing | sprawl-and-punish, stand-and-return S\*, guillotine-tax S\* |
 | gnp-standing-over | later | none | none | missing | (stand-in-guard S) |
-| bottom-guard-strikes | core | posture-up | none | thin | tie-up-or-get-up, stand-in-guard |
-| bottom-tie-up | important | none | one-hand-free | missing | palms-down, tie-up-or-get-up |
-| bottom-frames | important | none | one-hand-free, pass-and-hold | missing | tie-up-or-get-up, stand-in-guard S\* |
-| bottom-sweep | important | none | one-hand-free | missing | tie-up-or-get-up, wall-walk-race |
+| bottom-guard-strikes | core | posture-up | one-hand-free | thin | stand-in-guard |
+| bottom-tie-up | important | one-hand-free | none | thin | palms-down |
+| bottom-frames | important | one-hand-free | pass-and-hold | thin | stand-in-guard S\* |
+| bottom-sweep | important | one-hand-free | none | thin | wall-walk-race |
 | bottom-back-defense | important | none | none | missing | keep-the-back, stand-and-return S\* |
 | sub-guillotine | important | none | none | missing | guillotine-tax, sprawl-and-punish S\* |
 | sub-back-take | important | none | none | missing | stand-and-return, keep-the-back |
@@ -331,7 +331,7 @@ Unless a game says otherwise: no head contact (strikes go to the body, shoulders
 | # | Game (slug) | Level | Weapons · K/E | Problem | Primary · S\* |
 |---|---|---|---|---|---|
 | 19 | **Palms Down** (`palms-down`) | foundation | ground strikes (open-palm touch) · n/a | The next step after One Hand Free. Top scores an open-palm touch to the chest or shoulders only if position holds through the touch. Bottom scores by trapping the free hand, sweeping or getting up. Force is called as in Light Hands. | gnp-targets, gnp-one-hand-free, force-regulation, bottom-tie-up |
-| 20 | **Tie Up or Get Up** (`tie-up-or-get-up`) | foundation | ground control · n/a | A bottom-player game from mount, half guard and closed guard. Top keeps a hand free (no strikes). Bottom scores 1 for tying the free hand up for 3 seconds, 2 for re-guarding off a frame, 3 for a sweep or get-up. | bottom-tie-up, bottom-frames, bottom-guard-strikes, bottom-sweep |
+| 20 | ~~**Tie Up or Get Up** (`tie-up-or-get-up`)~~ Merged into One Hand Free (Dec 2026), which now uses mount and closed guard only. | foundation | ground control · n/a | Was: a bottom-player game from mount, half guard and closed guard. Top keeps a hand free (no strikes). Bottom scores 1 for tying the free hand up for 3 seconds, 2 for re-guarding off a frame, 3 for a sweep or get-up. | bottom-tie-up, bottom-frames, bottom-guard-strikes, bottom-sweep |
 | 21 | **Wall Walk Race** (`wall-walk-race`) | foundation | ground control · n/a | Bottom player's back is on the cage with the top player in their guard, hand free. Bottom scores by wall-walking up or sweeping. Top scores by bringing a rising bottom player back down. | getup-wall, bottom-sweep, mat-return |
 | 22 | **Keep the Back** (`keep-the-back`) W2 | intermediate | ground control (palm touches as progression) · n/a | A has the back with a seatbelt and one hook and must keep it with a hand free. B scores by stripping hands, turning in, or standing. | bottom-back-defense, sub-back-take, gnp-ride, gnp-one-hand-free |
 | 23 | **Stand in Guard** (`stand-in-guard`) | intermediate | ground control · n/a | Top stands in the bottom player's open guard and scores by passing to a hand-free hold or posturing for 3 seconds. Bottom scores by breaking posture, sweeping, or standing up and separating (body-only touch up-kicks are an optional progression). | gnp-guard-posture, gnp-pass-to-strike, bottom-guard-strikes, int-getup-strike · S\* bottom-frames |
@@ -418,8 +418,7 @@ Round structure follows the house default: beginners 3 minutes, intermediate 4�
   1. `punch-to-shot`: hide the level change behind strikes.
   2. `land-and-lock`: the takedown only counts once you have a hand free.
   3. `palms-down`: hold position and land controlled touches. Force is called by the partner.
-  4. `tie-up-or-get-up`: flip the focus to the bottom player's answers.
-  5. `wall-walk-race`: the same problem with the cage behind the bottom player.
+  4. `wall-walk-race`: the same problem with the cage behind the bottom player.
 - **Knees/elbows:** none.
 - **Live:** 2 × 5 minutes of MMA sparring with body-only strikes standing and open-palm touches on the ground. Add Light Hands throughout.
 - **Feedback:** "What did you do in the first two seconds after landing? Bottom: what made them post?"

@@ -22,7 +22,7 @@ Organize striking around these problems, not a list of techniques: **straight st
 
 ### Ground & pound principle (user's framing)
 
-A core ground-fighting foundation game (One Hand Free): top player keeps balance and control **with at least one hand free and raised to strike** (may switch hands as needed), but **no strikes are thrown** — the focus is control. The bottom player's main objective is to **off-balance the top player** (forcing a two-hand post), then sweep or get up. Played continuously in mount, closed guard and half guard. Progress by adding light touches, then controlled strikes.
+A core ground-fighting foundation game (One Hand Free): top player keeps balance and control **with at least one hand free and raised to strike** (may switch hands as needed), but **no strikes are thrown** — the focus is control. The bottom player's main objective is to **off-balance the top player** (forcing a two-hand post), then tie up the free hand, re-guard, sweep or get up (a tie-up scores least, a sweep or stand-up most). Played continuously in mount and closed guard only: in half guard there's no straightforward off-balance and the bottom player's answer is mostly getting up, which Wall Walk Race covers. Progress by adding light touches, then controlled strikes.
 
 ### Go-to resources
 
@@ -61,7 +61,7 @@ Many players (non–Muay Thai folks) can't or won't train elbows/knees. Every st
 - **Both sides:** wherever possible a game should develop skills for *both* players. Give each corner a real problem and a way to score, not a passive "feeder" role. (A one-sided role is fine when it's the point of the game, but say why.)
 - **Continuous:** where it makes sense, a point doesn't stop play (`continuous: true`). After a sweep or reversal, roles swap and play goes on; only clear separations (a stand-up, a walk-out) restart. Holds score per time held ("1 for every 15 seconds") instead of ending the round. Keep resets for read-and-react exchanges, takedown finishes (safety), and deliberate restart games.
 - **Rounds:** suggest rounds of at least 2 minutes (usually 2–3, with ~1 minute rest) for most games.
-- **Positions:** name positions (mount, closed guard, half guard, side control, back) and choose them for the problem. E.g. One Hand Free uses mount, closed guard and half guard, where off-balancing the top player is the bottom player's first defense.
+- **Positions:** name positions (mount, closed guard, half guard, side control, back) and choose them for the problem. E.g. One Hand Free uses mount and closed guard, where off-balancing the top player is the bottom player's first defense.
 
 ### No head contact
 

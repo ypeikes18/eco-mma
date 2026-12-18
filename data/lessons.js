@@ -155,22 +155,18 @@ window.ECO_LESSONS = [
     "games": [
       {
         "slug": "one-hand-free",
-        "why": "Mount, closed guard and half guard. Top keeps a hand free; bottom off-balances."
+        "why": "Mount and closed guard. Top keeps a hand free. Bottom off-balances first, then ties up, re-guards, sweeps or gets up."
       },
       {
         "slug": "posture-up",
-        "why": "The same problem from inside the closed guard."
-      },
-      {
-        "slug": "tie-up-or-get-up",
-        "why": "Flip the focus to the bottom player: tie up, frame, or get out."
+        "why": "Zoom in on the closed guard. Before top can free a hand, they have to posture up."
       },
       {
         "slug": "wall-walk-race",
-        "why": "Now the bottom player has a wall to stand up on."
+        "why": "Guard and half guard with a wall behind the bottom player. Here getting up is the main answer."
       }
     ],
-    "live": "2 × 5 min: MMA grappling, no strikes, played continuously. Top players score by holding a hand free for 3 seconds. Bottom players score by off-balancing, sweeping or standing up.",
+    "live": "2 × 5 min: MMA grappling, no strikes, played continuously. Top players score by holding a hand free for 3 seconds. Bottom players score by off-balancing, tying up the free hand, sweeping or standing up.",
     "feedback": "Top: what kept you balanced? Bottom: what made them post?",
     "context": "Ground strikes only work from a position you can hold, and the person underneath only escapes by breaking that position. Both players learn the ground fight's main problem here, before any strikes are added in From the shot to the pound.",
     "leadsTo": [
@@ -404,10 +400,6 @@ window.ECO_LESSONS = [
       {
         "slug": "palms-down",
         "why": "Hold the position and land controlled touches. The partner calls the force."
-      },
-      {
-        "slug": "tie-up-or-get-up",
-        "why": "Flip the focus to the bottom player's answers."
       },
       {
         "slug": "wall-walk-race",

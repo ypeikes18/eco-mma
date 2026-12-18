@@ -71,6 +71,10 @@ Current lessons:
    - Nothing fits, or the lesson already has 5 games → propose a new lesson in the right track, with its `after`/`leadsTo` links, and add the matching `leadsTo` to the Fundamentals lessons that feed it.
 4. Place the game in `games.js` inside its lane group: regular games by level, layers at the end of the lane.
 
+## Removing, merging or renaming a game
+
+Delete it from `games.js` (or keep the surviving slug), take it out of every lesson, and fix any text that names it. Add the old slug to `MOVED_GAMES` in `assets/app.js` so old links land on the game that replaced it. Update `docs/skill-map.md` if skill coverage changes.
+
 ## Adding a new kind of category
 
 Example: a new track, or a new core idea.
