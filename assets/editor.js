@@ -50,7 +50,28 @@
     panel.querySelector(".ed-save").disabled = false;
     setMsg("Unsaved changes. The page shows them as you type.", "warn");
     clearTimeout(redrawTimer);
-    redrawTimer = setTimeout(() => window.ECO_RENDER && window.ECO_RENDER(), 120);
+    redrawTimer = setTimeout(redraw, 120);
+  }
+
+  // Redraw the page. On a lesson page, keep the rules of the game being edited open.
+  function redraw() {
+    if (window.ECO_RENDER) window.ECO_RENDER();
+    if (cur && cur.kind === "game") {
+      const link = document.querySelector(`.sequence a[href="#/games/${CSS.escape(cur.slug)}"]`);
+      const peek = link && link.closest("li")?.querySelector("details.peek");
+      if (peek) peek.open = true;
+    }
+  }
+
+  const gameTarget = (slug) => {
+    const index = GAMES.findIndex((g) => g.slug === slug);
+    return index < 0 ? null : { kind: "game", list: GAMES, index, slug };
+  };
+  // Edit a game from a lesson page, then come back to the lesson
+  function editGameFromLesson(slug) {
+    const back = route();
+    if (cur && !closePanel(true)) return;
+    openPanel(gameTarget(slug), back && back.kind === "lesson" ? back : null);
   }
 
   // ── Field builders (each reads and writes cur.draft) ────
@@ -177,7 +198,8 @@
         const ta = h("textarea", { rows: 1, value: s.why || "", placeholder: "Why this game, after the one before" });
         ta.addEventListener("input", () => { autoSize(ta); s.why = ta.value; set("games", arr); });
         requestAnimationFrame(() => autoSize(ta));
-        return h("div", { class: "ed-item ed-item-game" }, h("div", { class: "ed-stack" }, sel, ta), itemButtons(arr, i, "games", draw));
+        const editGame = h("button", { type: "button", class: "ed-link", onclick: () => editGameFromLesson(s.slug) }, "Edit this game's rules");
+        return h("div", { class: "ed-item ed-item-game" }, h("div", { class: "ed-stack" }, sel, ta, editGame), itemButtons(arr, i, "games", draw));
       }), h("button", { type: "button", class: "ed-add", onclick: () => { arr.push({ slug: opts[0][0], why: "" }); set("games", arr); draw(); } }, "+ Add a game"));
     };
     draw();
@@ -214,28 +236,38 @@
     msgEl.replaceChildren(text, items.length ? h("ul", {}, items.map((x) => h("li", {}, x))) : "");
   }
 
-  function openPanel() {
-    const r = route();
+  function openPanel(target, returnTo = null) {
+    const r = target || route();
     if (!r) return;
-    cur = { ...r, original: clone(r.list[r.index]) };
+    cur = { ...r, returnTo, original: clone(r.list[r.index]) };
     cur.draft = r.list[r.index] = clone(cur.original);
     dirty = false;
     msgEl = h("div", { class: "ed-msg" });
     panel.replaceChildren(
       h("div", { class: "ed-head" },
-        h("div", {}, h("strong", {}, `Editing this ${cur.kind}`), h("span", { class: "ed-slug" }, cur.slug)),
+        h("div", {}, h("strong", {}, cur.returnTo ? `Editing ${cur.draft.name}` : `Editing this ${cur.kind}`), h("span", { class: "ed-slug" }, cur.returnTo ? "a game in this lesson" : cur.slug)),
         h("div", { class: "ed-actions" },
+          cur.returnTo ? h("button", { type: "button", onclick: () => { const back = cur.returnTo; if (closePanel(true)) openPanel(back); } }, "Back to lesson") : null,
           h("button", { type: "button", class: "ed-save", disabled: true, onclick: saveDraft }, "Save"),
           h("button", { type: "button", onclick: () => closePanel(true) }, "Close"))),
       msgEl,
       h("form", { class: "ed-form", onsubmit: (e) => e.preventDefault() }, cur.kind === "game" ? gameForm() : lessonForm()));
-    setMsg("Change anything below. The page updates as you type. Save checks it and writes it to the data file.");
+    setMsg(cur.returnTo
+      ? "You're editing the game itself, so changes show up everywhere it's used. Save it, then go back to the lesson."
+      : "Change anything below. The page updates as you type. Save checks it and writes it to the data file.");
     document.body.classList.add("ed-editing");
+    if (cur.returnTo) {
+      redraw();
+      // Coming from a lesson you're after the rules: fold Basics and start at How to play
+      const secs = panel.querySelectorAll(".ed-sec");
+      if (secs[0]) secs[0].open = false;
+      if (secs[1]) secs[1].scrollIntoView({ block: "start" });
+    }
   }
 
   function closePanel(ask) {
     if (dirty && ask && !confirm("Drop your unsaved changes?")) return false;
-    if (cur && dirty) { cur.list[cur.index] = clone(cur.original); window.ECO_RENDER && window.ECO_RENDER(); }
+    if (cur && dirty) { cur.list[cur.index] = clone(cur.original); if (window.ECO_RENDER) window.ECO_RENDER(); }
     cur = null; dirty = false;
     panel.replaceChildren();
     document.body.classList.remove("ed-editing");
@@ -305,6 +337,19 @@
   window.addEventListener("hashchange", onHash);
   window.addEventListener("beforeunload", (e) => { if (dirty) { e.preventDefault(); e.returnValue = ""; } });
   new MutationObserver(() => { openBtn.hidden = !route() || !!cur; }).observe(document.body, { attributes: true, attributeFilter: ["class"] });
+  // On lesson pages, put an "Edit game" button beside each game (redone after every redraw)
+  function addPageButtons() {
+    const r = route();
+    if (!r || r.kind !== "lesson") return;
+    document.querySelectorAll(".sequence > li h3 > a[href^='#/games/']").forEach((a) => {
+      if (a.parentElement.querySelector(".ed-inline")) return;
+      const slug = decodeURIComponent(a.getAttribute("href").split("/").pop());
+      a.after(h("button", { type: "button", class: "ed-inline", onclick: () => editGameFromLesson(slug) }, "Edit game"));
+    });
+  }
+  const mainEl = document.getElementById("main");
+  if (mainEl) new MutationObserver(addPageButtons).observe(mainEl, { childList: true });
+  addPageButtons();
   onHash();
   refreshBar();
 })();
