@@ -153,7 +153,7 @@
       <section class="hero">
         <div>
           <h1><span class="line line-red">Learn to fight</span><span class="line line-blue">by playing</span><span class="line">the fight.</span></h1>
-          <p class="lede">Games and lesson plans for MMA, built on the constraints-led approach. Two partners, a problem to solve, and rules that draw out the skill. No lines of drills, and no head contact unless you choose it.</p>
+          <p class="lede">Games and lesson plans for MMA, built on the constraints-led approach. Two partners, a problem to solve, and rules that draw out the skill. No lines of drills, no coach needed, and no head contact.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#/games">Browse games</a>
             <a class="btn" href="#/lessons/${inTrack("fundamentals")[0]?.slug || ""}">Start the fundamentals</a>
@@ -175,6 +175,7 @@
       <h2>How the games work</h2>
       <div class="principles">
         <div><h3>A problem, not a technique</h3><p>Each game gives both players a goal and a few rules. The rules make good solutions more likely, and players find them by playing against real resistance.</p></div>
+        <div><h3>No coach needed</h3><p>All you need is a partner, a timer and some mats. Each game tells both players what to do and how to win, and each lesson ends with questions for you and your partner. Coaches are welcome to run them too.</p></div>
         <div><h3>No head contact</h3><p>Every game is played without head contact. Strikes go to the body, shoulders and legs, so you can explore and make mistakes without getting hurt.</p></div>
         <div><h3>Knees and elbows are optional</h3><p>Games that need knees or elbows are marked. Switch them off under “Your training” and those games drop out of the lists.</p></div>
       </div>`;
@@ -270,8 +271,7 @@
           <section class="panel"><h2>Make it easier or harder</h2>${ul(g.variations)}</section>
         </div>
         <aside class="game-side">
-          <section class="panel panel-ink"><h2>Coach notes</h2><p>${esc(g.coachNotes)}</p></section>
-          <section class="panel"><h2>What to look for</h2>${ul(g.keyBehaviours)}</section>
+          <section class="panel"><h2>What this game builds</h2>${ul(g.keyBehaviours)}</section>
           ${g.mmaLink ? `<section class="panel"><h2>Toward MMA</h2><p>${esc(g.mmaLink)}</p></section>` : ""}
           ${skills.length ? `<section class="panel"><h2>Skills it trains</h2><ul class="plain">${skills.map((s) => `<li><a href="#/skills/${s.id}">${esc(s.name)}</a></li>`).join("")}</ul>${also.length ? `<p class="also">Also works on ${also.map((s) => `<a href="#/skills/${s.id}">${esc(s.name.toLowerCase())}</a>`).join(", ")}.</p>` : ""}</section>` : ""}
           ${lessons.length ? `<section class="panel"><h2>Used in</h2><ul class="plain">${lessons.map((l) => `<li><a href="#/lessons/${l.slug}">${esc(l.name)}</a></li>`).join("")}</ul></section>` : ""}
@@ -382,7 +382,7 @@
       <div class="notice notice-safe"><strong>Rounds</strong><p>${esc(l.rounds)} Every game is played without head contact.</p></div>
       ${fits}
       <ol class="sequence">${steps}<li class="live"><h3>Live round</h3><p>${esc(l.live)}</p></li></ol>
-      <section class="panel"><h2>Talk it through</h2><p>${esc(l.feedback)}</p></section>
+      <section class="panel"><h2>Talk it over with your partner</h2><p>${esc(l.feedback)}</p></section>
       <button class="btn btn-small print-btn" type="button" data-print>Print this lesson</button>
       ${t ? lessonNext(l, t, prev, next) : ""}`;
   }
@@ -436,7 +436,7 @@
       <div class="prose">
         <h1>The approach</h1>
         <p class="lede">Fighting is a relationship between two moving people. Distance, posture, openings and threats change all the time. So we learn it by meeting a scaled-down version of the real thing again and again, instead of rehearsing techniques against nobody.</p>
-        <p>This is the <strong>constraints-led approach</strong>, which comes from a field called ecological dynamics. The coach designs games whose rules make good solutions likely to appear, then mostly stays out of the way while players find them.</p>
+        <p>This is the <strong>constraints-led approach</strong>, which comes from a field called ecological dynamics. Each game has rules that make good solutions likely to appear. You and your partner play and find them for yourselves. No coach needed, though a coach can run these games too.</p>
         <h2>The core problems of MMA</h2>
         <p>Rather than a long list of techniques, every game here is built on a small set of problems:</p>
         <ul>
@@ -460,7 +460,7 @@
 
   function viewResources() {
     return `
-      <div class="page-head"><h1>Resources</h1><p>The coaches, researchers and podcasts this site learns from.</p></div>
+      <div class="page-head"><h1>Resources</h1><p>The research, books and podcasts this site learns from.</p></div>
       ${RESOURCES.map((grp) => `
         <section class="lane-group"><h2>${esc(grp.group)}</h2>
           <ul class="res-list">${grp.items.map((r) => `

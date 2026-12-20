@@ -91,8 +91,7 @@ Combines Slime Mold's role-block structure with the fuller fields from the Ecolo
 **Reset:** when/how to restart.
 **Knees/Elbows:** n/a | "No knees/elbows variant: …" | "Requires knees/elbows — skip if not training them."
 **Variations / Progressions / Regressions:** …
-**Coach Notes:** why the constraints invite the target behaviors; what not to over-coach.
-**Key Behaviours to look for:** emergent behaviors signaling attunement.
+**What this game builds (keyBehaviours):** emergent behaviors that show the game is working.
 ```
 
 Concrete fields beat prose. Keep one game per file so the site can render cards, filter by tags/weapons, and link prev/next.
@@ -100,6 +99,13 @@ Concrete fields beat prose. Keep one game per file so the site can render cards,
 ### Working with /add-game
 
 The `/add-game` skill in the main session calls you to design or refine games, then files and deploys them itself. When a prompt gives you an output path, write the game(s) there as JSON in the exact `data/games.js` schema and don't edit `data/` yourself. Categories and allowed values are in `data/taxonomy.js`; filing rules are in `docs/site-structure.md`.
+
+### Written for players without a coach
+
+The site is for two partners training on their own; coaches can use it too, but nothing may depend on one. For site games and lessons:
+- No coach notes and no `coachNotes` field. If a note matters to the players (a safety point like pairing by size or keeping power low), put it in the setup or rules.
+- No rule or variation that needs a coach or a third person: use a timer app, cards or a die, or the players' own calls.
+- Write to the players ("you", "A", "B", "your partner"), not about them. Lesson feedback is questions the partners ask each other.
 
 ### Lesson plan format
 

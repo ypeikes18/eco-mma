@@ -45,6 +45,7 @@ Read every game you're about to add, all of it. Look for:
 
 - Required fields and valid values (lane, level, core, weapons and skill ids from `data/taxonomy.js` and `data/skills.js`).
 - No head contact anywhere: no `headContact` field, no head-contact variations, and the rules say "No head contact."
+- No coach needed: no `coachNotes` field, nothing that needs a coach or third person to run, and safety points (pair by size, keep power low) in the setup or rules.
 - `kneesElbows` is right for the weapons (`requires` or `variant` with a note if knees or elbows appear).
 - Both players have a real task and a way to win.
 - The writing matches the site: plain, short sentences, sentence case, "Harder:" / "Easier:" variations.

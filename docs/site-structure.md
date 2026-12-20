@@ -40,6 +40,7 @@ Flags and kinds:
 Safety fields (every game):
 
 - No head contact, ever: no `headContact` field and no head-contact variations. Rules say "No head contact." and targets are body, shoulders and legs.
+- Written for two partners with no coach: no `coachNotes` field, and no rule that needs a coach or a third person (use a timer, cards or the players' own calls). Safety points go in the setup or rules. `scripts/check.js` errors on `coachNotes` and warns on any mention of a coach.
 - `kneesElbows.status`: `none`, `variant` (note gives the version without them) or `requires` (note tells non-knees/elbows players to skip). A game whose weapons include knees or elbows can't be `none`.
 
 ## Tracks and lessons

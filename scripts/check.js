@@ -34,7 +34,7 @@ GAMES.forEach((g, i) => {
   for (const k of g.core || []) if (!TAX.core[k]) err(`${id}: unknown core idea "${k}"`);
   if (!(g.core || []).length) err(`${id}: needs at least one core idea`);
   for (const w of g.weapons || []) if (!TAX.weapons.includes(w)) err(`${id}: unknown weapon "${w}"`);
-  for (const f of ["setup", "problem", "scoring", "reset", "coachNotes", "mmaLink"]) if (!isStr(g[f])) err(`${id}: missing ${f}`);
+  for (const f of ["setup", "problem", "scoring", "reset", "mmaLink"]) if (!isStr(g[f])) err(`${id}: missing ${f}`);
   for (const f of ["rules", "variations", "keyBehaviours", "tags", "weapons"]) if (!isStrArr(g[f]) || !g[f].length) err(`${id}: ${f} must be a non-empty list of strings`);
   for (const side of ["a", "b"]) for (const f of ["task", "constraints", "win"]) if (!isStr(g[side]?.[f])) err(`${id}: missing ${side}.${f}`);
 
@@ -45,6 +45,9 @@ GAMES.forEach((g, i) => {
   const usesKE = (g.weapons || []).some((w) => w === "knees" || w === "elbows");
   if (usesKE && ke?.status === "none") err(`${id}: weapons include knees/elbows but kneesElbows.status is "none"`);
   if ("headContact" in g) err(`${id}: remove headContact. The site has no head-contact versions`);
+  // Games are for two partners training on their own. No coach notes, and no rule that needs a coach to run it.
+  if ("coachNotes" in g) err(`${id}: remove coachNotes. The site is written for players without a coach`);
+  if (JSON.stringify(g).match(/\bcoach/i)) warn(`${id}: mentions a coach. Games should run with just the two players (use a timer, cards or the players' own calls)`);
   const headLines = [g.setup, g.scoring, ...(g.rules || []), ...(g.variations || []), g.a?.task, g.b?.task].filter(isStr);
   if (headLines.some((t) => /\b(to|touch(es)?|tap(s)?|hit(s)?|on) the (head|face|forehead)\b/i.test(t) && !/\b(no|never|not)\b/i.test(t))) warn(`${id}: text may describe head contact; the site has none`);
 

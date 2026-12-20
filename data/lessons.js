@@ -34,7 +34,7 @@ window.ECO_LESSONS = [
       }
     ],
     "live": "6 min: open body-only striking. Punches and kicks to the body and legs, no head contact.",
-    "feedback": "After the last game, ask: 'When did you get scored on? Where was your guard?'",
+    "feedback": "When did you get scored on? Where was your guard?",
     "context": "Every punch in the fight is a straight or a loop, and each one opens and closes different targets. Later lessons add feints, angles and takedowns on top of this. If the two shapes aren't solid, those layers have nothing to sit on.",
     "leadsTo": [
       "angles-and-low-line",
@@ -102,7 +102,7 @@ window.ECO_LESSONS = [
       }
     ],
     "live": "2 × 3 min: clinch wrestling, no strikes and no takedowns. Score by getting an underhook, turning your partner, or reaching the center from the wall.",
-    "feedback": "Ask: 'Whose hands were inside when the tie happened? What got you off the wall?'",
+    "feedback": "Whose hands were inside when the tie happened? What got you off the wall?",
     "context": "Most MMA takedowns and nearly all clinch strikes start from a tie, and a lot of fights end up against the cage. This lesson is the base for Fight at the fence and for the clinch knees and elbows.",
     "leadsTo": [
       "fight-at-the-fence",
@@ -136,7 +136,7 @@ window.ECO_LESSONS = [
       }
     ],
     "live": "2 × 3 min: wrestling from the feet with controlled finishes. Score for a takedown, a bodylock with hips in, a sprawl that ends on top, or getting up and away.",
-    "feedback": "Ask: 'When did you know the shot or the lock was coming? What did you see or feel first?'",
+    "feedback": "When did you know the shot or the lock was coming? What did you see or feel first?",
     "context": "Many MMA takedowns don't come from a shot across open space. They come from the clinch and against the cage, and the bodylock is the main one. Knowing both ways in is what lets strikers stay standing, and lets wrestlers hide their entries later on.",
     "leadsTo": [
       "strikes-meet-takedowns",
@@ -197,7 +197,7 @@ window.ECO_LESSONS = [
       }
     ],
     "live": "2 × 4 min: slow MMA. Body-only strikes at light contact, ties and controlled takedowns allowed. Play at a pace where both players can think.",
-    "feedback": "Ask: 'Which phase felt most at home? Which one do you want to avoid?' That answer is a good guide to which Fight craft lesson to play next.",
+    "feedback": "Which phase felt most at home? Which one do you want to avoid? That answer is a good guide to which Fight craft lesson to play next.",
     "context": "Most of the site trains one phase at a time. This lesson strings them together so players feel how one phase leads into the next, which is what the MMA lessons in Fight craft are built on.",
     "leadsTo": [
       "strikes-meet-takedowns",
@@ -239,7 +239,7 @@ window.ECO_LESSONS = [
       }
     ],
     "live": "2 × 4 min: body and leg kickboxing starting at the wall. No head contact. Optional Tempo Thief layer.",
-    "feedback": "Ask: 'Where was your lead foot when you scored? When did the wall start to matter?'"
+    "feedback": "Where was your lead foot when you scored? When did the wall start to matter?"
   },
   {
     "slug": "read-and-hide",
@@ -272,7 +272,7 @@ window.ECO_LESSONS = [
       }
     ],
     "live": "2 × 4 min: body and leg kickboxing with the Tempo Thief layer. No head contact.",
-    "feedback": "Ask: 'What did your partner do right before they attacked? What did you do that they kept reading?'"
+    "feedback": "What did your partner do right before they attacked? What did you do that they kept reading?"
   },
   {
     "slug": "strikes-meet-takedowns",
@@ -341,7 +341,7 @@ window.ECO_LESSONS = [
       }
     ],
     "live": "5 min: MMA grappling starting from a shot, no strikes. Sprawls and get-ups score, and top players score by holding with a hand free for 3 seconds. Controlled finishes, live only between experienced wrestlers or judoka.",
-    "feedback": "Ask: 'When did you know the shot was coming? What gave your back away?'"
+    "feedback": "When did you know the shot was coming? What gave your back away?"
   },
   {
     "slug": "fight-at-the-fence",
@@ -374,7 +374,7 @@ window.ECO_LESSONS = [
       }
     ],
     "live": "2 × 5 min: MMA sparring starting at the wall. Body-only strikes, controlled takedowns. No head contact.",
-    "feedback": "Ask: 'What got you off the wall? What kept them there?'"
+    "feedback": "What got you off the wall? What kept them there?"
   },
   {
     "slug": "shot-to-pound",
@@ -407,7 +407,7 @@ window.ECO_LESSONS = [
       }
     ],
     "live": "2 × 5 min: MMA sparring with body-only strikes standing and open-palm touches on the ground. No head contact. Add the Light Hands layer throughout.",
-    "feedback": "Ask: 'What did you do in the first two seconds after landing?' Bottom players: 'What made them post?'"
+    "feedback": "What did you do in the first two seconds after landing? Bottom: what made them post?"
   },
   {
     "slug": "top-and-bottom",
@@ -435,7 +435,7 @@ window.ECO_LESSONS = [
       }
     ],
     "live": "2 × 5 min: MMA grappling, no strikes, played continuously. Top scores by holding a hand free for 3 seconds. Bottom scores by sweeping, standing up or escaping the back.",
-    "feedback": "Top: 'When could you free a hand, and when couldn't you?' Bottom: 'What gave you the space to get up?'"
+    "feedback": "Top: when could you free a hand, and when couldn't you? Bottom: what gave you the space to get up?"
   },
   {
     "slug": "clinch-strikes",
@@ -465,7 +465,7 @@ window.ECO_LESSONS = [
       }
     ],
     "live": "2 × 3 min: Muay Thai clinch with knees to the body and elbows to the shoulders only. Light contact, no head contact.",
-    "feedback": "Ask: 'What did you have to win before a knee was open?'"
+    "feedback": "What did you have to win before a knee was open?"
   },
   {
     "slug": "phase-control",
@@ -503,6 +503,6 @@ window.ECO_LESSONS = [
       }
     ],
     "live": "Choose Your Fight is the live round: 2 × 5 min at controlled body contact, with the Down by Three layer. No head contact.",
-    "feedback": "Ask: 'When did you know which phase they wanted? What did you do to keep the fight in yours?'"
+    "feedback": "When did you know which phase they wanted? What did you do to keep the fight in yours?"
   }
 ];

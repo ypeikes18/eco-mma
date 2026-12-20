@@ -54,7 +54,6 @@ window.ECO_GAMES = [
       "Easier: one player attacks and the other only defends. Switch every 30 seconds.",
       "Harder: add a takedown threat. Touching both of your partner's hips scores 2 and stops the exchange."
     ],
-    "coachNotes": "Don't coach the feet. A center-line target draws out rotation, level changes and range management on its own. When someone falls in on the cross, let the counter score teach it instead of a correction.",
     "keyBehaviours": [
       "Linear in-and-out movement",
       "Level changes",
@@ -121,7 +120,6 @@ window.ECO_GAMES = [
       "Make the flank worth 2 and the shoulder worth 1.",
       "Easier: one player loops and the other only defends, using pulls and fades."
     ],
-    "coachNotes": "Let players discover how turning the body opens and closes each target. Early attempts will look clumsy. That's part of learning, not a problem to fix.",
     "keyBehaviours": [
       "Rotational shots",
       "Guard placement that responds to the threat",
@@ -188,7 +186,6 @@ window.ECO_GAMES = [
       "Loops player gets the low round kick.",
       "Add the cage: one player starts with back near the wall."
     ],
-    "coachNotes": "This is a decision-making game. Each player keeps choosing where the guard goes and when an attack is worth the risk. A good question between rounds: 'Where was your guard when you scored?'",
     "keyBehaviours": [
       "Guard placement decisions",
       "Protecting one zone while attacking another",
@@ -259,7 +256,6 @@ window.ECO_GAMES = [
       "Redirecting a teep and stepping to an angle scores 2.",
       "Put a wall behind one player."
     ],
-    "coachNotes": "Players find the teep's range on their own. Watch for some learning to stop forward pressure with it, and others learning to draw the teep out and counter it.",
     "keyBehaviours": [
       "Using the teep to stop pressure",
       "Redirecting and parrying teeps",
@@ -327,7 +323,6 @@ window.ECO_GAMES = [
       "Calf kicks only.",
       "Harder, for grapplers: a caught kick can be turned into a takedown attempt."
     ],
-    "coachNotes": "Let players find the link between a looping punch and a round kick: the same rotation at a different height. Don't teach the check. Score it, and players will find it.",
     "keyBehaviours": [
       "Kicking off a looping punch",
       "Checking and evading kicks",
@@ -397,7 +392,6 @@ window.ECO_GAMES = [
       "A can throw one punch before the kick.",
       "Catch to Takedown (grapplers only): after a catch, B can turn the caught kick into a takedown. B scores 2 for a takedown that ends on top with a hand free. A scores 2 for freeing the leg and firing back."
     ],
-    "coachNotes": "The choice between two kicks is what keeps this game honest. If A always throws the same kick, B just runs a planned answer. Keep both options live.",
     "keyBehaviours": [
       "Reading kick shapes early",
       "Choosing the defense in the moment",
@@ -467,7 +461,6 @@ window.ECO_GAMES = [
       "Long guard: B extends the arms as a frame to keep strikes at a distance.",
       "Put a wall behind B."
     ],
-    "coachNotes": "Defense is mostly a problem of perception: where is the strike coming from, and where is it going? Don't prescribe a block. Over a few rounds, B should look less rigid and more relaxed.",
     "keyBehaviours": [
       "Choosing between evade, block and redirect",
       "Long-guard framing",
@@ -548,7 +541,6 @@ window.ECO_GAMES = [
       "Takedown threat: a two-hand hip touch after a missed kick scores 2.",
       "Layer Tempo Thief to punish kicking on a predictable beat."
     ],
-    "coachNotes": "Don't teach the check or where to put weight. The scoring makes a planted lead leg expensive, and players will find lighter stances, lifts and steps on their own. Compare rounds: ask what changed when the stances were open.",
     "keyBehaviours": [
       "A lighter lead leg under threat",
       "Checking or lifting in time",
@@ -618,7 +610,6 @@ window.ECO_GAMES = [
       "Rear weapons only: cross and rear kick.",
       "Advanced: allow stance switches. Switching and landing in the same exchange scores 2."
     ],
-    "coachNotes": "Don't explain the lead foot battle first. Let the double score reveal it. Watch for hand fighting with the lead hands, stepping outside before throwing, and the rear body kick appearing. Ask: 'Which weapon worked from the outside?'",
     "keyBehaviours": [
       "Fighting for the outside foot position",
       "Lead hand fighting",
@@ -688,7 +679,6 @@ window.ECO_GAMES = [
       "A can shoot: a two-hand hip touch scores 2.",
       "Remove the line for more space, or put B's back on a wall for less."
     ],
-    "coachNotes": "A's job is to make B's job hard, with feints, rhythm changes and angles. B will find that the jab and teep work when they're timed to A's step, not thrown at a still target. Don't teach the stop. Missed intercepts teach the timing.",
     "keyBehaviours": [
       "Intercepts timed to the step in",
       "The teep used as a fence",
@@ -755,7 +745,6 @@ window.ECO_GAMES = [
       "B can evade or redirect.",
       "Raise A to 70% speed once B scores regularly."
     ],
-    "coachNotes": "Don't show the pivot. Because counters only count before A turns, standing in front of A doesn't pay, and B will find steps and pivots. Watch for B reaching for the parry. The score punishes it, because A's next shot lands.",
     "keyBehaviours": [
       "Small parries, not reaches",
       "Stepping off the line with the redirect",
@@ -795,7 +784,7 @@ window.ECO_GAMES = [
       "base-posture",
       "force-regulation"
     ],
-    "setup": "A loose, playful range, just outside where a step and a punch would land. Both players keep their hands low, around the waist. Rounds of 2 minutes. It works well at the end of a class.",
+    "setup": "A loose, playful range, just outside where a step and a punch would land. Both players keep their hands low, around the waist. Rounds of 2 minutes. It works well at the end of a session.",
     "problem": "With no guard to hide behind, land a clean hit on your partner's upper body and make them miss with your feet and body.",
     "a": {
       "task": "Land clean hits on B's shoulders, chest or flanks while staying hard to hit.",
@@ -827,7 +816,6 @@ window.ECO_GAMES = [
       "Easier: one player only evades for 30 seconds while the other hunts, then swap.",
       "Layer on Make 'Em Bite so players feint to draw a reaction before they hit."
     ],
-    "coachNotes": "The low hands take away the easy answer, the block, so players have to solve the problem with range, timing and movement. Keep it light and playful. Laughing is fine. Don't coach the fades or the footwork. Watch players start to move with their partner instead of just away. This also works as a lead-in to head-movement games.",
     "keyBehaviours": [
       "Loose, relaxed movement",
       "Fades, pulls and turns to make the hit miss",
@@ -902,7 +890,6 @@ window.ECO_GAMES = [
       "Harder: takedown threat. A two-hand hip touch scores 2.",
       "Easier: lead hand only for one round, then rear hand only."
     ],
-    "coachNotes": "The rear shoulder sits across the body, so the arm alone can't reach it. Players have to turn through the shot. The 2-point combination rewards making the guard move first: a touch on one side often turns the shoulder you want towards you. Defending one shoulder by turning it away exposes the other, which is exactly the problem. Don't explain rotation mechanics. Ask 'what made the far shoulder easy to reach?'",
     "keyBehaviours": [
       "Turning through the rear hand instead of reaching with the arm",
       "Body shots or the other hand used to move the guard",
@@ -980,7 +967,6 @@ window.ECO_GAMES = [
       "Easier: B checks only, no returns, for the first round.",
       "Layer on Make 'Em Bite so A gets more from feints."
     ],
-    "coachNotes": "B has to learn what a real kick looks like early, not just how to lift a leg, and A has to learn to hide the kick and to throw it when B's weight is on the leg. Kicks that come off a punch, or as B steps in to jab, are much harder to check, and the scoring pays A for finding that. Don't teach the check or where to put weight. Keep power low: a checked kick at full power hurts both players and stops the learning. Ask B 'what told you the real one was coming?' and A 'when could B not lift in time?'",
     "keyBehaviours": [
       "B lifts only for real kicks and stays on both feet for feints",
       "B fires back straight off the check",
@@ -1038,7 +1024,6 @@ window.ECO_GAMES = [
       "Level-change feint into strike.",
       "Both players feint."
     ],
-    "coachNotes": "The goal isn't to feint a lot. It's to learn which feints actually make people react, and what to do with the reaction.",
     "keyBehaviours": [
       "Reading reactions",
       "Feinting with the legs and level",
@@ -1101,7 +1086,6 @@ window.ECO_GAMES = [
       "Score 1 for off-balancing your partner so they have to step to recover.",
       "Play with one player's back to the wall."
     ],
-    "coachNotes": "Let players find frames, inside ties and hip positions for themselves. With a new group, score posture rather than knees.",
     "keyBehaviours": [
       "Inside position",
       "Posture recovery",
@@ -1180,7 +1164,6 @@ window.ECO_GAMES = [
       "One player attacks, the other defends and counters, then switch.",
       "Add the hip-touch band."
     ],
-    "coachNotes": "Don't hand out combinations. Players find that a level switch only works when the first shot draws a reaction. A set pattern stops working once the partner learns it. That's the point, so let it happen.",
     "keyBehaviours": [
       "Using one strike to draw the guard",
       "Changing levels inside an exchange",
@@ -1251,7 +1234,6 @@ window.ECO_GAMES = [
       "Start B near a corner.",
       "Takedown threat: A scores 2 for touching both of B's hips near the wall."
     ],
-    "coachNotes": "Don't teach cutting off. Chasing straight doesn't score, so A starts stepping across to close lanes. B finds that running along the wall loses and that a strike opens the exit. Ask A: 'Where did they get out?'",
     "keyBehaviours": [
       "Cutting angles instead of chasing",
       "Lateral steps that close lanes",
@@ -1317,10 +1299,9 @@ window.ECO_GAMES = [
     "mmaLink": "A hurt MMA fighter can cover, tie up or shoot. Progress by letting the defender escape the window with a two-hand hip touch, worth 2.",
     "variations": [
       "Start each window with the defender's back near the wall.",
-      "The coach calls 'hit' on a random player to open the window.",
+      "Use a timer app with random beeps. A beep opens the window for whoever is closer to the wall.",
       "Layer Down by Three."
     ],
-    "coachNotes": "This is a composure game. Expect freezing and turning away early on. Don't fix the guard. Let players find that moving, angling off and firing back beats shelling up. Keep the follow-ups light so the problem stays perception, not damage.",
     "keyBehaviours": [
       "Guard and stance back fast",
       "Moving off the line during the window",
@@ -1377,7 +1358,6 @@ window.ECO_GAMES = [
       "Elbows only after a frame or hand fight.",
       "Add the clinch: elbows are only allowed as a tie breaks."
     ],
-    "coachNotes": "Keep it slow and playful. The point is learning to see openings at close range, not impact.",
     "keyBehaviours": [
       "Comfort at close range",
       "Finding elbow lanes",
@@ -1445,11 +1425,10 @@ window.ECO_GAMES = [
     },
     "mmaLink": "Dialing force up and down is what makes MMA sparring sustainable and keeps training partners around. It matters most where it's hardest: ground strikes and strikes on the wall.",
     "variations": [
-      "The coach changes the level mid-round: 'touch', 'light body', 'firm body'.",
+      "Change the level each minute: 'touch', 'light body', 'firm body'. A timer that beeps every minute keeps it honest.",
       "Very different sizes: the bigger player plays one level lower.",
       "Layer onto Palms Down for ground touches."
     ],
-    "coachNotes": "Treat force as a skill, not just a rule. Early calls will be awkward, so praise honest ones. If a player keeps collecting 'hard' calls, slow the game down before you talk to them.",
     "keyBehaviours": [
       "Consistent contact",
       "Contact that drops when the partner is in a bad spot",
@@ -1511,11 +1490,10 @@ window.ECO_GAMES = [
     },
     "mmaLink": "A level change thrown on the beat gets sprawled on. Break rhythm before shots as well as strikes.",
     "variations": [
-      "The coach claps a steady beat for 30 seconds, then stops. Players have to break away from it.",
+      "Play a steady metronome beat for 30 seconds, then turn it off. Players have to break away from it.",
       "Only changes of speed count, not pauses.",
       "Combine with Make 'Em Bite."
     ],
-    "coachNotes": "Don't define rhythm for them. Players will notice that a steady bounce or a repeated jab gives the partner something to time. Ask: 'When did they time you? What were you doing just before?'",
     "keyBehaviours": [
       "Pauses and half-beats",
       "Speed changes inside an exchange",
@@ -1571,7 +1549,6 @@ window.ECO_GAMES = [
       "Knees players: A can land controlled knees to the thigh.",
       "B starts with one underhook."
     ],
-    "coachNotes": "Underhooks, hip position and head position will show up on their own. Don't name them until players have found them.",
     "keyBehaviours": [
       "Underhook battles",
       "Turning off the wall",
@@ -1636,7 +1613,6 @@ window.ECO_GAMES = [
       "Live single or double finish for wrestlers.",
       "Add the wall behind B."
     ],
-    "coachNotes": "Let the level change, the step in and the sprawl come out of the task. Shooting from too far away gets punished by the game, so you don't need to say it.",
     "keyBehaviours": [
       "Level change",
       "Closing the distance",
@@ -1710,7 +1686,6 @@ window.ECO_GAMES = [
       "Harder: a hip touch with both hands counts as a takedown entry and scores 3.",
       "Add the wall behind one player."
     ],
-    "coachNotes": "The far hip can only be reached by getting past the arms, so players will start clearing hands, pummeling and changing angles without being told to. Don't name the grips. If one player just stands with arms out, the snap score punishes them.",
     "keyBehaviours": [
       "Clearing and pummeling hands",
       "Inside position on the wrists",
@@ -1778,7 +1753,6 @@ window.ECO_GAMES = [
       "B scores 2 for breaking away with a body touch on the exit (see Break & Hit).",
       "Progression for wrestlers and judoka: allow controlled trips from the underhook or overhook. No lifts."
     ],
-    "coachNotes": "Posture decides this game. The player whose hips stay under their shoulders wins most exchanges, and players work that out quickly. Ask: 'Where was your head when you got turned?'",
     "keyBehaviours": [
       "Lifting and turning with the underhook",
       "Head position on the underhook side",
@@ -1847,7 +1821,6 @@ window.ECO_GAMES = [
       "B can tap A's back after a stuffed shot to score 2 (as in Level Change Tag).",
       "Add the wall behind B."
     ],
-    "coachNotes": "The 3-second follow-up stops both players from treating the sprawl as the end. Shooters learn to shoot from closer and to stay on the legs. Defenders learn to recover stance fast. Let shooting from too far fail on its own.",
     "keyBehaviours": [
       "Shooting from inside range",
       "Staying attached after the first attack is stopped",
@@ -1887,7 +1860,7 @@ window.ECO_GAMES = [
       "mat-return",
       "gnp-one-hand-free"
     ],
-    "setup": "Open mat. The coach calls a half-finished start each round: sprawled on a turtle, single leg held on the mat, both on knees, one player half up. Players don't know the start until it's called.",
+    "setup": "Open mat. Each exchange starts from a half-finished position: sprawled on a turtle, single leg held on the mat, both on knees, one player half up. Write the starts on cards, or number them and roll a die, so neither player knows the start until it's drawn.",
     "problem": "The position isn't settled yet. Be the first to end up on top with a hand free, or on your feet and away.",
     "a": {
       "task": "Get on top with a hand free, or get up and away.",
@@ -1906,18 +1879,16 @@ window.ECO_GAMES = [
       "First player to a win condition scores. Both players can win."
     ],
     "scoring": "Hand free on top for 3 seconds = 2. Standing and separated = 1.",
-    "reset": "After a score, or at 30 seconds. The coach calls a new start.",
+    "reset": "After a score, or at 30 seconds. Draw a new start.",
     "kneesElbows": {
       "status": "none"
     },
     "mmaLink": "MMA scrambles are where a takedown becomes a back take, or a bad position becomes a get-up. Add palm touches for the top player to make the hand-free score feel like ground and pound.",
     "variations": [
-      "Let players draw start cards so the coach isn't the bottleneck.",
       "Standing and separated worth 2 when your partner is a strong top player.",
       "Harder: top scores with open-palm touches to the shoulders and chest (see Palms Down).",
       "Add the wall behind one player."
     ],
-    "coachNotes": "Random starts are the point: no two scrambles look the same, so players can't rehearse an answer. Watch for who moves first. Speed of decision usually beats strength here.",
     "keyBehaviours": [
       "Moving first",
       "Getting the hips under you before the hands",
@@ -1959,7 +1930,7 @@ window.ECO_GAMES = [
       "clinch-posture",
       "chain-wrestling"
     ],
-    "setup": "Standing in open space, on mats. Start each exchange from a tie: A picks one of collar tie, wrist control, two-on-one or one underhook. Use a different start each time. Switch roles every round.",
+    "setup": "Standing in open space, on mats. Pair up by size. Start each exchange from a tie: A picks one of collar tie, wrist control, two-on-one or one underhook. Use a different start each time. Switch roles every round.",
     "problem": "A wants to lock both hands around B's body with hips in close. B wants to keep the hips away and get back to space.",
     "a": {
       "task": "Get to B's body and lock your hands, front or rear, with your hips against B's.",
@@ -1996,7 +1967,6 @@ window.ECO_GAMES = [
       "Harder: once locked, A scores 1 more for making B step or hop. Still no finishes.",
       "Harder: start at striking range with light touches to the body. No head contact. A has to get to a tie first (see Strike to Clinch)."
     ],
-    "coachNotes": "Don't show the bodylock. The hips-in rule does the coaching: A soon finds that locking hands with the hips far away doesn't score, and that going behind is worth more. B learns hips back, frames and the whizzer because those deny the score. Changing the starting tie each time stops A repeating one entry. Ask A: 'What did B do just before you got to the body?' Ask B: 'When did your hips get caught?' Pair by size.",
     "keyBehaviours": [
       "Using the tie to move B's head or arm before going to the body",
       "Stepping the hips in before locking the hands",
@@ -2036,7 +2006,7 @@ window.ECO_GAMES = [
       "base-posture",
       "clinch-posture"
     ],
-    "setup": "Open mat with plenty of space. A starts with hands locked around B's waist, chest to chest. B has one overhook.",
+    "setup": "Open mat with plenty of space. Pair up by size and experience. A starts with hands locked around B's waist, chest to chest. B has one overhook.",
     "problem": "A has the bodylock and wants B on the mat. B wants out of the lock, or square in front of A.",
     "a": {
       "task": "Take B to the mat.",
@@ -2066,7 +2036,6 @@ window.ECO_GAMES = [
       "Start with the lock on B's back (rear bodylock).",
       "B scores 2 for breaking the lock and landing a body touch on the way out."
     ],
-    "coachNotes": "Don't show a trip. Weight on one leg is what makes a trip possible, so B's movement will teach A when to attack. B will find hip position and hand fighting at the lock because that's what scores. Pair by size and experience.",
     "keyBehaviours": [
       "Off-balancing before the trip",
       "Attacking the leg that carries the weight",
@@ -2138,7 +2107,6 @@ window.ECO_GAMES = [
       "B can land body touches with the free hand. A must finish within 20 seconds.",
       "B starts with an overhook or whizzer already in."
     ],
-    "coachNotes": "The double score for a second attack is the whole game. Most players stall on their first grip. Once the chain pays more, they start switching from single to double, single to bodylock, or to a trip. Ask B: 'What did the wall let you do?'",
     "keyBehaviours": [
       "Pulling the hips off the wall before finishing",
       "Switching attacks when one stalls",
@@ -2206,7 +2174,6 @@ window.ECO_GAMES = [
       "A can land open-palm touches to the shoulders and ribs while B is still down.",
       "Back take worth 3 when it happens while B is getting up."
     ],
-    "coachNotes": "Getting up and protecting the back pull against each other, which is what makes this game useful. Let B find hand fighting, posts and turning in. Don't teach a technical stand-up first.",
     "keyBehaviours": [
       "Fighting A's hands before standing",
       "Turning to face during the stand",
@@ -2271,9 +2238,8 @@ window.ECO_GAMES = [
       "B can sprawl and score 1, or snap down into a front headlock for 1 (see Sprawl & Punish).",
       "Wrestlers and judoka only: A can finish to the mat under control.",
       "A must touch B's body with a strike before the shot.",
-      "Experienced groups only: B can apply the guillotine slowly. A taps early."
+      "Experienced partners only: B can apply the guillotine slowly. A taps early."
     ],
-    "coachNotes": "The tax does the coaching. Players who shoot with their head down and in front pay for it, and they start changing their own head position within a few rounds. Ask A: 'Where was your head when you got caught?' Watch the grip rule closely. Separate anyone who squeezes.",
     "keyBehaviours": [
       "Head up and to the side on the shot",
       "Shooting from closer",
@@ -2327,7 +2293,6 @@ window.ECO_GAMES = [
       "A can touch B's shoulders to score a 'strike' (no impact).",
       "B starts with one underhook."
     ],
-    "coachNotes": "Wall walks, underhooks and posting on a hand will show up on their own. Don't teach the wall walk first.",
     "keyBehaviours": [
       "Using the wall as a support",
       "Underhooks",
@@ -2408,7 +2373,6 @@ window.ECO_GAMES = [
       "B can also tie up to stop A's entry, and scores 1 for the first tie.",
       "Start one step closer so the entry happens through the pocket."
     ],
-    "coachNotes": "Entries that come in behind a strike, at an angle or off B's own punch will start to win. Don't teach a cover. Let B's touches show A where the entry was open.",
     "keyBehaviours": [
       "Entering behind a strike",
       "Hand fighting on the way in",
@@ -2467,7 +2431,6 @@ window.ECO_GAMES = [
       "A can sprawl to cancel the hip touch and score 1.",
       "Put a wall behind A."
     ],
-    "coachNotes": "Encourage A to be hard to read with rhythm changes and feints. Don't give B a script. Their job is to pick up what A shows them and act on it.",
     "keyBehaviours": [
       "Entries that respect the shot",
       "Exits on an angle",
@@ -2551,7 +2514,6 @@ window.ECO_GAMES = [
       "Start from the sprawl already set.",
       "Add the wall behind B."
     ],
-    "coachNotes": "The two scores pull B in different directions on purpose. Disengaging pays less but is safer. The headlock pays more but A can re-shoot from it. Ask B: 'What told you to stay or go?'",
     "keyBehaviours": [
       "Choosing between staying and leaving",
       "Hand coming free on the front headlock",
@@ -2619,7 +2581,6 @@ window.ECO_GAMES = [
       "Add the wall: B lands near the cage and can wall-walk.",
       "Harder: controlled body shots to a pad held on B's chest instead of palm touches."
     ],
-    "coachNotes": "Players finish takedowns with both arms wrapped. The 3-second window makes them land already thinking about freeing a hand. Ask: 'Where did you land, and where did your hands go?'",
     "keyBehaviours": [
       "Landing in a position that frees a hand",
       "Hips heavy as soon as B lands",
@@ -2692,7 +2653,6 @@ window.ECO_GAMES = [
       "B can counter the level change with a body touch for 2.",
       "Add the Tempo Thief layer."
     ],
-    "coachNotes": "Let B call the reaction honestly, and A will soon learn which strikes make B cover or move. Look for A's strikes starting to look like shots, and shots starting to look like strikes.",
     "keyBehaviours": [
       "Shooting as B covers or leans back",
       "Strikes and shots starting from the same stance",
@@ -2764,7 +2724,6 @@ window.ECO_GAMES = [
       "Start against the wall.",
       "Breaker must create space with a frame before striking."
     ],
-    "coachNotes": "Players will start breaking with a frame, a push or a strike and leaving on an angle. Partners will start following the break. Watch for the moment both players relax as the clinch opens. That's the problem this game is about.",
     "keyBehaviours": [
       "Framing to make space before the strike",
       "Leaving on an angle",
@@ -2807,7 +2766,7 @@ window.ECO_GAMES = [
       "counter",
       "base-posture"
     ],
-    "setup": "Kicking range, on mats. A kicks, B catches. Shin pads. Both players should be able to fall safely. Switch every round.",
+    "setup": "Kicking range, on mats. A kicks, B catches. Shin pads. Both players should be able to fall safely. Pair up by size. Switch every round.",
     "problem": "A kicks to the body. B wants to catch the kick and turn it into a takedown. A wants to land the kick, or get the leg back and hit B.",
     "a": {
       "task": "Land a body kick, or free a caught leg and return fire.",
@@ -2837,7 +2796,6 @@ window.ECO_GAMES = [
       "A can throw a punch before the kick, so B can't just wait for it.",
       "B can also check or evade, and counter for 1."
     ],
-    "coachNotes": "Kickers will start kicking after a punch, kicking from further out or kicking only when B is moving, because the catch costs them. Catchers will find the takedown that works for their body. Don't show one dump. Pair by size and keep an eye on falls.",
     "keyBehaviours": [
       "Kicks set up rather than thrown cold",
       "Retracting the kick fast",
@@ -2914,7 +2872,6 @@ window.ECO_GAMES = [
       "Start in the clinch with B's back already on the wall.",
       "Play in a corner if your space has one."
     ],
-    "coachNotes": "The touch-every-3-seconds rule stops A from just leaning. A has to free a hand, which gives B a chance to escape. B will learn when to fight hands, when to strike and when to walk out. Ask: 'What got you off the wall?'",
     "keyBehaviours": [
       "A cutting off the exit along the wall",
       "B circling instead of backing straight up",
@@ -2990,7 +2947,6 @@ window.ECO_GAMES = [
       "Start in the open mat with no wall (see Stand & Return).",
       "Add the Down by Three layer for late-round pressure."
     ],
-    "coachNotes": "Players treat standing up as winning, and then get caught relaxing. The points after standing fix that. Watch for B framing and striking to break away, and A following the break.",
     "keyBehaviours": [
       "Hand fighting while standing up",
       "Framing to break away from the wall",
@@ -3064,7 +3020,6 @@ window.ECO_GAMES = [
       "Start with the striker's back near the wall.",
       "Add the Down by Three layer, with the striker behind."
     ],
-    "coachNotes": "The wrestler's strike rule forces strikes to become setups, so B will start walking A to the wall and shooting behind strikes. The striker will learn to circle, frame and exit on an angle. Ask the striker: 'Where were you when they got the shot?'",
     "keyBehaviours": [
       "B cutting off the ring toward the wall",
       "B shooting behind strikes",
@@ -3134,16 +3089,15 @@ window.ECO_GAMES = [
     "reset": "5-minute rounds. Restart in the center after a stoppage.",
     "kneesElbows": {
       "status": "variant",
-      "note": "No knees/elbows variant: this is the base game, with no knees or elbows. Groups where both players train them can allow controlled body knees in the clinch."
+      "note": "No knees/elbows variant: this is the base game, with no knees or elbows. If both players train them, they can allow controlled body knees in the clinch."
     },
     "mmaLink": "Real MMA fights are won by fighting where you're stronger. This is the game plan problem, inside a single round.",
     "variations": [
       "Easier: only one player has a home phase, and it's not secret.",
       "Add the Down by Three layer.",
       "Players have to pick their weakest phase as home.",
-      "3-minute rounds for less experienced groups."
+      "3-minute rounds for less experienced players."
     ],
-    "coachNotes": "This is a nearly live game for players who already know the other games. The double points make players commit to a plan. The guess makes them read their partner's. Ask afterwards: 'When did you know what they'd picked? What did you do about it?'",
     "keyBehaviours": [
       "Steering toward a phase instead of reacting",
       "Denying the partner's phase",
@@ -3198,7 +3152,7 @@ window.ECO_GAMES = [
     },
     "rules": [
       "Inherit weapons, targets and contact from the base game. No head contact.",
-      "The coach calls the time left every minute and at 30 seconds.",
+      "Set a timer to beep every minute and at 30 seconds left, so both players know the time.",
       "Points in the last 30 seconds count double.",
       "Ten seconds without a scoring attempt gives a point to the other player."
     ],
@@ -3213,7 +3167,6 @@ window.ECO_GAMES = [
       "Start 0–5 for a bigger gap.",
       "30 seconds' rest between rounds to add fatigue."
     ],
-    "coachNotes": "Watch what changes when players feel behind. Some rush and get countered, some freeze. Both are useful information. After the round, ask the trailing player when they decided to push and what it cost them.",
     "keyBehaviours": [
       "Pacing across the round",
       "Risk that rises late in the round",
@@ -3288,7 +3241,6 @@ window.ECO_GAMES = [
       "Harder still: the top player throws controlled body shots into a pad held on the bottom player's chest.",
       "Bottom's back on the wall: play Wall Walk Race."
     ],
-    "coachNotes": "This game trains both players. The top player learns to stay balanced with a hand free. The bottom player learns that off-balancing is the first defense against ground and pound. Expect the top player to be stiff and wide at first, and the bottom player to push with the arms. Bottom players often settle for the tie-up because it feels safe. The scoring makes it worth the least, so look for them using it to move, not to stall. Resist coaching knees, hips and frames. Ask: 'What gave you space?'",
     "keyBehaviours": [
       "Top: a base that adapts to the bottom player",
       "Top: switching the free hand to rebalance",
@@ -3347,7 +3299,6 @@ window.ECO_GAMES = [
       "Harder: open-palm taps to the chest once postured.",
       "Elbows players only: a slow touch elbow to the chest once postured."
     ],
-    "coachNotes": "Bicep grips, hands on the hips and posting will show up on their own. Between rounds, ask the top player what kept them upright.",
     "keyBehaviours": [
       "Hand placement on the hips",
       "Breaking grips",
@@ -3424,7 +3375,6 @@ window.ECO_GAMES = [
       "Put the bottom player's back against the wall.",
       "Easier: go back to One Hand Free if touches keep costing position."
     ],
-    "coachNotes": "The top player's question is how much they can commit to a touch without losing the hold. Expect big, reaching touches early on, followed by a sweep. Don't coach posture. Let lost positions show the cost. Bottom players will find that the touch is their moment to move.",
     "keyBehaviours": [
       "Touches that don't shift the base",
       "Making space before a touch",
@@ -3492,7 +3442,6 @@ window.ECO_GAMES = [
       "Bottom starts on one knee.",
       "Start side-on to the wall so bottom has to turn into it."
     ],
-    "coachNotes": "Don't teach the wall walk. The wall is the information. Players will find posts, underhooks and shoulder walks on their own. Top players learn that keeping a hand free while bottom rises is expensive, which is why both hands free up once the hips come off the mat.",
     "keyBehaviours": [
       "Using the wall as a support",
       "Underhooks and posts to rise",
@@ -3546,7 +3495,6 @@ window.ECO_GAMES = [
       "Start with the bottom player's back against the wall.",
       "Harder: after the pass, the top player can tap with an open palm."
     ],
-    "coachNotes": "Watch the moment just after the pass, when players tend to commit both hands. That moment is what this game is about.",
     "keyBehaviours": [
       "Settling after a pass",
       "Freeing a hand without losing position",
@@ -3619,7 +3567,6 @@ window.ECO_GAMES = [
       "Start near the wall. B can use it to stand.",
       "For pure back-attack games with chokes, use Slime Mold Grappling."
     ],
-    "coachNotes": "Freeing a hand from the back is harder than from mount, and top players will lose the back by overcommitting to it. Bottom players often fight with their whole body. The scoring rewards fighting the hands first. Don't prescribe an escape side.",
     "keyBehaviours": [
       "Hand fighting the seatbelt",
       "Hiding and clearing hooks",
@@ -3690,7 +3637,6 @@ window.ECO_GAMES = [
       "Top must stay standing, so passing only works by walking around the legs.",
       "Bottom's back against the wall."
     ],
-    "coachNotes": "Top players will want to dive in. The scoring rewards staying tall. Bottom players will find that feet on the hips and knees control distance, and that standing up is often easier than sweeping. Ask bottom: 'When could you have got up?'",
     "keyBehaviours": [
       "Top staying tall within reach",
       "Feet controlling distance",

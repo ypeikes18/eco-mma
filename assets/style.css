@@ -303,8 +303,6 @@ small, .small { font-size: 0.9rem; }
 .panel p:last-child { margin-bottom: 0; }
 .panel ul.plain { list-style: none; padding: 0; }
 .panel ul.plain a { display: inline-block; padding: 0.2rem 0; font-weight: 700; }
-.panel-ink { background: var(--ink); color: #fff; }
-.panel-ink h2 { color: var(--tape); }
 .tag-video { background: var(--ink); color: var(--paper); font-weight: 700; }
 .video-frame { position: relative; aspect-ratio: 16 / 9; border-radius: var(--radius-s); overflow: hidden; background: #000; }
 .video-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
@@ -377,8 +375,6 @@ small, .small { font-size: 0.9rem; }
   .site-header, .site-footer, .skip, .pager, .lesson-next, .print-btn, .panel-video, .crumbs, .linkish, .peek summary { display: none !important; }
   main { max-width: none; padding: 0; }
   .panel, .notice, .corners, .sequence > li { break-inside: avoid; border: 1px solid #999; }
-  .panel-ink { background: #fff; color: #000; }
-  .panel-ink h2 { color: #000; }
   .game-grid { grid-template-columns: 1fr; }
   .sequence > li.live { background: #fff; color: #000; }
   a { color: #000; text-decoration: none; }
