@@ -16,6 +16,14 @@ const { spawnSync } = require("child_process");
 
 const root = path.join(__dirname, "..");
 const PORT = Number(process.env.PORT) || 4322;
+// Inside WSL with NAT networking, a Windows browser can only reach servers that listen on
+// all interfaces. WSL's NAT network is private to this PC, so that's still local-only.
+function defaultHost() {
+  if (!process.env.WSL_DISTRO_NAME) return "127.0.0.1";
+  const mode = spawnSync("wslinfo", ["--networking-mode"], { encoding: "utf8" });
+  return mode.status === 0 && mode.stdout.trim() === "nat" ? "0.0.0.0" : "127.0.0.1";
+}
+const HOST = process.env.HOST || defaultHost();
 const FILES = {
   game: { file: "games.js", global: "ECO_GAMES" },
   lesson: { file: "lessons.js", global: "ECO_LESSONS" },
@@ -131,9 +139,9 @@ const server = http.createServer(async (req, res) => {
   try {
     const url = new URL(req.url, "http://localhost");
     if (url.pathname.startsWith("/api/")) {
-      // Same-origin only: refuse requests from other sites
+      // Same-origin only: refuse requests made by other sites
       const origin = req.headers.origin;
-      if (origin && !/^http:\/\/(localhost|127\.0\.0\.1):\d+$/.test(origin)) return send(res, 403, { error: "forbidden" });
+      if (origin && origin !== `http://${req.headers.host}`) return send(res, 403, { error: "forbidden" });
       if (req.method === "GET" && url.pathname === "/api/status") return send(res, 200, status());
       if (req.method !== "POST") return send(res, 405, { error: "POST only" });
       const body = await readBody(req);
@@ -155,4 +163,10 @@ const server = http.createServer(async (req, res) => {
     send(res, 500, { error: e.message });
   }
 });
-server.listen(PORT, "127.0.0.1", () => console.log(`Eco MMA editor: http://localhost:${PORT}  (Ctrl+C to stop)`));
+server.listen(PORT, HOST, () => {
+  console.log(`Eco MMA editor: http://localhost:${PORT}  (Ctrl+C to stop)`);
+  if (HOST === "0.0.0.0") {
+    const ip = spawnSync("hostname", ["-I"], { encoding: "utf8" }).stdout.trim().split(/\s+/)[0];
+    if (ip) console.log(`If localhost doesn't open from Windows, try http://${ip}:${PORT}`);
+  }
+});
