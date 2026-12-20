@@ -1,0 +1,56 @@
+/* Local editor (scripts/edit.js). Never loaded on the live site. */
+:root { --ed-w: min(460px, 100vw); }
+
+.ed-panel { position: fixed; top: 0; right: 0; bottom: 0; width: var(--ed-w); z-index: 50; background: var(--paper); border-left: 4px solid var(--tape); box-shadow: -6px 0 24px rgba(24, 33, 45, 0.18); overflow-y: auto; display: none; font-size: 0.95rem; }
+body.ed-editing .ed-panel { display: block; }
+@media (min-width: 1100px) {
+  body.ed-editing { padding-right: var(--ed-w); }
+  body.ed-editing .site-header { margin-right: 0; }
+}
+
+.ed-head { position: sticky; top: 0; z-index: 1; display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.75rem 1rem; background: var(--ink); color: #fff; }
+.ed-head strong { display: block; font: 800 1.35rem/1 var(--display); }
+.ed-slug { font-size: 0.8rem; color: #c5ccd6; }
+.ed-actions { display: flex; gap: 0.5rem; }
+.ed-panel button, .ed-bar button, .ed-open { font: 700 0.9rem var(--body); border: 2px solid var(--ink); background: var(--paper); color: var(--ink); border-radius: var(--radius-s); padding: 0.35rem 0.75rem; min-height: 36px; cursor: pointer; }
+.ed-head button { border-color: #fff; }
+.ed-save { background: var(--tape) !important; border-color: var(--tape) !important; }
+.ed-save:disabled { opacity: 0.45; cursor: default; }
+
+.ed-msg { margin: 0; padding: 0.7rem 1rem; background: var(--mat); border-bottom: 1px solid var(--line); }
+.ed-msg ul { margin: 0.4rem 0 0; padding-left: 1.2rem; }
+.ed-warn { background: var(--tape-tint); }
+.ed-good { background: #e3f3e6; }
+.ed-bad { background: var(--red-tint); color: #6d1216; font-weight: 700; }
+
+.ed-form { padding: 0.25rem 1rem 6rem; }
+.ed-sec { border-bottom: 1px solid var(--line); padding: 0.5rem 0 0.75rem; }
+.ed-sec > summary { font: 800 1.3rem var(--display); cursor: pointer; padding: 0.3rem 0; }
+.ed-field { margin: 0.7rem 0; }
+.ed-field > label { display: block; font-weight: 700; margin-bottom: 0.25rem; }
+.ed-field > label small, .ed-check small { display: block; font-weight: 400; color: var(--ink-soft); font-size: 0.82rem; }
+.ed-check label { font-weight: 700; }
+.ed-field input[type="text"], .ed-field input[type="url"], .ed-field textarea, .ed-field select { width: 100%; box-sizing: border-box; font: 1rem/1.4 var(--body); padding: 0.45rem 0.55rem; border: 2px solid var(--line); border-radius: var(--radius-s); background: #fff; color: var(--ink); }
+.ed-field textarea { resize: vertical; overflow: hidden; min-height: 2.4rem; }
+.ed-field :is(input, textarea, select):focus { outline: none; border-color: var(--blue); }
+.ed-stack { display: grid; gap: 0.35rem; flex: 1; }
+.ed-chips { display: flex; flex-wrap: wrap; gap: 0.3rem; max-height: 14rem; overflow-y: auto; }
+.ed-chip { display: inline-flex; align-items: center; gap: 0.25rem; background: var(--mat); border-radius: 999px; padding: 0.2rem 0.6rem; font-weight: 400 !important; font-size: 0.88rem; cursor: pointer; }
+.ed-chip:has(input:checked) { background: var(--ink); color: #fff; }
+.ed-list { display: grid; gap: 0.4rem; }
+.ed-item { display: flex; gap: 0.35rem; align-items: flex-start; }
+.ed-item textarea { flex: 1; }
+.ed-item-game { background: var(--mat); padding: 0.4rem; border-radius: var(--radius-s); }
+.ed-item-btns { display: flex; flex-direction: column; gap: 0.15rem; }
+.ed-item-btns button { min-height: 0; padding: 0.05rem 0.4rem; font-size: 0.8rem; border-width: 1px; }
+.ed-add { justify-self: start; border-style: dashed !important; }
+
+.ed-open { position: fixed; right: 1rem; bottom: 4rem; z-index: 40; background: var(--tape); border-color: var(--ink); font-size: 1rem; padding: 0.6rem 1.2rem; box-shadow: 0 4px 14px rgba(24, 33, 45, 0.25); }
+.ed-open[hidden] { display: none; }
+
+.ed-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 45; display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; padding: 0.55rem 1rem; background: var(--ink-2); color: #fff; font-size: 0.92rem; }
+.ed-bar-pending { background: var(--ink); border-top: 4px solid var(--tape); }
+.ed-bar-btns { display: flex; gap: 0.5rem; }
+.ed-primary { background: var(--tape) !important; border-color: var(--tape) !important; }
+@media (min-width: 1100px) { body.ed-editing .ed-bar { right: var(--ed-w); } }
+body { padding-bottom: 3.2rem; }

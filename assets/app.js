@@ -567,6 +567,8 @@
   if (!SKILLS) document.querySelectorAll("[data-needs-skills]").forEach((a) => a.remove());
 
   window.addEventListener("hashchange", onRoute);
+  // Hook for the local editor (scripts/edit.js): redraw the page after data changes.
+  window.ECO_RENDER = () => { const y = window.scrollY; render(); window.scrollTo(0, y); };
   renderPrefs();
   onRoute();
 })();

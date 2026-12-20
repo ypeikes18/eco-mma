@@ -18,6 +18,7 @@ category), the site (`assets/app.js`) and the check (`scripts/check.js`) togethe
 | Resources | `data/resources.js` | resources page |
 | Coaching rules and game format | `.claude/agents/cla-coach.md` | the cla-coach agent |
 | Adding games end to end | `.claude/skills/add-game/SKILL.md` | the `/add-game` skill |
+| Editing text by hand | `scripts/edit.js` (server), `assets/editor.js` / `editor.css` (panel) | `node scripts/edit.js`. The form fields come from `ECO_TAXONOMY`, so a new category shows up there too; a new game or lesson *field* needs adding to the form in `assets/editor.js`. |
 
 ## Game categories
 
@@ -81,6 +82,6 @@ Example: a new track, or a new core idea.
 
 1. Add it to `data/taxonomy.js`.
 2. Make the site show it (`assets/app.js`, `assets/style.css`).
-3. Add its rules to `scripts/check.js`.
+3. Add its rules to `scripts/check.js`, and its field to the editor form (`assets/editor.js`) if games or lessons get a new field.
 4. Document it here and in `.claude/agents/cla-coach.md` if it changes how games are written.
 5. Bump the `?v=` on changed assets in `index.html`.

@@ -28,11 +28,15 @@ Many games come from, or build on, other coaches' work (the Ecological Boxing Ga
 
 ## Site
 
+- [ ] Editor: a "New game" button (for now, use `/add-game`), and click-to-edit on the page text itself.
+
 - [ ] Remove `.vercelignore` and the local `.vercel` link if Vercel isn't coming back.
 - [ ] `docs/` and `scripts/` are published by GitHub Pages; decide whether to hide them (e.g. a `docs` → `notes` move with a `_config.yml` exclude).
 - [ ] Custom domain for GitHub Pages.
 
 ## Done
+
+- [x] Local editor: `node scripts/edit.js`.
 
 - [x] Fundamentals and Fight craft tracks.
 - [x] `/add-game` skill, taxonomy file, registry and content check.
