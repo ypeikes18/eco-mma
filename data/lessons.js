@@ -5,11 +5,11 @@
 window.ECO_LESSONS = [
   {
     "slug": "straights-and-loops",
-    "name": "Straights and loops",
+    "name": "Boxing",
     "discipline": "striking",
     "level": "foundation",
     "track": "fundamentals",
-    "theme": "The two shapes every punch comes in, and where each one scores.",
+    "theme": "The two shapes every punch comes in, where each one scores, and how to make your partner miss.",
     "rounds": "Each game: 3 min, 1 min rest, 3 min with roles or weapons switched.",
     "games": [
       {
@@ -29,13 +29,13 @@ window.ECO_LESSONS = [
         "why": "Each hand can only score on one shoulder, so the rear hand has to turn through, and set-ups pay double."
       },
       {
-        "slug": "straights-and-teeps",
-        "why": "Extend the straight line to the legs so range starts to look like MMA."
+        "slug": "loosy-goosey",
+        "why": "Take the guard away so the feet and body do all the defending. A light, playful way to finish."
       }
     ],
-    "live": "6 min: open body-only striking. Punches and kicks to the body and legs, no head contact.",
-    "feedback": "When did you get scored on? Where was your guard?",
-    "context": "Every punch in the fight is a straight or a loop, and each one opens and closes different targets. Later lessons add feints, angles and takedowns on top of this. If the two shapes aren't solid, those layers have nothing to sit on.",
+    "live": "6 min: open body-only boxing. Punches to the body and shoulders, no head contact.",
+    "feedback": "When did you get scored on? Where was your guard? How did you make them miss with the hands down?",
+    "context": "Every punch in the fight is a straight or a loop, and each one opens and closes different targets. Making your partner miss with your feet and body is the other half of it. Later lessons add kicks, feints, angles and takedowns on top. If the boxing isn't solid, those layers have nothing to sit on.",
     "leadsTo": [
       "angles-and-low-line",
       "read-and-hide"
@@ -43,24 +43,24 @@ window.ECO_LESSONS = [
   },
   {
     "slug": "kicks-and-defense",
-    "name": "Kicks and defense",
+    "name": "Kickboxing",
     "discipline": "striking",
     "level": "foundation",
     "track": "fundamentals",
-    "theme": "Evade, block or redirect. Then return.",
+    "theme": "Add the legs. Control range with kicks, then evade, block or redirect and return.",
     "rounds": "Each game: 3 min, 1 min rest, switch roles.",
     "games": [
       {
-        "slug": "loops-and-round-kicks",
-        "why": "Get kicking inside a live exchange."
+        "slug": "straights-and-teeps",
+        "why": "Bridge from boxing: extend the straight line to the legs so range starts to look like MMA."
       },
       {
-        "slug": "loosy-goosey",
-        "why": "Take the hands away so the feet and body do all the defending."
+        "slug": "loops-and-round-kicks",
+        "why": "Now the round kick joins the loops inside a live exchange."
       },
       {
         "slug": "evade-block-redirect",
-        "why": "Now the hands are back. Mix evading, blocking and redirecting."
+        "why": "Defense against hands and feet. Mix evading, blocking and redirecting."
       },
       {
         "slug": "stop-sign",
@@ -73,7 +73,7 @@ window.ECO_LESSONS = [
     ],
     "live": "6 min: body-only kickboxing.",
     "feedback": "Which defense did you use most? Which one led to your counters?",
-    "context": "Kicks are where MMA striking differs most from boxing, and every kick you throw can be caught. These games build the habit of defending and returning in one move, which the Fight craft lessons turn into angles, catches and takedowns.",
+    "context": "Kicks are where MMA striking differs most from boxing, and every kick you throw can be caught. These games add the legs to your boxing and build the habit of defending and returning in one move, which the Fight craft lessons turn into angles, catches and takedowns.",
     "leadsTo": [
       "angles-and-low-line",
       "phase-control"

@@ -372,7 +372,7 @@ Round structure follows the house default: beginners 3 minutes, intermediate 4â€
 
 ### L1. Angles and the low line (`angles-and-low-line`), striking, intermediate
 - **Theme:** Stance relationships decide which lines and legs are open. Take an angle, and attack the leg that carries the weight.
-- **Prerequisites:** Straights and loops, Kicks and defense.
+- **Prerequisites:** Boxing, Kickboxing.
 - **Games:**
   1. `calf-tax`: the lead leg is a target. Base and checking come first.
   2. `open-and-closed`: change the stance relationship so the lead foot battle and the rear kick appear.
