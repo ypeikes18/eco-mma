@@ -103,7 +103,7 @@ window.ECO_LESSONS = [
     ],
     "live": "2 × 3 min: clinch wrestling, no strikes and no takedowns. Score by getting an underhook, turning your partner, or reaching the center from the wall.",
     "feedback": "Whose hands were inside when the tie happened? What got you off the wall?",
-    "context": "Most MMA takedowns and nearly all clinch strikes start from a tie, and a lot of fights end up against the cage. This lesson is the base for Fight at the fence and for the clinch knees and elbows.",
+    "context": "Many MMA takedowns and nearly all clinch strikes start from a tie, and a lot of fights end up against the cage. This lesson is the base for Fight at the fence and for the clinch knees and elbows.",
     "leadsTo": [
       "fight-at-the-fence",
       "clinch-strikes"
