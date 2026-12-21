@@ -150,12 +150,12 @@ window.ECO_LESSONS = [
     "discipline": "ground",
     "level": "foundation",
     "track": "fundamentals",
-    "theme": "You can't hit what you can't hold. Free a hand without losing position.",
+    "theme": "Maintain control that would allow striking",
     "rounds": "Each game: two rounds of 3 min with 1 min rest, switching top and bottom between rounds. The games are continuous, so play through each point.",
     "games": [
       {
         "slug": "one-hand-free",
-        "why": "Mount and closed guard. Top keeps a hand free. Bottom off-balances first, then ties up, re-guards, sweeps or gets up."
+        "why": "Top keeps a hand free. Bottom off-balances or escapes."
       },
       {
         "slug": "posture-up",
