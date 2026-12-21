@@ -3209,13 +3209,13 @@ window.ECO_GAMES = [
     "setup": "Start in mount or closed guard. Change position each round. The top player has one hand raised and free, as if about to strike.",
     "problem": "The top player tries to stay balanced and in control with one hand free and raised to strike. The bottom player tries to take that away: off-balance the top player, tie up the free hand, get back to guard, sweep or stand up. No strikes are thrown. This game is about balance and control.",
     "a": {
-      "task": "Top: stay balanced and in control with a hand free and raised in a way that would allow striking.",
-      "constraints": "One hand off your partner and raised at all times. Switch hands whenever you need to. No strikes. No submissions.",
-      "win": "Every 15 seconds in position with a hand free, without posting both hands."
+      "task": "Top: stay balanced and in control with a hand free and raised in a way that would allow striking. You can switch which hand is your free hand as often as you need.",
+      "constraints": "One hand off your partner and raised at all times. Switch hands whenever you need to. No strikes or submissions.",
+      "win": "Accumulate as much control time as possible with one hand free"
     },
     "b": {
       "task": "Bottom: off-balance, tie up, or escape",
-      "constraints": "No strikes. No submissions.",
+      "constraints": "No strikes or submissions",
       "win": "Rack up as much time as possible with top player's hands both posted on the mat or tied up. Escapes and reversals are an outright win."
     },
     "rules": [
