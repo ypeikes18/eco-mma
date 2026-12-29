@@ -123,8 +123,12 @@ window.ECO_LESSONS = [
         "why": "Pick up where the last lesson ended, at the tie. Get to the body with the hips in. No finishes, so you can go hard on the entry."
       },
       {
+        "slug": "easy-in-hard-out",
+        "why": "Now the other way in: from range. Your partner's hands are out of the way until you connect, so you get lots of shots, then have to finish."
+      },
+      {
         "slug": "level-change-tag",
-        "why": "Now the other way in: from range. Entries and sprawls with no finishes, so everyone can play at speed."
+        "why": "Now the defender has hands from the start. Entries and sprawls with no finishes, so everyone can play at speed."
       },
       {
         "slug": "shot-clock",

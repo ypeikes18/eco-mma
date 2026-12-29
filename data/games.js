@@ -1977,6 +1977,84 @@ window.ECO_GAMES = [
     ]
   },
   {
+    "slug": "easy-in-hard-out",
+    "name": "Easy In, Hard Out",
+    "discipline": "grappling",
+    "level": "foundation",
+    "core": [
+      "takedowns",
+      "evade"
+    ],
+    "weapons": [
+      "takedowns"
+    ],
+    "tags": [
+      "shots",
+      "level change",
+      "entries",
+      "finishes",
+      "scrambles"
+    ],
+    "attribution": "From TheModernGrapplingCoach (YouTube), who credits the name to Joey Bradsky.",
+    "video": {
+      "url": "https://www.youtube.com/watch?v=jKmImiPL6wI",
+      "start": "2:23",
+      "end": "3:10",
+      "caption": "The rules and a demo, from TheModernGrapplingCoach."
+    },
+    "skills": [
+      "td-shot",
+      "td-level-change",
+      "chain-wrestling"
+    ],
+    "alsoTrains": [
+      "tdd-hips",
+      "tdd-frames",
+      "scramble",
+      "entries",
+      "range"
+    ],
+    "setup": "Standing, a step outside touching distance, on mats with clear space around you. Pair up by size. A shoots. B starts with both hands behind their back.",
+    "problem": "Getting in is easy, because B can't use their hands yet. Once A connects to the hips or legs, B's hands are live and A has to finish the takedown.",
+    "a": {
+      "task": "Change level, connect to B's hips or legs, and take B down.",
+      "constraints": "Make a real connection to one leg, both legs or the hips. No strikes.",
+      "win": "B's hips or hands touch the floor."
+    },
+    "b": {
+      "task": "Stay hard to reach with your movement and head position. Once A connects, use your hands to get free or get on top.",
+      "constraints": "Hands stay behind your back until A touches your hips or legs. No strikes.",
+      "win": "Break all the way free after A connects, or end up as the top player."
+    },
+    "rules": [
+      "B can't defend with the hands until A touches B's hips or legs. From that touch on, B can use them.",
+      "If A loses the connection completely, B wins the exchange.",
+      "B can always use the hands to break a fall. Hands on the floor still score for A.",
+      "No slams. If you lift your partner, put them down under control.",
+      "No strikes, no submissions."
+    ],
+    "scoring": "A: B's hips or hands touch the floor = 1. B: break free after A connects = 1, or become the top player = 1.",
+    "reset": "After every win, stand up and switch roles. B's hands go back behind the back.",
+    "kneesElbows": {
+      "status": "none"
+    },
+    "mmaLink": "Many people don't shoot because they expect to be stopped on the way in. Here you get lots of entries, then a real fight to finish. In a fight B's hands are live from the start, so go to Level Change Tag and Shot Clock next.",
+    "variations": [
+      "Easier: B defends at half resistance once A connects.",
+      "Harder: B starts with hands at their sides and can use them as soon as A changes level.",
+      "Harder: only a connection to both legs or the hips frees B's hands and starts the finish. A single leg doesn't count.",
+      "If you both train submissions: B can also win with a guillotine. Close it slowly and tap early."
+    ],
+    "keyBehaviours": [
+      "Shooting without hesitating",
+      "Changing level before reaching",
+      "Staying connected when B's hands come in",
+      "Switching attack to finish",
+      "B moving the feet and hips early, before the touch",
+      "B clearing the grip or turning the scramble into top position"
+    ]
+  },
+  {
     "slug": "bodylock-battle",
     "name": "Bodylock Battle",
     "discipline": "grappling",
