@@ -51,12 +51,18 @@ GAMES.forEach((g, i) => {
   const headLines = [g.setup, g.scoring, ...(g.rules || []), ...(g.variations || []), g.a?.task, g.b?.task].filter(isStr);
   if (headLines.some((t) => /\b(to|touch(es)?|tap(s)?|hit(s)?|on) the (head|face|forehead)\b/i.test(t) && !/\b(no|never|not)\b/i.test(t))) warn(`${id}: text may describe head contact; the site has none`);
 
-  // Optional video: a YouTube URL, or { url, caption }
+  // Optional video: a YouTube URL, or { url, start, end, caption }
   if ("video" in g) {
     const v = g.video, url = typeof v === "string" ? v : v?.url;
     const ok = isStr(url) && /^https:\/\/(www\.|m\.)?(youtube\.com\/(watch\?(.*&)?v=|shorts\/|embed\/|live\/)|youtu\.be\/)[\w-]{11}/.test(url);
     if (!ok) err(`${id}: video must be a YouTube link (youtube.com/watch?v=…, youtu.be/…, /shorts/…), or { url, caption }`);
+    if (isStr(url) && /youtube\.com\/clip\//.test(url)) err(`${id}: YouTube Clip links can't be embedded. Use the normal video link with "start" and "end" times instead`);
     if (v && typeof v === "object" && "caption" in v && !isStr(v.caption)) err(`${id}: video.caption must be text`);
+    if (v && typeof v === "object") {
+      const secs = (t) => typeof t === "number" ? t : !isStr(t) ? NaN : (m => m ? m.slice(1).reduce((a, x) => a * 60 + +(x || 0), 0) : NaN)(t.trim().match(/^(?:(\d+):)?(\d+):(\d{1,2})$/) || (/^\d+$/.test(t.trim()) ? [0, 0, 0, t.trim()] : null));
+      for (const k of ["start", "end"]) if (k in v && !(secs(v[k]) >= 0)) err(`${id}: video.${k} must be a time like "1:35" or a number of seconds`);
+      if ("start" in v && "end" in v && secs(v.end) <= secs(v.start)) err(`${id}: video.end must come after video.start`);
+    }
   }
 
   // Skills

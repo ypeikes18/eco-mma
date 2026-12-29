@@ -142,14 +142,24 @@
   }
   function videoField() {
     const v = cur.draft.video;
-    const url = typeof v === "string" ? v : v?.url || "", cap = typeof v === "object" && v ? v.caption || "" : "";
+    const o = typeof v === "object" && v ? v : {};
+    const url = typeof v === "string" ? v : o.url || "", cap = o.caption || "";
     const write = () => {
-      const u = urlIn.value.trim(), c = capIn.value.trim();
-      set("video", !u ? undefined : c ? { url: u, caption: c } : u);
+      const u = urlIn.value.trim(), c = capIn.value.trim(), s = startIn.value.trim(), e = endIn.value.trim();
+      if (!u) return set("video", undefined);
+      if (!c && !s && !e) return set("video", u);
+      const out = { url: u };
+      if (s) out.start = s;
+      if (e) out.end = e;
+      if (c) out.caption = c;
+      set("video", out);
     };
+    const startIn = h("input", { type: "text", value: o.start ?? "", placeholder: "Start, e.g. 1:35", oninput: write });
+    const endIn = h("input", { type: "text", value: o.end ?? "", placeholder: "End, e.g. 2:10", oninput: write });
     const urlIn = h("input", { type: "url", value: url, placeholder: "https://www.youtube.com/watch?v=…", oninput: write });
     const capIn = h("input", { type: "text", value: cap, placeholder: "Optional caption", oninput: write });
-    return field("YouTube video", "Optional. Shown at the top of the game page.", h("div", { class: "ed-stack" }, urlIn, capIn));
+    return field("YouTube video", "Optional. Shown at the top of the game page. To show just a clip, add a start and end time (minutes:seconds). YouTube's own Clip links (youtube.com/clip/…) can't be embedded: use the normal video link.",
+      h("div", { class: "ed-stack" }, urlIn, h("div", { class: "ed-times" }, startIn, endIn), capIn));
   }
   function gameForm() {
     const d = cur.draft;

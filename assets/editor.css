@@ -56,3 +56,4 @@ body.ed-editing .ed-panel { display: block; }
 body { padding-bottom: 3.2rem; }
 .ed-link { justify-self: start; border: 0 !important; background: none !important; color: var(--blue) !important; text-decoration: underline; padding: 0.1rem 0 !important; min-height: 0 !important; }
 .ed-inline { margin-left: 0.6rem; vertical-align: middle; font: 700 0.8rem var(--body); border: 2px solid var(--ink); background: var(--tape); color: var(--ink); border-radius: var(--radius-s); padding: 0.15rem 0.55rem; cursor: pointer; }
+.ed-times { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }

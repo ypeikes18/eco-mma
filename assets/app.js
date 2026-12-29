@@ -86,18 +86,30 @@
     if (host === "youtu.be") id = u.pathname.slice(1);
     else if (host === "youtube.com" || host === "youtube-nocookie.com") id = u.searchParams.get("v") || (u.pathname.match(/^\/(?:embed|shorts|live)\/([^/]+)/) || [])[1];
     if (!id || !/^[\w-]{11}$/.test(id)) return null;
-    const t = u.searchParams.get("t") || u.searchParams.get("start") || "";
-    const m = t.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s?)?$/);
-    const start = m ? (+(m[1] || 0)) * 3600 + (+(m[2] || 0)) * 60 + (+(m[3] || 0)) : 0;
-    return { id, start, caption: typeof v === "object" ? v.caption || "" : "", watch: `https://www.youtube.com/watch?v=${id}${start ? `&t=${start}s` : ""}` };
+    const obj = typeof v === "object" ? v : {};
+    const start = seconds(obj.start) ?? seconds(u.searchParams.get("t") || u.searchParams.get("start")) ?? 0;
+    let end = seconds(obj.end) ?? seconds(u.searchParams.get("end"));
+    if (end != null && end <= start) end = null;
+    return { id, start, end, caption: obj.caption || "", watch: `https://www.youtube.com/watch?v=${id}${start ? `&t=${start}s` : ""}` };
   }
+  // A time as seconds: 95, "95", "1:35", "1:02:03", "1m35s", "95s". Null if blank or unreadable.
+  function seconds(t) {
+    if (typeof t === "number") return t >= 0 ? Math.floor(t) : null;
+    if (typeof t !== "string" || !t.trim()) return null;
+    t = t.trim();
+    let m = t.match(/^(?:(\d+):)?(\d+):(\d{1,2})$/);
+    if (m) return (+(m[1] || 0)) * 3600 + (+m[2]) * 60 + (+m[3]);
+    m = t.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s?)?$/);
+    return m && (m[1] || m[2] || m[3]) ? (+(m[1] || 0)) * 3600 + (+(m[2] || 0)) * 60 + (+(m[3] || 0)) : null;
+  }
+  const clock = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
   function videoBlock(g) {
     const v = youtube(g.video);
     if (!v) return "";
     return `<section class="panel panel-video"><h2>Watch it</h2>
-      <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/${v.id}${v.start ? `?start=${v.start}` : ""}" title="${esc(g.name)} video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      <div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/${v.id}?${[v.start ? `start=${v.start}` : "", v.end ? `end=${v.end}` : "", "rel=0"].filter(Boolean).join("&")}" title="${esc(g.name)} video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
       ${v.caption ? `<p class="small">${esc(v.caption)}</p>` : ""}
-      <p class="small video-link"><a href="${v.watch}" target="_blank" rel="noopener">Open on YouTube</a></p></section>`;
+      <p class="small video-link">${v.end ? `Clip: ${clock(v.start)} to ${clock(v.end)}. ` : ""}<a href="${v.watch}" target="_blank" rel="noopener">${v.end ? "Watch the full video on YouTube" : "Open on YouTube"}</a></p></section>`;
   }
 
   function tagsFor(g, { withCore = false, lane = true } = {}) {
